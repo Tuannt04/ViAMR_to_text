@@ -1,0 +1,2841 @@
+ViAMR Run 4 — All Test Examples
+Corpus: BLEU=28.94  METEOR=49.75  chrF++=45.71
+================================================================================
+
+[#022]  BLEU=100.0  chrF++=100.0  METEOR= 98.1
+
+SRC (original sentence): nhưng không !
+
+AMR Graph:
+(c / contrast-01
+    :ARG2(k / không))
+
+REF : nhưng không !
+HYP : nhưng không !
+================================================================================
+
+[#104]  BLEU= 74.5  chrF++= 80.7  METEOR= 88.8
+
+SRC (original sentence): tuy nhiên chính quyền tp không nên dừng ở đó .
+
+AMR Graph:
+(cx / contrast-01
+    :ARG2(n / nên
+        :agent(c / chính_quyền
+            :source(t1 / tp))
+        :polarity -
+        :theme(d / dừng
+            :goal(đ / đó
+                :prep(ở / ở))
+            :agent c)))
+
+REF : tuy_nhiên chính_quyền tp không nên dừng ở đó .
+HYP : nhưng chính_quyền tp không nên dừng ở đó .
+================================================================================
+
+[#086]  BLEU= 72.4  chrF++= 86.2  METEOR= 96.1
+
+SRC (original sentence): có thể coi đây là hợp đồng vô hiệu .
+
+AMR Graph:
+(wz1 / possible-01
+    :topic(c1 / coi
+        :topic(h / hợp_đồng
+            :domain(đ / đây)
+            :mod(v / vô_hiệu))))
+
+REF : có_thể coi đây là hợp_đồng vô_hiệu .
+HYP : đây có_thể được coi đây là hợp_đồng vô_hiệu .
+================================================================================
+
+[#004]  BLEU= 71.0  chrF++= 68.3  METEOR= 62.1
+
+SRC (original sentence): nên trước nhất người đảng viên phải làm gương .
+
+AMR Graph:
+(o / obligate-01
+    :topic(l / làm_gương
+        :pivot(đ / đảng_viên
+            :classifier(n1 / người))))
+
+REF : nên trước nhất người đảng_viên phải làm_gương .
+HYP : người đảng_viên phải làm_gương làm_gương .
+================================================================================
+
+[#087]  BLEU= 67.2  chrF++= 76.0  METEOR= 80.4
+
+SRC (original sentence): chúng tôi xem đây như một vụ đấu tranh chống tiêu cực trong bộ máy nhà nước của chúng tôi .
+
+AMR Graph:
+(x / xem
+    :agent(c / chúng_tôi)
+    :topic(v / vụ
+        :domain(đ / đây)
+        :compound(đ1 / đấu_tranh)
+        :mod(c1 / chống
+            :patient(t / tiêu_cực)
+            :setting(b / bộ_máy
+                :mod(n1 / nhà_nước)
+                :poss(c3 / chúng_tôi)))
+        :quant 1))
+
+REF : chúng_tôi xem đây như một vụ đấu_tranh chống tiêu_cực trong bộ_máy nhà_nước của chúng_tôi .
+HYP : chúng_tôi xem đây là một vụ đấu_tranh chống bộ_máy nhà_nước của chúng_tôi .
+================================================================================
+
+[#079]  BLEU= 61.2  chrF++= 76.7  METEOR= 82.9
+
+SRC (original sentence): tôi cũng có suy nghĩ như đồng chí .
+
+AMR Graph:
+(c1 / có
+    :agent(t / tôi)
+    :theme(s / suy_nghĩ
+        :compared-to(đ / đồng_chí)
+        :degree(wz1 / equal))
+    :mod(wz2 / also))
+
+REF : tôi cũng có suy_nghĩ như đồng_chí .
+HYP : ngoài_ra , tôi có suy_nghĩ như đồng_chí .
+================================================================================
+
+[#029]  BLEU= 59.1  chrF++= 71.6  METEOR= 71.2
+
+SRC (original sentence): có người đã là cô giáo dạy thcs .
+
+AMR Graph:
+(c / có
+    :theme(n / người
+        :domain-of(c1 / cô_giáo
+            :tense(đ / đã)
+            :agent-of(d / dạy
+                :theme(t / thcs)))))
+
+REF : có người đã là cô_giáo dạy thcs .
+HYP : có người có cô_giáo dạy thcs .
+================================================================================
+
+[#061]  BLEU= 56.1  chrF++= 69.3  METEOR= 71.1
+
+SRC (original sentence): hiện chúng tôi vẫn tiếp tục điều tra làm rõ động cơ của cán bộ địa phương .
+
+AMR Graph:
+(t / tiếp_tục
+    :agent(c / chúng_tôi)
+    :theme(đ / điều_tra
+        :purpose(l / làm
+            :manner(r / rõ)
+            :theme(đ1 / động_cơ
+                :poss(c2 / cán_bộ
+                    :mod(đ2 / địa_phương)))))
+    :mod(wz1 / still)
+    :time(wz2 / now))
+
+REF : hiện chúng_tôi vẫn tiếp_tục điều_tra làm rõ động_cơ của cán_bộ địa_phương .
+HYP : bây_giờ , chúng_tôi tiếp_tục điều_tra , để làm rõ động_cơ cán_bộ địa_phương .
+================================================================================
+
+[#002]  BLEU= 55.2  chrF++= 63.3  METEOR= 63.2
+
+SRC (original sentence): hiện nay xã có 68 tổ nhân dân , mỗi tổ phụ trách 40 gia đình .
+
+AMR Graph:
+(m / multi-sentence
+    :snt1(c / có
+        :pivot(x / xã)
+        :theme(t / tổ
+            :quant 68
+            :mod(n / nhân_dân))
+        :time(nx / now))
+    :snt2(p / phụ_trách
+        :agent(t1 / tổ
+            :mod(mx / mỗi))
+        :theme(g / gia_đình
+            :quant 40)))
+
+REF : hiện_nay xã có 68 tổ nhân_dân , mỗi tổ phụ_trách 40 gia_đình .
+HYP : xã bây_giờ có tổ tổ tổ nhân_dân , mỗi tổ phụ_trách tổ gia_đình .
+================================================================================
+
+[#025]  BLEU= 55.0  chrF++= 77.1  METEOR= 62.5
+
+SRC (original sentence): hên thiệt !
+
+AMR Graph:
+(h / hên
+    :modality(t / thiệt)
+    :mode expressive)
+
+REF : hên thiệt !
+HYP : hên thiệt .
+================================================================================
+
+[#113]  BLEU= 51.6  chrF++= 79.1  METEOR= 92.6
+
+SRC (original sentence): anh em tôi chỉ còn biết nhìn nhau .
+
+AMR Graph:
+(b / biết
+    :agent(a / anh_em
+        :mod(t / tôi))
+    :modality(c / chỉ
+        :compound(c1 / còn))
+    :manner(n / nhìn
+        :goal(n1 / nhau)))
+
+REF : anh_em tôi chỉ còn biết nhìn nhau .
+HYP : chỉ còn còn anh_em tôi biết nhìn nhau .
+================================================================================
+
+[#008]  BLEU= 49.0  chrF++= 66.4  METEOR= 70.2
+
+SRC (original sentence): đến nay xã có 672 người đi làm việc ở nước ngoài .
+
+AMR Graph:
+(c / có
+    :pivot(x / xã)
+    :theme(n1 / người
+        :quant 672
+        :agent-of(đ1 / đi
+            :compound(l / làm_việc)
+            :location(n2 / nước_ngoài
+                :prep(ở / ở))))
+    :time(n / now))
+
+REF : đến nay xã có 672 người đi làm_việc ở nước_ngoài .
+HYP : xã bây_giờ , xã có người đi làm_việc làm_việc ở nước_ngoài .
+================================================================================
+
+[#091]  BLEU= 48.7  chrF++= 64.6  METEOR= 80.0
+
+SRC (original sentence): tôi mong mỏi sự công bằng được thực hiện và trả lại cho họ .
+
+AMR Graph:
+(m / mong_mỏi
+    :pivot(t / tôi)
+    :topic(wz1 / and
+        :op1(t1 / thực_hiện
+            :patient(s / sự
+                :compound(c / công_bằng))
+            :modality +)
+        :op2(t2 / trả
+            :manner(l / lại)
+            :beneficiary-arg1(h / họ))))
+
+REF : tôi mong_mỏi sự công_bằng được thực_hiện và trả lại cho họ .
+HYP : tôi còn thực_hiện sự công_bằng được thực_hiện , và trả lại họ .
+================================================================================
+
+[#117]  BLEU= 48.7  chrF++= 75.2  METEOR= 81.5
+
+SRC (original sentence): thấy chúng tôi , ông hỏi đúng giọng bảo vệ chuyên nghiệp :
+
+AMR Graph:
+(h / hỏi
+    :setting(t / thấy
+        :goal(c / chúng_tôi)
+        :agent ô)
+    :agent(ô / ông)
+    :manner(đ / đúng
+        :theme(g / giọng
+            :part-of(b / bảo_vệ
+                :mod(c1 / chuyên_nghiệp))))
+    :goal c)
+
+REF : thấy chúng_tôi , ông hỏi đúng giọng bảo_vệ chuyên_nghiệp :
+HYP : ông hỏi chúng_tôi thấy chúng_tôi đúng , giọng bảo_vệ chuyên_nghiệp .
+================================================================================
+
+[#035]  BLEU= 47.6  chrF++= 68.3  METEOR= 65.1
+
+SRC (original sentence): nay thì mô hình đã thành công .
+
+AMR Graph:
+(t1 / thành_công
+    :theme(m / mô_hình)
+    :tense(đ / đã)
+    :time(n / now))
+
+REF : nay thì mô_hình đã thành_công .
+HYP : mô_hình đã thành_công mô_hình đã thành_công .
+================================================================================
+
+[#092]  BLEU= 45.8  chrF++= 61.6  METEOR= 68.2
+
+SRC (original sentence): tôi rất vui khi thấy việc tố cáo tiêu cực của các anh được làm sáng tỏ và được pháp luật bảo vệ .
+
+AMR Graph:
+(v / vui
+    :domain(t / tôi)
+    :cause(t1 / thấy
+        :agent t
+        :patient(wz2 / and
+            :op1(l / làm
+                :patient(v1 / việc
+                    :mod(t2 / tố_cáo
+                        :patient(t3 / tiêu_cực))
+                    :poss(a / anh))
+                :manner(s / sáng_tỏ)
+                :modality +)
+            :op2(b / bảo_vệ
+                :agent(p / pháp_luật)
+                :patient v1
+                :modality +)))
+    :degree(wz6 / very))
+
+REF : tôi rất vui khi thấy việc tố_cáo tiêu_cực của các anh được làm sáng_tỏ và được pháp_luật bảo_vệ .
+HYP : tôi rất vui vì thấy tố_cáo tiêu_cực được làm sáng_tỏ việc pháp_luật được bảo_vệ .
+================================================================================
+
+[#024]  BLEU= 45.1  chrF++= 45.4  METEOR= 65.5
+
+SRC (original sentence): mình còn sống .
+
+AMR Graph:
+(s / sống
+    :pivot(m / mình))
+
+REF : mình còn sống .
+HYP : mình sống .
+================================================================================
+
+[#009]  BLEU= 45.1  chrF++= 53.3  METEOR= 47.9
+
+SRC (original sentence): khi trở về , hầu hết tiếp tục làm việc tốt .
+
+AMR Graph:
+(t1 / tiếp_tục
+    :time(k / khi
+        :agent-of(t / trở_về))
+    :topic(l / làm_việc
+        :manner(t2 / tốt)))
+
+REF : khi trở về , hầu_hết tiếp_tục làm_việc tốt .
+HYP : khi , tiếp_tục làm_việc tốt để tiếp_tục .
+================================================================================
+
+[#056]  BLEU= 43.9  chrF++= 56.7  METEOR= 57.1
+
+SRC (original sentence): chuyện mới là từ chỗ đất anh gửi lại một phần thân thể ấy đang xây một trụ sở ubnd xã mới .
+
+AMR Graph:
+(c / chuyện
+    :mod(m / mới)
+    :topic(x / xây
+        :location(c1 / chỗ
+            :compound(đ / đất)
+            :mod(g / gửi
+                :agent(a / anh)
+                :manner(l1 / lại)
+                :theme(p / phần
+                    :mod(t1 / thân_thể)
+                    :quant 1)
+                :finalLocation đ)
+            :mod(ấ / ấy))
+        :tense(đ1 / đang)
+        :result(t2 / trụ_sở
+            :mod(u / ubnd
+                :compound(x1 / xã))
+            :mod(m3 / mới)
+            :quant 1)))
+
+REF : chuyện mới là từ chỗ đất anh gửi lại một phần thân_thể ấy đang xây một trụ_sở ubnd xã mới .
+HYP : một trụ_sở mới , xã đang xây một trụ_sở mới , đang xây đất , anh gửi lại một phần thân_thể .
+================================================================================
+
+[#109]  BLEU= 43.5  chrF++= 65.9  METEOR= 70.7
+
+SRC (original sentence): hai anh em tôi ra xem bảng thông báo .
+
+AMR Graph:
+(r / ra
+    :agent(a / anh_em
+        :mod(t / tôi)
+        :quant 2)
+    :compound(x / xem)
+    :theme(b / bảng
+        :compound(t1 / thông_báo)))
+
+REF : hai anh_em tôi ra xem bảng thông_báo .
+HYP : bảng thông_báo ra xem xem xem anh_em tôi .
+================================================================================
+
+[#005]  BLEU= 42.9  chrF++= 51.5  METEOR= 54.9
+
+SRC (original sentence): riêng về xuất khẩu lao động , anh Luyến có cách nghĩ riêng : " du học sinh đi nước ngoài để mở mang kiến thức .
+
+AMR Graph:
+(c / có
+    :topic(x / xuất_khẩu
+        :prep(v / về)
+        :theme(l / lao_động))
+    :theme(c1 / cách
+        :mod(n / nghĩ)
+        :mod(r1 / riêng))
+    :example(đ / đi
+        :agent(d / du_học_sinh)
+        :location(n1 / nước_ngoài)
+        :purpose(m / mở_mang
+            :prep(đ1 / để)
+            :theme(k / kiến_thức)))
+    :pivot(p / person
+        :wiki -
+        :name(n1x / name
+            :op1(a / anh)
+            :op2(l1 / Luyến))))
+
+REF : riêng về xuất_khẩu lao_động , anh luyến có cách nghĩ riêng : " du_học_sinh đi nước_ngoài để mở_mang kiến_thức .
+HYP : anh , anh có cách riêng về xuất_khẩu về xuất_khẩu lao_động , đi về mở_mang kiến_thức .
+================================================================================
+
+[#078]  BLEU= 41.9  chrF++= 56.1  METEOR= 61.7
+
+SRC (original sentence): tôi đã chấp nhận cho trả lại tiền và lãi ngân hàng từ mấy năm nay .
+
+AMR Graph:
+(c / chấp_nhận
+    :agent(t / tôi)
+    :tense(đ / đã)
+    :patient(t1 / trả
+        :patient(wz1 / and
+            :op1(t2 / tiền)
+            :op2(l1 / lãi
+                :mod(n / ngân_hàng))))
+    :time(wz2 / since
+        :op1(wz3 / year
+            :time(wz4 / now)
+            :quant(wz5 / several))))
+
+REF : tôi đã chấp_nhận cho trả lại tiền và lãi ngân_hàng từ mấy năm nay .
+HYP : tôi đã chấp_nhận tiền kể từ khi tiền , tiền , trả tiền và lãi ngân_hàng .
+================================================================================
+
+[#006]  BLEU= 41.1  chrF++= 60.3  METEOR= 52.2
+
+SRC (original sentence): người lao động cũng vậy .
+
+AMR Graph:
+(v / vậy
+    :domain(l / lao_động
+        :classifier(n / người)))
+
+REF : người lao_động cũng vậy .
+HYP : người lao_động như_vậy .
+================================================================================
+
+[#007]  BLEU= 39.3  chrF++= 52.7  METEOR= 59.0
+
+SRC (original sentence): sau ba năm làm việc ở nước ngoài , bên cạnh việc tạo vốn giúp gia đình thoát nghèo , họ còn tiếp cận một môi trường làm việc công nghiệp .
+
+AMR Graph:
+(t2 / tiếp_cận
+    :topic(b1 / bên
+        :compound(c / cạnh)
+        :mod(v / việc
+            :agent-of(t / tạo
+                :theme(v1 / vốn)
+                :purpose(g / giúp
+                    :beneficiary-arg2(g1 / gia_đình
+                        :agent-of(t1 / thoát
+                            :theme(n2 / nghèo)))))))
+    :agent(h / họ)
+    :theme(m1 / môi_trường
+        :theme-of(l1 / làm_việc
+            :theme(c2 / công_nghiệp))
+        :quant 1)
+    :time(a / after
+        :op1(n / năm
+            :agent-of(l / làm_việc
+                :location(n1 / nước_ngoài
+                    :prep(ở / ở))
+                :agent h)
+            :quant 3)))
+
+REF : sau ba năm làm_việc ở nước_ngoài , bên cạnh việc tạo vốn giúp gia_đình thoát nghèo , họ còn tiếp_cận một môi_trường làm_việc công_nghiệp .
+HYP : họ làm_việc ở nước_ngoài ở nước_ngoài ở nước_ngoài , họ tiếp_cận một bên cạnh vốn tạo để giúp gia_đình thoát nghèo .
+================================================================================
+
+[#094]  BLEU= 39.2  chrF++= 50.8  METEOR= 45.4
+
+SRC (original sentence): luật sư bảo vệ quyền lợi báo Pháp Luật đề nghị hòa giải .
+
+AMR Graph:
+(đ / đề_nghị
+    :agent(l / luật_sư
+        :agent-of(b / bảo_vệ
+            :beneficiary-arg1(q / quyền_lợi
+                :poss(b1 / báo
+                    :mod(wz1 / organization 
+                        :wiki(p / Pháp_Luật)
+                        :name(wz2 / name
+                            :op1(wz3 / Pháp)
+                            :op2(wz4 / Luật)))))))
+    :topic(h / hòa_giải))
+
+REF : luật_sư bảo_vệ quyền_lợi báo pháp_luật đề_nghị hòa giải .
+HYP : luật_sư bảo_vệ quyền_lợi của báo được đề_nghị , quyền_lợi của báo đề_nghị .
+================================================================================
+
+[#058]  BLEU= 38.5  chrF++= 59.7  METEOR= 75.5
+
+SRC (original sentence): họ lập tức thông báo với người thân và bạn bè đến nộp đơn xin mua đất xây dựng .
+
+AMR Graph:
+(t / thông_báo
+    :agent(h / họ)
+    :manner(l / lập_tức)
+    :topic(đ / đến
+        :purpose(n1 / nộp
+            :theme(đ1 / đơn
+                :mod(x / xin
+                    :theme(m / mua
+                        :theme(đ2 / đất)
+                        :purpose(x1 / xây_dựng))))))
+    :goal(wz1 / and
+        :op1(n / người_thân)
+        :op2(b / bạn_bè)))
+
+REF : họ lập_tức thông_báo với người_thân và bạn_bè đến nộp đơn xin mua đất xây_dựng .
+HYP : họ đã thông_báo rằng đến nộp đơn người_thân và bạn_bè xin mua đất .
+================================================================================
+
+[#010]  BLEU= 38.1  chrF++= 62.2  METEOR= 77.1
+
+SRC (original sentence): nhiều người từ nghèo khó nhất xã đã có vốn mở cơ sở , lập trang trại , tạo công ăn việc làm cho nhiều lao động .
+
+AMR Graph:
+(c / có
+    :pivot(n1 / người
+        :mod(n / nhiều)
+        :mod(n2 / nghèo_khó
+            :prep(t / từ)
+            :degree(n3 / nhất)
+            :poss(x / xã)))
+    :tense(đ / đã)
+    :theme(v / vốn
+        :purpose(o / or
+            :op1(m / mở
+                :theme(c1 / cơ_sở))
+            :op2(l / lập
+                :theme(t1 / trang_trại))))
+    :purpose(t2 / tạo
+        :theme(c2 / công_ăn_việc_làm)
+        :beneficiary-arg2(l1 / lao_động
+            :prep(c3 / cho)
+            :mod(n4 / nhiều))))
+
+REF : nhiều người từ nghèo_khó nhất xã đã có vốn mở cơ_sở , lập trang_trại , tạo công_ăn_việc_làm cho nhiều lao_động .
+HYP : để nhiều người nghèo_khó nhất , xã đã có vốn cho nhiều lao_động để mở cơ_sở hoặc lập trang_trại .
+================================================================================
+
+[#120]  BLEU= 37.4  chrF++= 49.1  METEOR= 38.2
+
+SRC (original sentence): để có các số liệu trên , công an tp trước đó đã có văn bản đề nghị ubnd tp HCM thành lập hội đồng giám định xây dựng công trình này .
+
+AMR Graph:
+(c3 / có
+    :purpose(c / có
+        :theme(s / số_liệu
+            :quant(c1 / các)
+            :mod(t / trên)))
+    :pivot(c2 / công_an
+        :mod(t1 / tp))
+    :theme(v / văn_bản
+        :purpose(đ3 / đề_nghị
+            :goal-of(t4 / thành_lập
+                :agent(u / ubnd
+                    :compound(t3 / tp
+                        :compound(h / HCM)))
+                :theme-of(g / giám_định
+                    :agent(h1 / hội_đồng)
+                    :theme(x / xây_dựng
+                        :result-arg1(c4 / công_trình
+                            :mod(n / này)))))
+            :agent c2))
+    :time(b / before))
+
+REF : để có các số_liệu trên , công_an tp trước đó đã có văn_bản đề_nghị ubnd tp hcm thành_lập hội_đồng giám_định xây_dựng công_trình này .
+HYP : công_an , công_an , hội_đồng có xây_dựng công_trình này , thành_lập những công_trình có các số_liệu trên có số_liệu trên .
+================================================================================
+
+[#051]  BLEU= 37.3  chrF++= 51.9  METEOR= 58.2
+
+SRC (original sentence): 17 lao động trở về từ Malaysia vì không có việc làm .
+
+AMR Graph:
+(t / trở
+    :agent(l / lao_động
+        :quant 17)
+    :compound(v / về)
+    :reason(c / có
+        :theme(v2 / việc_làm)
+        :polarity -
+        :pivot l)
+    :initialLocation(wz4 / place
+        :wiki(wz5 / Malaysia
+            :name(wz6 / name
+                :op1(m / Malaysia)))))
+
+REF : 17 lao_động trở về từ malaysia vì không có việc_làm .
+HYP : place lao_động không có việc_làm , nó trở về .
+================================================================================
+
+[#050]  BLEU= 37.1  chrF++= 49.4  METEOR= 52.8
+
+SRC (original sentence): ai muốn lao động ở nước ngoài , xã làm cầu nối ... 500 liệt sĩ ! 750 hộ gia đình chính sách ! 176 thương binh ! ...
+
+AMR Graph:
+(mx / multi-sentence
+    :snt1(l1 / làm
+        :beneficiary-arg0(a / ai
+            :pivot-of(m / muốn
+                :topic(l / lao_động
+                    :location(n / nước_ngoài
+                        :prep(ở / ở)))))
+        :agent(x / xã)
+        :compound(c / cầu_nối))
+    :snt2(l2 / liệt_sĩ
+        :quant 500)
+    :snt3(h / hộ
+        :quant 750
+        :mod(g / gia_đình
+            :mod(c1 / chính_sách)))
+    :snt4(t / thương_binh
+        :quant 176))
+
+REF : ai muốn lao_động ở nước_ngoài , xã làm cầu_nối ... 500 liệt_sĩ ! 750 hộ gia_đình chính_sách ! 176 thương_binh ! ...
+HYP : xã làm cầu_nối vì ai muốn lao_động ở nước_ngoài , 500 hộ gia_đình , và 500 hộ hộ gia_đình , .
+================================================================================
+
+[#082]  BLEU= 36.7  chrF++= 59.3  METEOR= 62.5
+
+SRC (original sentence): tây nguyên và Nam bộ : có khả năng thiếu nước trên diện rộng .
+
+AMR Graph:
+(c / có
+    :theme(k / khả_năng
+        :mod(t1 / thiếu
+            :theme(n1 / nước)
+            :manner(d / diện
+                :mod(r / rộng))))
+    :location(wz1 / and
+        :op1(wz2 / country-region
+            :wiki(t / tây_nguyên)
+            :name(wz3 / name
+                :op1(wz4 / Tây)
+                :op2(wz5 / Nguyên)))
+        :op2(wz6 / country-region
+            :wiki(n / Nam_bộ)
+            :name(wz7 / name
+                :op2(wz8 / Bộ)
+                :op1(wz9 / Nam)))))
+
+REF : tây_nguyên và nam_bộ : có khả_năng thiếu nước trên diện rộng .
+HYP : có khả_năng thiếu nước và bộ tây nguyên có diện rộng .
+================================================================================
+
+[#111]  BLEU= 36.7  chrF++= 55.6  METEOR= 58.4
+
+SRC (original sentence): tôi trình bày lý do , rồi xuất trình giấy tờ để chứng minh là anh em tôi lên sứ quán đổi hộ chiếu .
+
+AMR Graph:
+(a1 / and
+    :op1(t1 / trình_bày
+        :agent(t / tôi)
+        :theme(l / lý_do))
+    :op2(x / xuất_trình
+        :theme(g / giấy_tờ)
+        :purpose(c / chứng_minh
+            :topic(l2 / lên
+                :agent(a / anh_em
+                    :mod(t2 / tôi))
+                :goal(s / sứ_quán)
+                :purpose(đ1 / đổi
+                    :theme(h / hộ_chiếu)
+                    :agent a))
+            :agent t)
+        :agent t))
+
+REF : tôi trình_bày lý_do , rồi xuất_trình giấy_tờ để chứng_minh là anh_em tôi lên sứ_quán đổi hộ_chiếu .
+HYP : tôi trình_bày lý_do vì tôi chứng_minh giấy_tờ , để chứng_minh rằng anh_em tôi lên giấy_tờ , để chứng_minh giấy_tờ lên hộ_chiếu .
+================================================================================
+
+[#039]  BLEU= 36.0  chrF++= 71.7  METEOR= 81.5
+
+SRC (original sentence): một điểm chung là người thương binh ít chạm vào quá khứ .
+
+AMR Graph:
+(t / thương_binh
+    :domain(đ / điểm
+        :mod(c / chung)
+        :quant 1)
+    :classifier(n / người)
+    :agent-of(c1 / chạm
+        :degree(í / ít)
+        :goal(q / quá_khứ
+            :prep(v / vào))))
+
+REF : một điểm chung là người thương_binh ít chạm vào quá_khứ .
+HYP : điểm chung là một điểm chung , những người thương_binh chạm với quá_khứ vào quá_khứ .
+================================================================================
+
+[#047]  BLEU= 35.8  chrF++= 64.7  METEOR= 73.9
+
+SRC (original sentence): đứa lớn theo vợ chồng chị vào tp hcm .
+
+AMR Graph:
+(t / theo
+    :agent(đ / đứa
+        :mod(l / lớn))
+    :accompanier(v / vợ_chồng
+        :mod(c / chị))
+    :location(t1 / tp
+        :mod(c2 / city
+            :prep(v1 / vào)
+            :name(n / name
+                :op1(h / hcm))
+            :wiki -)))
+
+REF : đứa lớn theo vợ_chồng chị vào tp hcm .
+HYP : tp vào năm lớn , đứa lớn theo vợ_chồng chị theo vợ_chồng chị .
+================================================================================
+
+[#110]  BLEU= 35.2  chrF++= 59.6  METEOR= 69.7
+
+SRC (original sentence): một cảnh tượng hỗn loạn , chen lấn nhau diễn ra .
+
+AMR Graph:
+(d / diễn
+    :theme(c / cảnh_tượng
+        :quant(m / một)
+        :mod(a / and
+            :op1(h / hỗn_loạn)
+            :op2(c1 / chen_lấn
+                :theme(n / nhau))))
+    :compound(r / ra))
+
+REF : một cảnh_tượng hỗn_loạn , chen_lấn nhau diễn ra .
+HYP : một cảnh_tượng diễn ra một cảnh_tượng và chen_lấn nhau .
+================================================================================
+
+[#123]  BLEU= 34.8  chrF++= 53.3  METEOR= 50.0
+
+SRC (original sentence): hợp đồng lao động được thực hiện từ tháng 8 – 2003 , thời hạn 36 tháng với loại công việc là công nhân xây dựng .
+
+AMR Graph:
+(t / thực_hiện
+    :theme(h / hợp_đồng
+        :mod(l / lao_động))
+    :modality(đ / được)
+    :time(t3 / thời_hạn
+        :duration(wz1 / temporal-quantity
+            :unit(t4 / tháng)
+            :quant 36))
+    :manner(l1 / loại
+        :mod(c / công_việc)
+        :goal(c1 / công_nhân
+            :mod(x / xây_dựng)))
+    :initialTime(d / date-entity
+        :month 8
+        :year 2003))
+
+REF : hợp_đồng lao_động được thực_hiện từ tháng 8 – 2003 , thời_hạn 36 tháng với loại công_việc là công_nhân xây_dựng .
+HYP : các loại công_việc xây_dựng trong công_nhân xây_dựng , một hợp_đồng tháng 2003 , được thực_hiện vào tháng 8 năm 2003 .
+================================================================================
+
+[#084]  BLEU= 34.7  chrF++= 46.5  METEOR= 51.2
+
+SRC (original sentence): và cũng chính vì nỗi đau này , anh đã quyết định đi kiện báo Pháp Luật tp .hcm để đòi lại danh dự cho mình .
+
+AMR Graph:
+(wz1 / and
+    :op2(q / quyết_định
+        :cause(n / nỗi
+            :compound(đ / đau)
+            :mod(n1 / này))
+        :agent(a / anh)
+        :tense(đ1 / đã)
+        :topic(k / kiện
+            :patient(b / báo
+                :mod(wz2 / organization 
+                    :wiki(p / Pháp_Luật)
+                    :name(wz3 / name
+                        :op3(t / tp_.hcm)
+                        :op2(wz4 / Luật)
+                        :op1(wz5 / Pháp))))
+            :purpose(đ4 / đòi
+                :patient(d / danh_dự)
+                :beneficiary-arg1 a
+                :agent a)
+            :agent a)
+        :mod(wz9 / also)))
+
+REF : và cũng chính vì nỗi đau này , anh đã quyết_định đi kiện báo pháp_luật tp . hcm để đòi lại danh_dự cho mình .
+HYP : và nỗi đau này , anh đã quyết_định kiện báo để đòi danh_dự , nỗi đau , anh đã quyết_định nỗi đau .
+================================================================================
+
+[#103]  BLEU= 33.8  chrF++= 51.7  METEOR= 59.3
+
+SRC (original sentence): ubnd tp đã chính thức kết luận hoan nghênh và biểu dương những việc làm tốt của họ .
+
+AMR Graph:
+(k / kết_luận
+    :agent(u / ubnd
+        :compound(t / tp))
+    :tense(đ / đã)
+    :mod(c / chính_thức)
+    :topic(a / and
+        :op1(h / hoan_nghênh
+            :agent u)
+        :op2(b / biểu_dương
+            :theme(v1 / việc_làm
+                :quant(n / những)
+                :mod(t1 / tốt)
+                :poss(h1 / họ))
+            :agent u)))
+
+REF : ubnd tp đã chính_thức kết_luận hoan_nghênh và biểu_dương những việc_làm tốt của họ .
+HYP : - các hoan_nghênh , hoan_nghênh , những việc_làm tốt , đã kết_luận về những việc_làm tốt của họ .
+================================================================================
+
+[#015]  BLEU= 33.1  chrF++= 51.9  METEOR= 44.3
+
+SRC (original sentence): có em trở về còn quyết tâm dùng tiền dành dụm tiếp tục học văn hóa , vào đại học " .
+
+AMR Graph:
+(c / có
+    :theme-of(q / quyết_tâm
+        :agent(e / em
+            :agent-of(t / trở_về))
+        :topic(d / dùng
+            :theme(t1 / tiền
+                :compound(d1 / dành_dụm))
+            :purpose(t2 / tiếp_tục
+                :topic(a / and
+                    :op1(h / học
+                        :theme(v / văn_hóa))
+                    :op2(v1 / vào
+                        :op2(đ / đại_học)))))))
+
+REF : có em trở về còn quyết_tâm dùng tiền dành_dụm tiếp_tục học văn_hóa , vào đại_học " .
+HYP : em quyết_tâm dùng văn_hóa , tiếp_tục dùng tiền để tiếp_tục vào đại_học và đại_học .
+================================================================================
+
+[#038]  BLEU= 32.7  chrF++= 44.0  METEOR= 54.2
+
+SRC (original sentence): công ty đồng ý , cụ mãn nguyện , yên tâm sống ở đây suốt quãng đời còn lại .
+
+AMR Graph:
+(a / and
+    :op1(đ / đồng_ý
+        :agent(c / công_ty))
+    :op2(a1 / and
+        :op1(m / mãn_nguyện
+            :pivot(c1 / cụ))
+        :op2(s / sống
+            :manner(y / yên_tâm)
+            :location(đ1 / đây
+                :prep(ở / ở))
+            :time(q / quãng
+                :mod(s1 / suốt)
+                :mod(đ2 / đời)
+                :theme-of(c2 / còn
+                    :compound(l / lại)))
+            :pivot c1)))
+
+REF : công_ty đồng_ý , cụ mãn_nguyện , yên_tâm sống ở đây suốt quãng đời còn lại .
+HYP : các công_ty đồng_ý , và sống , còn lại còn lại , và sống yên_tâm còn lại ở đây .
+================================================================================
+
+[#119]  BLEU= 32.5  chrF++= 59.4  METEOR= 71.9
+
+SRC (original sentence): bộ trưởng ra tòa làm nhân chứng .
+
+AMR Graph:
+(l / làm
+    :agent-of(r / ra
+        :agent(b / bộ_rưởng)
+        :goal(t / tòa))
+    :result-arg1(n / nhân_chứng))
+
+REF : bộ_trưởng ra tòa làm nhân_chứng .
+HYP : - làm nhân_chứng ra tòa ra tòa .
+================================================================================
+
+[#108]  BLEU= 32.3  chrF++= 51.7  METEOR= 58.9
+
+SRC (original sentence): bị cáo Lã Thị Kim Oanh khẳng định khoản vay của nh đều đi kèm với những dự án đầu tư hoặc kinh doanh cụ thể .
+
+AMR Graph:
+(k / khẳng_định
+    :agent(b / bị_cáo
+        :wiki -
+        :name(n3 / name
+            :op1(l / Lã_Thị_Kim_Oanh)))
+    :topic(đ1 / đi
+        :theme(k1 / khoản
+            :compound(v / vay)
+            :poss(n / nh))
+        :compound(k2 / kèm)
+        :theme(d / dự_án
+            :quant(n1 / những)
+            :mod(a / and
+                :op1(đ2 / đầu_tư)
+                :op2(k3 / kinh_doanh
+                    :mod(c1 / cụ_thể))))))
+
+REF : bị_cáo lã_thị kim_oanh khẳng_định khoản vay của nh đều đi kèm với những dự_án đầu_tư hoặc kinh_doanh cụ_thể .
+HYP : bị_cáo khẳng_định rằng khoản vay nh đi kèm , những dự_án đầu_tư và kinh_doanh cụ_thể , bị_cáo khẳng_định đi kèm , bị_cáo khẳng_định .
+================================================================================
+
+[#019]  BLEU= 30.9  chrF++= 52.5  METEOR= 73.8
+
+SRC (original sentence): ai trồng lúa , xã mời các cán bộ về tập huấn cho trồng lúa .
+
+AMR Graph:
+(m / mời
+    :beneficiary-arg0(a / ai
+        :agent-of(t / trồng
+            :result-arg1(l / lúa)))
+    :agent(x / xã)
+    :goal(c1 / cán_bộ
+        :agent-of(v / về
+            :purpose(t1 / tập_huấn
+                :topic(t2 / trồng
+                    :prep(c2 / cho)
+                    :result-arg1(l1 / lúa))))))
+
+REF : ai trồng lúa , xã mời các cán_bộ về tập_huấn cho trồng lúa .
+HYP : xã mời cán_bộ về ai , lúa cho trồng lúa .
+================================================================================
+
+[#049]  BLEU= 30.4  chrF++= 42.9  METEOR= 49.6
+
+SRC (original sentence): lập tức các mặt hàng trên bị lập biên bản thu giữ .
+
+AMR Graph:
+(l1 / lập
+    :manner(l / lập_tức)
+    :patient(m / mặt_hàng
+        :mod(t / trên))
+    :theme(b1 / biên_bản
+        :compound(t1 / thu_giữ))
+    :modality -)
+
+REF : lập_tức các mặt_hàng trên bị lập biên_bản thu_giữ .
+HYP : mặt_hàng trên thu_giữ không được lập , thu_giữ .
+================================================================================
+
+[#070]  BLEU= 30.2  chrF++= 53.6  METEOR= 67.6
+
+SRC (original sentence): nhiều gia đình trong số họ đã dắt díu nhau đi đâu , chính anh Đại bây giờ cũng không rõ .
+
+AMR Graph:
+(r / rõ
+    :topic(d / dắt_díu
+        :agent(g / gia_đình
+            :quant(wz1 / many)
+            :agent-of(wz2 / include-91
+                :theme(s / số
+                    :mod(h / họ))))
+        :tense(đ / đã)
+        :goal(n1 / nhau)
+        :purpose(đ1 / đi
+            :location(đ2 / đâu)
+            :agent g))
+    :mod(wz4 / also)
+    :polarity -
+    :time(wz6 / now)
+    :pivot(wz7 / person
+        :name(wz8 / name
+            :op1(a / anh)
+            :op2(đ3 / Đại))
+        :wiki -))
+
+REF : nhiều gia_đình trong số họ đã dắt_díu nhau đi đâu , chính anh đại bây_giờ cũng không rõ .
+HYP : ngoài_ra , anh , anh cũng không rõ rằng nhiều gia_đình trong số họ đã để đi nhau đâu , đã không rõ để đi nhau .
+================================================================================
+
+[#063]  BLEU= 29.9  chrF++= 50.5  METEOR= 52.8
+
+SRC (original sentence): trong các trường học đã phát hiện 652 học sinh và 229 giáo viên nghiện ma túy .
+
+AMR Graph:
+(p / phát_hiện
+    :location(t1 / trường_học)
+    :tense(đ / đã)
+    :topic(n / nghiện
+        :theme(m / ma_túy)
+        :pivot(wz1 / and
+            :op1(h / học_sinh
+                :quant 652)
+            :op2(g / giáo_viên
+                :quant 229))))
+
+REF : trong các trường_học đã phát_hiện 652 học_sinh và 229 giáo_viên nghiện ma_túy .
+HYP : phát_hiện nghiện ma_túy , học_sinh và bộ đảo đã phát_hiện , đã phát_hiện tại trường_học .
+================================================================================
+
+[#045]  BLEU= 29.8  chrF++= 46.4  METEOR= 62.1
+
+SRC (original sentence): ăn xong chị lại quày quả ra đi với chiếc xe đạp cọc cạch và hai cái bao nhỏ .
+
+AMR Graph:
+(r / ra
+    :time(ă / ăn
+        :tense(x / xong))
+    :agent(c / chị)
+    :manner(q / quày_quả)
+    :compound(đ / đi)
+    :instrument(a / and
+        :op1(x1 / xe_đạp
+            :classifier(c1 / chiếc)
+            :mod(c2 / cọc_cạch))
+        :op2(b / bao
+            :mod(n / nhỏ)
+            :quant 2
+                :classifier(c3 / cái))))
+
+REF : ăn xong chị lại quày_quả ra đi với chiếc xe_đạp cọc_cạch và hai cái bao nhỏ .
+HYP : chị ra , ăn xong , trong chiếc xe_đạp xong , ăn xong , và hai cái bao nhỏ xong .
+================================================================================
+
+[#062]  BLEU= 29.5  chrF++= 53.8  METEOR= 61.9
+
+SRC (original sentence): 80 triệu đồng ủng hộ bệnh nhân nghèo .
+
+AMR Graph:
+(wz1 / monetary-quantity
+    :unit(đ / đồng)
+    :mod(ủ / ủng_hộ
+        :beneficiary(b / bệnh_nhân
+            :mod(n / nghèo)))
+    :quant 80000000)
+
+REF : 80 triệu đồng ủng_hộ bệnh_nhân nghèo .
+HYP : ủng_hộ đồng , bệnh_nhân ủng_hộ cho bệnh_nhân nghèo .
+================================================================================
+
+[#046]  BLEU= 29.0  chrF++= 48.9  METEOR= 45.1
+
+SRC (original sentence): tối 21 - 3 , chúng tôi tìm đến chỗ trọ của vợ chồng anh trong ngôi nhà nhỏ của người em gái chị Xoan .
+
+AMR Graph:
+(t1 / tìm
+    :agent(c / chúng_tôi)
+    :compound(đ / đến)
+    :location(c1 / chỗ
+        :compound(t2 / trọ)
+        :poss(v / vợ_chồng
+            :mod(a / anh))
+        :prep(t3 / trong)
+        :mod(n1 / nhà
+            :classifier(n / ngôi)
+            :mod(n2 / nhỏ)
+            :poss(n3 / người
+                :mod(h / have-rel-role-91
+                    :ARG2(e / em_gái)
+                    :ARG0(p / person
+                        :wiki -
+                        :name(n31 / name
+                            :op1(c4 / chị)
+                            :op2(x / Xoan)))))))
+    :time(d / date-entity
+        :dayperiod(t / tối)
+        :day 21
+        :month 3))
+
+REF : tối 21 - 3 , chúng_tôi tìm đến chỗ trọ của vợ_chồng anh trong ngôi nhà nhỏ của người em_gái chị xoan .
+HYP : tối 3 , chúng_tôi tìm đến ở chỗ vợ_chồng anh , tối 3 trong chỗ nhà của người người , chúng_tôi tìm đến chỗ trong chỗ vợ_chồng .
+================================================================================
+
+[#121]  BLEU= 28.8  chrF++= 45.7  METEOR= 55.1
+
+SRC (original sentence): việc ký xác nhận này , theo ông Luân , diễn ra " sau khi vụ trưởng vụ tài chính kế toán Phan Văn Quán đã xác nhận " .
+
+AMR Graph:
+(d / diễn
+    :theme(v / việc
+        :mod(k / ký
+            :purpose(x / xác_nhận))
+        :mod(n / này))
+    :source(t / theo
+        :goal(px / person
+            :wiki -
+            :name(n2 / name
+                :op1(ô / ông)
+                :op2(l / Luân))))
+    :compound(r / ra)
+    :time(a / after
+        :op1(x1 / xác_nhận
+            :agent(v1 / vụ_trưởng
+                :mod(v2 / vụ
+                    :compound(t1 / tài_chính
+                        :compound(k2 / kế_toán)))
+                :person(p2 / person
+                    :name(n3 / name
+                        :op1(p / Phan_Văn_Quán))
+                    :wiki -))
+            :tense(đ / đã))))
+
+REF : việc ký xác_nhận này , theo ông luân , diễn ra " sau khi vụ trưởng vụ tài_chính kế_toán phan_văn_quán đã xác_nhận " .
+HYP : việc ký để xác_nhận , vụ tài_chính kế_toán , đã được diễn ra cho theo vụ tài_chính kế_toán đã xác_nhận , được diễn ra theo này .
+================================================================================
+
+[#014]  BLEU= 28.2  chrF++= 49.1  METEOR= 52.6
+
+SRC (original sentence): có em trở về còn quyết tâm dùng tiền dành dụm tiếp tục học văn hóa , vào đại học " .
+
+AMR Graph:
+(c / có
+    :theme-of(q / quyết_tâm
+        :agent(e / em
+            :agent-of(t / trở_về))
+        :topic(d / dùng
+            :theme(t1 / tiền
+                :compound(d1 / dành_dụm))
+            :purpose(t2 / tiếp_tục
+                :topic(a / and
+                    :op1(h / học
+                        :theme(v / văn_hóa))
+                    :op2(v1 / vào
+                        :op2(đ / đại_học)))))))
+
+REF : có em trở về còn quyết_tâm dùng tiền dành_dụm tiếp_tục học văn_hóa , vào đại_học " .
+HYP : em quyết_tâm dùng văn_hóa học để tiếp_tục vào đại_học và vào đại_học , em trở .
+================================================================================
+
+[#031]  BLEU= 27.8  chrF++= 55.1  METEOR= 72.1
+
+SRC (original sentence): ngôi nhà của Ama Công .
+
+AMR Graph:
+(n1 / nhà
+    :classifier(n / ngôi)
+    :poss(p / person
+        :wiki -
+        :name(n2 / name
+            :op2(wz2 / Công)
+            :op1(wz3 / Ama))))
+
+REF : ngôi nhà của ama_công .
+HYP : ngôi nhà của người , ama .
+================================================================================
+
+[#099]  BLEU= 27.8  chrF++= 47.4  METEOR= 46.7
+
+SRC (original sentence): nhìn căn chòi tạm bợ mà gia đình anh Đại cùng nhóm công nhân chống tiêu cực đang tá túc , chúng tôi không khỏi chạnh lòng .
+
+AMR Graph:
+(c6 / chạnh_lòng
+    :reason(n / nhìn
+        :theme(c1 / chòi
+            :classifier(c / căn)
+            :mod(t / tạm_bợ)
+            :location-of(t2 / tá_túc
+                :tense(đ1 / đang)
+                :agent(wz1 / and
+                    :op1(g / gia_đình
+                        :poss(wz2 / person
+                            :wiki -
+                            :name(wz4 / name
+                                :op1(a / anh)
+                                :op2(đ / Đại))))
+                    :op2(n1 / nhóm
+                        :mod(c3 / công_nhân)
+                        :agent-of(c4 / chống)
+                        :patient(t1 / tiêu_cực))))))
+    :pivot(c5 / chúng_tôi)
+    :manner(k1 / khỏi
+        :polarity -))
+
+REF : nhìn căn chòi tạm_bợ mà gia_đình anh đại cùng nhóm công_nhân chống tiêu_cực đang tá_túc , chúng_tôi không khỏi chạnh_lòng .
+HYP : chúng_tôi là những nhóm tiêu_cực , những nhóm tiêu_cực , những nhóm công_nhân đang tá_túc , nhìn nhìn những căn , chúng_tôi đang khỏi căn , chúng_tôi không khỏi .
+================================================================================
+
+[#016]  BLEU= 27.7  chrF++= 51.9  METEOR= 42.1
+
+SRC (original sentence): dự kiến từ nay đến năm 2007 sẽ hoàn thành phổ cập thpt .
+
+AMR Graph:
+(h / hoàn_thành
+    :source(d / dự_kiến
+        :time(dx / date-interval
+            :op1(d2 / date-entity
+                :year 2005)
+            :op2(d3 / date-entity
+                :year 2007)))
+    :tense(s / sẽ)
+    :topic(p / phổ_cập
+        :theme(t1 / thpt)))
+
+REF : dự_kiến từ nay đến năm 2007 sẽ hoàn_thành phổ_cập thpt .
+HYP : sẽ hoàn_thành phổ_cập về sự phổ_cập phổ_cập , những dự_kiến phổ_cập từ năm 2005 .
+================================================================================
+
+[#054]  BLEU= 27.6  chrF++= 50.4  METEOR= 35.2
+
+SRC (original sentence): anh Đu thì vui mừng thông báo con heo con đi mượn ấy giờ đã thành mẹ của một bầy con ...
+
+AMR Graph:
+(t1 / thông_báo
+    :manner(v / vui_mừng)
+    :topic(t2 / thành
+        :patient(h / heo
+            :classifier(c / con)
+            :mod(c1 / con)
+            :patient-of(đ1 / đi
+                :compound(m / mượn))
+            :mod(ấ / ấy))
+        :tense(đ2 / đã)
+        :time(wz1 / now)
+        :result(wz2 / have-rel-role-91
+            :ARG2(m1 / mẹ)
+            :ARG1(b / bầy
+                :compound(c3 / con)
+                :quant 1)))
+    :agent(wz4 / person
+        :name(wz5 / name
+            :op1(a / anh)
+            :op2(đ / Đu))
+        :wiki -))
+
+REF : anh đu thì vui_mừng thông_báo con heo con đi mượn ấy giờ đã thành mẹ của một bầy con ...
+HYP : anh vui_mừng thông_báo vui_mừng khi đã thành một con heo con đã đi mượn .
+================================================================================
+
+[#027]  BLEU= 27.4  chrF++= 51.7  METEOR= 50.1
+
+SRC (original sentence): sau chiến tranh đi tháo gỡ bom mìn .
+
+AMR Graph:
+(đ / đi
+    :compound(t / tháo_gỡ
+        :patient(b / bom
+            :mod(m / mìn)))
+    :time(a / after
+        :op1(c / chiến_tranh)))
+
+REF : sau chiến_tranh đi tháo_gỡ bom_mìn .
+HYP : sau chiến_tranh , đã đi theo bom mìn .
+================================================================================
+
+[#125]  BLEU= 27.4  chrF++= 49.7  METEOR= 39.0
+
+SRC (original sentence): đừng để người dân đặt cược cho niềm tin !
+
+AMR Graph:
+(đ1 / để
+    :mode imperative
+    :beneficiary-of(đ2 / đặt_cược
+        :beneficiary-arg0(n / người
+            :compound(d / dân))
+        :goal(n1 / niềm
+            :compound(t / tin))))
+
+REF : đừng để người_dân đặt_cược cho niềm tin !
+HYP : người dân đặt_cược của để để niềm tin .
+================================================================================
+
+[#011]  BLEU= 27.3  chrF++= 53.2  METEOR= 62.8
+
+SRC (original sentence): mất hai cánh tay , một mắt .
+
+AMR Graph:
+(m / mất
+    :theme(a / and
+        :op1(c / cánh_tay
+            :quant 2)
+        :op2(m2 / mắt
+            :quant 1)))
+
+REF : mất hai cánh_tay , một mắt .
+HYP : việc mất 2 cánh_tay và một mắt .
+================================================================================
+
+[#018]  BLEU= 27.0  chrF++= 46.5  METEOR= 48.5
+
+SRC (original sentence): tôi nghe câu chuyện anh Thanh cho anh Đu mượn chú heo con .
+
+AMR Graph:
+(n / nghe
+    :agent(t / tôi)
+    :theme(c / câu_chuyện
+        :theme-of(c1 / cho
+            :agent(p / person
+                :name(nx / name
+                    :op1(a / anh)
+                    :op2(t1 / Thanh))
+                :wiki -)
+            :beneficiary-arg2(p2 / person
+                :agent-of(m / mượn
+                    :theme(h / heo
+                        :classifier(c2 / chú)
+                        :mod(c3 / con)))
+                :wiki -
+                :name(n1 / name
+                    :op1(a1 / anh)
+                    :op2(đ / Đu))))))
+
+REF : tôi nghe câu_chuyện anh thanh cho anh đu_mượn chú heo con .
+HYP : tôi nghe câu_chuyện rồi , anh cho chú mượn .
+================================================================================
+
+[#034]  BLEU= 26.9  chrF++= 52.5  METEOR= 61.6
+
+SRC (original sentence): " hồi ấy đây là vùng giao tranh ác liệt - ông kể - ngày nào cũng có người chết vì bom đạn .
+
+AMR Graph:
+(k / kể
+    :agent(ô / ông)
+    :topic(a / and
+        :op1(v / vùng
+            :time(h / hồi
+                :mod(ấ / ấy))
+            :domain(đ / đây)
+            :theme-of(g / giao_tranh
+                :manner(á / ác_liệt)))
+        :op2(c1 / có
+            :time(n / ngày
+                :mod(n1 / nào))
+            :theme(n2 / người
+                :patient-of(c2 / chết
+                    :reason(b / bom_đạn
+                        :prep(v1 / vì)))))))
+
+REF : " hồi ấy đây là vùng giao_tranh ác_liệt - ông kể - ngày nào cũng có người chết vì bom_đạn .
+HYP : ông kể rằng đây là vùng tay ác_liệt , đây có người chết , và ngày nào có người chết , vì bom_đạn .
+================================================================================
+
+[#127]  BLEU= 26.8  chrF++= 42.7  METEOR= 40.9
+
+SRC (original sentence): ông Hải cũng chỉ đạo sở gtcc báo cáo về xử lý tiêu cực ở công trình này .
+
+AMR Graph:
+(c1 / chỉ_đạo
+    :beneficiary-of(b / báo_cáo
+        :beneficiary(s / sở
+            :compound(g / gtcc))
+        :topic(x / xử_lý
+            :theme(t / tiêu_cực)
+            :goal(c2 / công_trình
+                :mod(n / này))))
+    :agent(p / person
+        :name(n1 / name
+            :op1(ô / ông)
+            :op2(h / Hải))
+        :wiki -))
+
+REF : ông hải cũng chỉ_đạo sở gtcc báo_cáo về xử_lý tiêu_cực ở công_trình này .
+HYP : báo_cáo sở xử_lý tiêu_cực được xử_lý tiêu_cực đối_với công_trình này được xử_lý tiêu_cực .
+================================================================================
+
+[#095]  BLEU= 26.0  chrF++= 39.4  METEOR= 51.3
+
+SRC (original sentence): theo ông Hải , đây là vấn đề bức xúc của tp. .
+
+AMR Graph:
+(t / theo
+    :topic(v / vấn_đề
+        :domain(đ / đây)
+        :mod(b / bức_xúc)
+        :poss(t1 / tp.))
+    :source(wz1 / person
+        :name(wz2 / name
+            :op1(ô / ông)
+            :op2(h / Hải))
+        :wiki -))
+
+REF : theo ông hải , đây là vấn_đề bức_xúc của tp . .
+HYP : theo vấn_đề của ông , đây là vấn_đề , đây là những vấn_đề mới .
+================================================================================
+
+[#069]  BLEU= 25.7  chrF++= 54.8  METEOR= 59.3
+
+SRC (original sentence): anh khẳng định : " trong vụ kiện này , tiền bạc đối với tôi không phải là tất cả , dù gia đình tôi đang rất túng quẫn " .
+
+AMR Graph:
+(k / khẳng_định
+    :agent(a / anh)
+    :topic(t3 / tất_cả
+        :setting(v / vụ
+            :compound(k1 / kiện)
+            :mod(n / này))
+        :domain(t1 / tiền_bạc)
+        :goal(t2 / tôi)
+        :concession(t5 / túng_quẫn
+            :pivot(g / gia_đình
+                :poss t2)
+            :tense(đ1 / đang)
+            :degree(wz2 / very))
+        :polarity -))
+
+REF : anh khẳng_định : " trong vụ kiện này , tiền_bạc đối_với tôi không phải là tất_cả , dù gia_đình tôi đang rất túng_quẫn " .
+HYP : anh khẳng_định rằng tiền_bạc của tôi không phải tất_cả vụ kiện này , nhưng gia_đình của tôi đang rất tất_cả .
+================================================================================
+
+[#065]  BLEU= 25.4  chrF++= 45.6  METEOR= 48.7
+
+SRC (original sentence): dự án này đã được ubnd tỉnh Phú Yên phê duyệt và giao cho ubnd huyện Sông Cầu thực hiện .
+
+AMR Graph:
+(a / and
+    :op1(p1 / phê_duyệt
+        :patient(d / dự_án
+            :mod(n / này))
+        :tense(đ / đã)
+        :modality(đ1 / được)
+        :agent(u / ubnd
+            :mod(wz1 / province
+                :wiki(p / Phú_Yên)
+                :name(wz2 / name
+                    :op1(wz3 / Phú)
+                    :op2(wz4 / Yên)))))
+    :op2(g / giao
+        :goal(u1 / ubnd
+            :agent-of(t1 / thực_hiện)
+            :mod(wz5 / district
+                :wiki(s / Sông_Cầu)
+                :name(wz6 / name
+                    :op1(wz7 / Sông)
+                    :op2(wz8 / Cầu))))
+        :agent u
+        :patient d))
+
+REF : dự_án này đã được ubnd tỉnh phú_yên phê_duyệt và giao cho ubnd huyện sông_cầu thực_hiện .
+HYP : dự_án này đã được phê_duyệt , và giao với các ubnd , thực_hiện , và giao với các lệnh sông , và thực_hiện được thực_hiện .
+================================================================================
+
+[#073]  BLEU= 25.3  chrF++= 42.2  METEOR= 30.5
+
+SRC (original sentence): cũng như số phận của vợ chồng anh Đại , những công nhân đứng ra tố cáo tiêu cực ở đường liên cảng a5 ngày xưa bây giờ phiêu bạt khắp nơi .
+
+AMR Graph:
+(p / phiêu_bạt
+    :compared-to(s / số_phận
+        :poss(v / vợ_chồng
+            :mod(wz1 / person
+                :name(wz2 / name
+                    :op1(a / anh)
+                    :op2(đ / Đại))
+                :wiki -)))
+    :agent(c2 / công_nhân
+        :agent-of(t / tố_cáo
+            :patient(t1 / tiêu_cực
+                :location(đ2 / đường
+                    :mod(l / liên
+                        :compound(c3 / cảng))
+                    :mod(a1 / a5)))
+            :time(wz4 / past)))
+    :location(k / khắp_nơi)
+    :time(wz5 / now))
+
+REF : cũng như số_phận của vợ_chồng anh đại , những công_nhân đứng ra tố_cáo tiêu_cực ở đường liên_cảng a5 ngày_xưa bây_giờ phiêu_bạt khắp_nơi .
+HYP : bây_giờ công_nhân tố_cáo tiêu_cực trên đường liên cảng , công_nhân khắp_nơi khắp_nơi , số_phận vợ_chồng người anh .
+================================================================================
+
+[#118]  BLEU= 24.9  chrF++= 41.8  METEOR= 57.4
+
+SRC (original sentence): nói rồi anh cán bộ ôm tập hồ sơ đi .
+
+AMR Graph:
+(a2 / and
+    :op1(n / nói
+        :agent a)
+    :op2(ô / ôm
+        :agent(a / anh
+            :mod(c / cán_bộ))
+        :theme(t / tập
+            :mod(h / hồ_sơ))
+        :manner(đ / đi)))
+
+REF : nói rồi anh cán_bộ ôm tập hồ_sơ đi .
+HYP : anh nói anh cán_bộ và ôm đi .
+================================================================================
+
+[#013]  BLEU= 24.7  chrF++= 42.8  METEOR= 50.8
+
+SRC (original sentence): hai lão nông - một cánh tay còn nguyên vẹn - đã dựng lên hai gia đình gương mẫu .
+
+AMR Graph:
+(d / dựng
+    :agent(l / lão_nông
+        :mod(n / nguyên_vẹn
+            :domain(c / cánh_tay
+                :quant 1))
+        :quant 2)
+    :tense(đ / đã)
+    :compound(l1 / lên)
+    :theme(g / gia_đình
+        :mod(g1 / gương_mẫu)
+        :quant 2))
+
+REF : hai lão_nông - một cánh_tay còn nguyên_vẹn - đã dựng lên hai gia_đình gương_mẫu .
+HYP : hai gia_đình đã dựng lên , hai gia_đình đã bị dựng lên , một cánh_tay .
+================================================================================
+
+[#001]  BLEU= 24.2  chrF++= 44.4  METEOR= 44.3
+
+SRC (original sentence): tôi nhớ lời anh chủ tịch xã Bùi Văn Luyến nhắc đi nhắc lại : " coi bộ nhỏ nhưng quan trọng lắm !
+
+AMR Graph:
+(n / nhớ
+    :pivot(t / tôi)
+    :theme(l / lời
+        :poss(c / chủ_tịch
+            :classifier(a / anh)
+            :mod(x / xã)
+            :agent-of(n1 / nhắc
+                :compound(đ / đi)
+                :compound(n2 / nhắc)
+                :compound(l1 / lại)
+                :topic(cx / contrast-01
+                    :ARG1(n3 / nhỏ)
+                    :ARG2(q / quan_trọng
+                        :degree(l2 / lắm))))
+            :mod(p / person
+                :name(nx / name
+                    :op2(wz1 / Văn)
+                    :op3(wz2 / Luyến)
+                    :op1(wz3 / Bùi))
+                :wiki -))))
+
+REF : tôi nhớ lời anh chủ_tịch xã bùi_văn_luyến nhắc_đi nhắc_lại : " coi_bộ nhỏ nhưng quan_trọng lắm !
+HYP : tôi nhớ lời anh , xã chủ_tịch , anh , chủ_tịch nhắc , nhưng quan_trọng lắm , quan_trọng lắm .
+================================================================================
+
+[#017]  BLEU= 23.0  chrF++= 48.1  METEOR= 54.4
+
+SRC (original sentence): con của " thép " .
+
+AMR Graph:
+(c / con
+    :poss(t / thép))
+
+REF : con của " thép " .
+HYP : con của thép .
+================================================================================
+
+[#116]  BLEU= 22.7  chrF++= 51.5  METEOR= 59.6
+
+SRC (original sentence): anh chị em chỗ tôi sống đều rất vui mừng , nhưng có lẽ đó chỉ là những chính sách .
+
+AMR Graph:
+(cx3 / contrast-01
+    :ARG1(v / vui_mừng
+        :pivot(a / anh_chị_em
+            :location(c / chỗ
+                :agent-of(s / sống
+                    :agent(t / tôi))))
+        :degree(r / rất))
+    :ARG2(c3 / chính_sách
+        :modality(c1 / có_lẽ)
+        :domain(đ1 / đó)
+        :degree(c2 / chỉ)
+        :quant(n1 / những)))
+
+REF : anh_chị_em chỗ tôi sống đều rất vui_mừng , nhưng có_lẽ đó chỉ là những chính_sách .
+HYP : chỗ vui_mừng ở chỗ tôi sống , có_lẽ những chính_sách chỉ là chính_sách đó .
+================================================================================
+
+[#124]  BLEU= 22.6  chrF++= 40.8  METEOR= 31.9
+
+SRC (original sentence): trường hợp nghiên cứu của vn mang tựa đề " tác động của phát triển cơ sở hạ tầng đối với giảm nghèo nông thôn " .
+
+AMR Graph:
+(m / mang
+    :theme(t / trường_hợp
+        :mod(n / nghiên_cứu)
+        :poss(v / vn))
+    :topic(t1 / tựa_đề
+        :wiki -
+        :name(n2x / name
+            :op1(t2 / tác_động)
+            :op2(c1 / của)
+            :op3(p / phát_triển)
+            :op4(c2 / cơ_sở_hạ_tầng)
+            :op5(đ / đối_với)
+            :op6(g / giảm)
+            :op7(n1 / nghèo)
+            :op8(n2 / nông_thôn))))
+
+REF : trường_hợp nghiên_cứu của vn mang tựa_đề " tác_động của phát_triển cơ_sở_hạ_tầng đối_với giảm nghèo nông_thôn " .
+HYP : các trường_hợp nghiên_cứu được mang các trường_hợp nghiên_cứu giảm , tác_động nông_thôn đối_với .
+================================================================================
+
+[#043]  BLEU= 22.2  chrF++= 48.1  METEOR= 47.5
+
+SRC (original sentence): bán thuốc giá cao , công ty Sanofi phải giải trình .
+
+AMR Graph:
+(o / obligate-01
+    :topic(g1 / giải_trình
+        :topic(b / bán
+            :theme(t / thuốc)
+            :manner(g / giá
+                :mod(c / cao)))
+        :agent(cx / company  
+            :name(n / name
+                :op1(s / Sanofi))
+            :wiki -)))
+
+REF : bán thuốc giá cao , công_ty sanofi phải giải_trình .
+HYP : phải giải_trình , company giải_trình về việc bán thuốc cao .
+================================================================================
+
+[#040]  BLEU= 21.8  chrF++= 36.9  METEOR= 48.1
+
+SRC (original sentence): giờ nó đi làm có chút vốn , lấy đó mà học tiếp " .
+
+AMR Graph:
+(đ / đi
+    :agent(n / nó)
+    :compound(l / làm)
+    :time(n1 / now)
+    :purpose(a / and
+        :op1(c / có
+            :theme(v / vốn))
+        :op2(l1 / lấy
+            :theme(đ1 / đó)
+            :purpose(h / học
+                :compound(t / tiếp)))))
+
+REF : giờ nó đi làm có chút vốn , lấy đó mà học tiếp " .
+HYP : bây_giờ nó đi làm để có vốn và lấy đó .
+================================================================================
+
+[#106]  BLEU= 21.4  chrF++= 55.6  METEOR= 60.0
+
+SRC (original sentence): lao động tiếp tục bị bán tứ tán .
+
+AMR Graph:
+(t / tiếp_tục
+    :theme(b1 / bán
+        :beneficiary-arg1(l / lao_động)
+        :modality(b / bị)
+        :manner(t1 / tứ_tán)))
+
+REF : lao_động tiếp_tục bị bán tứ_tán .
+HYP : tiếp_tục bán lao_động bị bán theo lao_động .
+================================================================================
+
+[#102]  BLEU= 21.2  chrF++= 55.2  METEOR= 63.3
+
+SRC (original sentence): chỉ còn anh Đại và bốn người khác .
+
+AMR Graph:
+(c1 / còn
+    :degree(c / chỉ)
+    :pivot(a2 / and
+        :op2(n / người
+            :mod(k / khác)
+            :quant 4)
+        :op1(p / person
+            :name(n2 / name
+                :op1(a / anh)
+                :op2(đ / Đại)))))
+
+REF : chỉ còn anh đại và bốn người khác .
+HYP : chỉ còn anh , 4 người khác , 4 người khác .
+================================================================================
+
+[#044]  BLEU= 21.0  chrF++= 37.6  METEOR= 38.9
+
+SRC (original sentence): không phải phép thần kỳ biến quê hương từ chỗ cay cực nhất vinh dự nhận danh hiệu tập thể " anh hùng lao động thời kỳ đổi mới " sau 15 năm đổi mới .
+
+AMR Graph:
+(p1 / phép
+    :modality(p / phải
+        :polarity -)
+    :mod(t / thần_kỳ)
+    :theme-of(b / biến
+        :patient(q / quê_hương)
+        :source(c / chỗ
+            :prep(t1 / từ)
+            :mod(c1 / cay_cực
+                :degree(n / nhất)))
+        :result(n1 / nhận
+            :manner(v / vinh_dự)
+            :theme(d / danh_hiệu
+                :mod(t2 / tập_thể
+                    :mod(a / anh_hùng
+                        :compound(l / lao_động)
+                        :mod(t3 / thời_kỳ
+                            :mod(đ / đổi_mới))))))
+        :time(ax / after
+            :op1(n2 / năm
+                :quant 15
+                :theme-of(đ1 / đổi_mới)))))
+
+REF : không phải phép_thần kỳ_biến quê_hương từ chỗ cay_cực nhất vinh_dự nhận danh_hiệu tập_thể " anh_hùng lao_động thời_kỳ đổi_mới " sau 15 năm đổi_mới .
+HYP : trong 15 năm đổi_mới , không phải phép từ thời_kỳ đổi_mới của thời_kỳ năm đổi_mới , và biến từ những chỗ tập_thể , được biến từ chỗ nhận được phép từ chỗ năm đổi_mới nhất , và biến phép từ chỗ .
+================================================================================
+
+[#088]  BLEU= 20.7  chrF++= 42.4  METEOR= 42.5
+
+SRC (original sentence): thế rồi hết vụ chống tiêu cực đến việc anh Đại đeo đuổi vụ kiện , của cải trong nhà lần lượt đội nón ra đi .
+
+AMR Graph:
+(wz1 / and
+    :op2(đ3 / đội_nón_ra_đi
+        :patient(c1 / của_cải
+            :location(n / nhà))
+        :manner(l / lần_lượt)
+        :cause(wz2 / and
+            :op1(v / vụ
+                :mod(c / chống
+                    :patient(t1 / tiêu_cực)))
+            :op2(v1 / việc
+                :mod(đ2 / đeo_đuổi
+                    :patient(v2 / vụ
+                        :compound(k / kiện))
+                    :time(wz3 / after
+                        :op1(wz4 / v))
+                    :agent(wz5 / person
+                        :name(wz6 / name
+                            :op1(a / anh)
+                            :op2(đ1 / Đại))
+                        :wiki -))))))
+
+REF : thế rồi hết vụ chống tiêu_cực đến việc anh đại đeo_đuổi vụ kiện , của_cải trong nhà lần_lượt đội nón ra đi .
+HYP : và anh , anh , vụ kiện chống tiêu_cực , lần_lượt là vì vụ kiện chống kiện tiêu_cực , và việc việc đeo_đuổi vụ kiện tiêu_cực trong nhà .
+================================================================================
+
+[#033]  BLEU= 20.3  chrF++= 40.8  METEOR= 54.2
+
+SRC (original sentence): cứ nhà nào có người ốm đau , bệnh hoạn anh đều có mặt .
+
+AMR Graph:
+(c2 / có_mặt
+    :location(n / nhà
+        :mod(n1 / nào)
+        :pivot-of(c1 / có
+            :theme(n2 / người
+                :mod(o / or
+                    :op1(ố / ốm_đau)
+                    :op2(b / bệnh_hoạn)))))
+    :pivot(a / anh)
+    :degree(đ / đều))
+
+REF : cứ nhà nào có người ốm_đau , bệnh_hoạn anh đều có_mặt .
+HYP : anh đều có_mặt những người có những người , có những người đều có_mặt , như nhà nào .
+================================================================================
+
+[#021]  BLEU= 19.8  chrF++= 47.1  METEOR= 64.4
+
+SRC (original sentence): ai muốn giữ nghề truyền thống được tạo điều kiện vay vốn .
+
+AMR Graph:
+(t1 / tạo
+    :beneficiary-arg0(a / ai
+        :pivot-of(m / muốn
+            :topic(g / giữ
+                :theme(n / nghề
+                    :mod(t / truyền_thống)))))
+    :theme(đ1 / điều_kiện)
+    :purpose(v / vay
+        :theme(v1 / vốn))
+    :modality +)
+
+REF : ai muốn giữ nghề truyền_thống được tạo điều_kiện vay vốn .
+HYP : ai làm điều_kiện cho vay vốn muốn giữ nghề .
+================================================================================
+
+[#003]  BLEU= 19.6  chrF++= 46.0  METEOR= 46.3
+
+SRC (original sentence): chủ trương tốt nhưng dân không hiểu , không hưởng ứng thì cũng chịu thua !
+
+AMR Graph:
+(c2 / chịu_thua
+    :concession(c / chủ_trương
+        :mod(t / tốt)
+        :mod(a / and
+            :op1(h / hiểu
+                :pivot(d / dân)
+                :polarity -)
+            :op2(h1 / hưởng_ứng
+                :agent d
+                :polarity -))))
+
+REF : chủ_trương tốt nhưng dân không hiểu , không hưởng_ứng thì cũng chịu_thua !
+HYP : chủ_trương tốt , nó là , chủ_trương dân không hiểu , dân không hiểu , chủ_trương và không phải .
+================================================================================
+
+[#012]  BLEU= 19.6  chrF++= 29.8  METEOR= 22.2
+
+SRC (original sentence): một tập thể vững mạnh còn nhờ " đầu tàu " .
+
+AMR Graph:
+(n / nhờ
+    :beneficiary-arg0(t / tập_thể
+        :mod(v / vững_mạnh)
+        :quant 1)
+    :theme(đ / đầu_tàu))
+
+REF : một tập_thể vững_mạnh còn nhờ " đầu_tàu " .
+HYP : nhờ một tập_thể nhờ một tập_thể nhờ tập_thể .
+================================================================================
+
+[#114]  BLEU= 19.3  chrF++= 34.3  METEOR= 39.8
+
+SRC (original sentence): chị ta đon đả cầm hộ chiếu và tiền rồi bấm điện thoại .
+
+AMR Graph:
+(a / and
+    :op1(c1 / cầm
+        :agent(c / chị_ta)
+        :manner(đ / đon_đả)
+        :theme(a2 / and
+            :op1(h / hộ_chiếu)
+            :op2(t / tiền)))
+    :op2(b / bấm
+        :theme(đ1 / điện_thoại)
+        :agent c))
+
+REF : chị ta đon_đả cầm hộ_chiếu và tiền rồi bấm điện_thoại .
+HYP : các chị_ta cầm hộ_chiếu , tiền , tiền , tiền và tiền .
+================================================================================
+
+[#023]  BLEU= 18.9  chrF++= 34.7  METEOR= 48.9
+
+SRC (original sentence): gặp những đứa con của quê hương này , tôi bị bất ngờ bởi sức sống mãnh liệt .
+
+AMR Graph:
+(b1 / bất_ngờ
+    :time(g / gặp
+        :goal(c / con
+            :classifier(đ / đứa)
+            :poss(q / quê_hương
+                :mod(n1 / này)))
+        :agent t)
+    :pivot(t / tôi)
+    :reason(s / sức_sống
+        :prep(b2 / bởi)
+        :mod(m / mãnh_liệt))
+    :modality +)
+
+REF : gặp những đứa con của quê_hương này , tôi bị bất_ngờ bởi sức_sống mãnh_liệt .
+HYP : tôi vừa bất_ngờ khi gặp mãnh_liệt , bởi gặp con đứa này , nó gặp mãnh_liệt .
+================================================================================
+
+[#076]  BLEU= 18.8  chrF++= 36.4  METEOR= 35.8
+
+SRC (original sentence): ở đó có đến 13 con người chen chúc nhau sống trong đó .
+
+AMR Graph:
+(s / sống
+    :location(đ / đó)
+    :agent(c1 / con_người
+        :quant(1 / 13))
+    :manner(c2 / chen_chúc
+        :goal(n / nhau)))
+
+REF : ở đó có đến 13 con_người chen_chúc nhau sống trong đó .
+HYP : 13 con_người sống đó , 13 con_người sống theo nhau .
+================================================================================
+
+[#037]  BLEU= 17.8  chrF++= 37.4  METEOR= 52.0
+
+SRC (original sentence): sẽ tổ chức phố đi bộ tại Hội An .
+
+AMR Graph:
+(t / tổ_chức
+    :tense(s / sẽ)
+    :theme(p / phố
+        :theme-of(đ / đi
+            :compound(b / bộ)))
+    :location(c / city
+        :prep(t1 / tại)
+        :name(n / name
+            :op2(wz1 / An)
+            :op1(wz2 / Hội))
+        :wiki(wz3 / Hội_An)))
+
+REF : sẽ tổ_chức phố đi bộ tại hội_an .
+HYP : phố sẽ có tổ_chức đi bộ , tại city :
+================================================================================
+
+[#077]  BLEU= 17.6  chrF++= 38.6  METEOR= 31.8
+
+SRC (original sentence): wb giới thiệu mô hình xóa đói giảm nghèo của vn cho các nước đang phát triển .
+
+AMR Graph:
+(g / giới_thiệu
+    :agent(w / wb)
+    :patient(m / mô_hình
+        :purpose(x / xóa_đói_giảm_nghèo)
+        :poss(wz1 / country
+            :wiki(wz2 / Việt_Nam)
+            :name(wz3 / name
+                :op2(wz4 / Nam)
+                :op1(wz5 / Việt))))
+    :beneficiary-arg1(n / nước
+        :theme-of(p / phát_triển
+            :tense(đ / đang))))
+
+REF : wb giới_thiệu mô_hình xóa_đói_giảm_nghèo của vn cho các nước_đang phát_triển .
+HYP : nước đang phát_triển nước , mô_hình mô_hình của việt_nam giới_thiệu , mô_hình giới_thiệu , mô_hình đang phát_triển .
+================================================================================
+
+[#115]  BLEU= 17.5  chrF++= 35.8  METEOR= 36.7
+
+SRC (original sentence): trong thâm tâm tôi bỗng thấy vừa buồn , vừa tủi , vừa xót xa .
+
+AMR Graph:
+(t3 / thấy
+    :source(t1 / thâm_tâm)
+    :pivot(t2 / tôi)
+    :degree(b / bỗng)
+    :theme(a / and
+        :op1(b1 / buồn
+            :domain t
+            :time(bx / before))
+        :op2(t4 / tủi
+            :time(b2 / before)
+            :domain t)
+        :op3(x / xót_xa
+            :domain t
+            :time(b3 / before))))
+
+REF : trong thâm_tâm tôi bỗng thấy vừa buồn , vừa tủi , vừa xót_xa .
+HYP : tôi bỗng buồn khi tôi vừa buồn , tôi bỗng , tôi đã xót_xa , tôi đã xót_xa .
+================================================================================
+
+[#112]  BLEU= 17.1  chrF++= 37.6  METEOR= 42.1
+
+SRC (original sentence): đổi hộ chiếu hả , hay làm giấy thông hành về nước ?
+
+AMR Graph:
+(a / and
+    :op1(đ / đổi
+        :theme(h / hộ_chiếu)
+        :mode interrogative)
+    :op2(l / làm
+        :theme(g / giấy_thông_hành)
+        :purpose(v / về
+            :goal(n / nước))
+        :mode interrogative))
+
+REF : đổi hộ_chiếu hả , hay làm giấy thông_hành về nước ?
+HYP : - có đổi hộ_chiếu về về về nước , và làm hộ_chiếu , chẳng ?
+================================================================================
+
+[#085]  BLEU= 17.0  chrF++= 36.6  METEOR= 32.6
+
+SRC (original sentence): hơn nữa giá cả phải được ủy ban tỉnh cho phép .
+
+AMR Graph:
+(wz1 / obligate-01
+    :mod(h / hơn_nữa)
+    :topic(c / cho
+        :patient(g / giá_cả)
+        :agent(ủ / ủy_ban
+            :mod(t / tỉnh))
+        :compound(p1 / phép)
+        :modality +))
+
+REF : hơn_nữa giá_cả phải được ủy ban tỉnh cho_phép .
+HYP : hơn_nữa , giá_cả tỉnh phải cho giá_cả tỉnh được cho .
+================================================================================
+
+[#080]  BLEU= 16.3  chrF++= 35.7  METEOR= 31.9
+
+SRC (original sentence): phú yên : cán bộ làm sai , dân lãnh đủ .
+
+AMR Graph:
+(l1 / lãnh
+    :reason(l / làm
+        :agent(c / cán_bộ)
+        :manner(s / sai))
+    :patient(d / dân)
+    :manner(đ / đủ)
+    :location(wz1 / province
+        :name(wz2 / name
+            :op2(wz3 / Yên)
+            :op1(wz4 / Phú))
+        :wiki(wz5 / Phú_Yên)))
+
+REF : phú_yên : cán_bộ làm sai , dân lãnh_đủ .
+HYP : cán_bộ dân làm sai , đủ sai , điều này một_cách sai .
+================================================================================
+
+[#067]  BLEU= 16.1  chrF++= 38.5  METEOR= 25.0
+
+SRC (original sentence): như chuyện dân chắt chiu xây dựng gần 500 căn nhà tình nghĩa , tình thương ...
+
+AMR Graph:
+(c / chuyện
+    :topic(c1 / chắt_chiu
+        :agent(d / dân)
+        :purpose(x / xây_dựng
+            :result-arg1(wz1 / nhà
+                :classifier(c2 / căn
+                    :quant(wz2 / approximate-quantity
+                        :quant 500))
+                :mod(wz4 / and
+                    :op2(t / tình_thương)
+                    :op1(wz5 / tình_nghĩa))))))
+
+REF : như chuyện dân chắt_chiu xây_dựng gần 500 căn nhà_tình_nghĩa , tình_thương ...
+HYP : chuyện dân dân 500 nhà , xây_dựng 500 nhà và tình_thương .
+================================================================================
+
+[#048]  BLEU= 16.1  chrF++= 23.8  METEOR= 35.5
+
+SRC (original sentence): hà nội : 98 % - 100 % người nghiện tái nghiện .
+
+AMR Graph:
+(t / tái_nghiện
+    :agent(n / người
+        :compound(n1 / nghiện)
+        :quant(p / percentage-entity
+            :ARG2(p2 / percentage-entity
+                :value 100)
+            :ARG1(p1 / percentage-entity
+                :value 98)))
+    :location(wz1 / city
+        :name(n2 / name
+            :op2(wz2 / Nội)
+            :op1(wz3 / Hà))
+        :wiki(wz4 / Hà_Nội)))
+
+REF : hà_nội : 98 % - 100 % người nghiện tái nghiện .
+HYP : hà_nội , 98 % 100 % 100 % 100 % city .
+================================================================================
+
+[#081]  BLEU= 16.0  chrF++= 42.0  METEOR= 38.7
+
+SRC (original sentence): chỉ còn vợ chồng anh cùng bốn người khác trong nhóm công nhân 20 người đó còn bám trụ lại ở Sài Gòn .
+
+AMR Graph:
+(b1 / bám_trụ
+    :compound(l / lại)
+    :agent(wz1 / and
+        :op1(v / vợ_chồng
+            :mod(a / anh))
+        :op2(n / người
+            :mod(k / khác)
+            :agent-of(wz2 / include-91
+                :theme(n1 / nhóm)
+                :mod(c3 / công_nhân
+                    :mod(n2 / người
+                        :quant 20)))
+            :quant 4))
+    :location(wz4 / city
+        :wiki(s / Sài_Gòn)
+        :name(wz5 / name
+            :op2(wz6 / Gòn)
+            :op1(wz7 / Sài)))
+    :mod(wz8 / still))
+
+REF : chỉ còn vợ_chồng anh cùng bốn người khác trong nhóm công_nhân 20 người đó còn bám_trụ lại ở sài_gòn .
+HYP : khi vợ_chồng anh , 4 người khác , công_nhân người khác , đã bám_trụ lại , khi 4 người khác , đã bám_trụ lại , nhóm công_nhân , nhóm công_nhân , nhóm công_nhân .
+================================================================================
+
+[#097]  BLEU= 15.9  chrF++= 39.5  METEOR= 43.5
+
+SRC (original sentence): khoán tự ái mang cưa ra về , Hải đuổi theo và hai bên có cãi vã nhau .
+
+AMR Graph:
+(wz1 / multi-sentence
+    :snt1(m / mang
+        :reason(t / tự_ái
+            :pivot p)
+        :theme(c / cưa)
+        :purpose(r / ra
+            :compound(v / về))
+        :agent(p / person
+            :wiki -
+            :name(wz4 / name
+                :op1(k / khoán))))
+    :snt2(đ / đuổi
+        :path(t1 / theo)
+        :patient p
+        :agent(p1 / person
+            :name(wz6 / name
+                :op1(h / Hải))
+            :wiki -))
+    :snt3(c2 / cãi_vã
+        :agent(b / bên
+            :quant 2)
+        :goal(n / nhau)))
+
+REF : khoán tự_ái mang cưa ra về , hải_đuổi theo và hai bên có cãi_vã nhau .
+HYP : person khoán , mang ra về về về về về về về , người khoán , cãi_vã đuổi theo theo theo bên , cãi_vã cãi_vã nhau .
+================================================================================
+
+[#060]  BLEU= 15.2  chrF++= 41.1  METEOR= 30.8
+
+SRC (original sentence): công trình mẫu ... thi công bê bối .
+
+AMR Graph:
+(t / thi_công
+    :patient(c / công_trình)
+    :mod(m / mẫu)
+    :manner(b / bê_bối))
+
+REF : công_trình mẫu ... thi_công bê_bối .
+HYP : công_trình là bê_bối , công_trình đều là bê_bối các mẫu .
+================================================================================
+
+[#093]  BLEU= 14.9  chrF++= 32.1  METEOR= 18.7
+
+SRC (original sentence): đề nghị anh Đại liên hệ với chúng tôi : công ty xây lắp & vật tư xây dựng , 93 nguyễn công trứ , q.1 , tp hcm .
+
+AMR Graph:
+(đ / đề_nghị
+    :beneficiary-arg0(wz1 / person
+        :agent-of(l / liên_hệ
+            :accompanier(wz2 / company
+                :location(wz3 / and
+                    :op3(wz4 / city
+                        :wiki(t / tp_hcm)
+                        :name(wz5 / name
+                            :op1(wz6 / tp)
+                            :op2(wz7 / HCM)))
+                    :op2(wz8 / district 
+                        :wiki -
+                        :name(wz10 / name
+                            :op1(wz11 / 1)))
+                    :op1(wz12 / street-address
+                        :name(wz13 / name
+                            :op1 93
+                            :op2(n / nguyễn_công_trứ))
+                        :wiki -))
+                :name(wz15 / name
+                    :op1(c1 / công_ty)
+                    :op2(x / xây_lắp)
+                    :op3(& / &)
+                    :op4(v1 / vật_tư
+                        :compound(x1 / xây_dựng)))
+                :wiki -))
+        :name(wz17 / name
+            :op1(a / anh)
+            :op2(đ1 / Đại))
+        :wiki -))
+
+REF : đề_nghị anh đại liên_hệ với chúng_tôi : công_ty xây_lắp & vật_tư xây_dựng , 93 nguyễn_công_trứ , q . 1 , tp hcm .
+HYP : đề_nghị anh , anh liên_hệ rằng , công_ty công_ty , , company , , công_ty , , , công_ty , company , city , và xây_dựng xây_dựng xây_dựng xây_dựng , anh ) .
+================================================================================
+
+[#126]  BLEU= 14.7  chrF++= 40.8  METEOR= 41.3
+
+SRC (original sentence): muốn biết đúng hay sai tòa phải nhờ ... hội đồng thẩm định .
+
+AMR Graph:
+(r / recommend-01
+    :purpose(m / muốn
+        :theme(b / biết
+            :agent t
+            :theme(a / and
+                :op1(đ / đúng)
+                :op2(s / sai)))
+        :agent t)
+    :theme(n / nhờ
+        :agent(t / tòa)
+        :beneficiary(h1 / hội_đồng
+            :mod(t1 / thẩm_định))))
+
+REF : muốn biết đúng hay sai_tòa phải nhờ ... hội_đồng thẩm_định .
+HYP : phải phải tòa muốn biết đúng , sai , sai , nhờ hội_đồng muốn nhờ sai .
+================================================================================
+
+[#032]  BLEU= 13.7  chrF++= 39.4  METEOR= 47.1
+
+SRC (original sentence): đó là ngôi nhà của một gia đình người Kinh dưới chân núi chư pah ( Gia Lai ) .
+
+AMR Graph:
+(n1 / nhà
+    :domain(đ / đó)
+    :classifier(n / ngôi)
+    :poss(g / gia_đình
+        :mod(n2 / người
+            :compound(e / ethnic-group
+                :name(n4 / name
+                    :op1(k / Kinh))
+                :wiki -))
+        :location(c1 / chân
+            :prep(d / dưới)
+            :mod(p / province
+                :name(n6 / name
+                    :op1(wz2 / Gia)
+                    :op2(wz3 / Lai))
+                :wiki(wz4 / Gia_Lai))
+            :compound(m / mountain
+                :name(n5 / name
+                    :op2(wz5 / Pah)
+                    :op1(wz6 / Chư))
+                :wiki -))
+        :quant 1))
+
+REF : đó là ngôi nhà của một gia_đình người kinh dưới chân núi chư_pah ( gia_lai ) .
+HYP : đó là một ngôi_sao của gia_đình người tên " ethnic-group kinh " dưới chân mountain của dưới chân mountain , sự chư .
+================================================================================
+
+[#074]  BLEU= 13.2  chrF++= 33.1  METEOR= 26.8
+
+SRC (original sentence): rùi đồng bào bị lũ lụt , hỏa hoạn , người thương binh ấy cũng lặn lội đi vận động ...
+
+AMR Graph:
+(đ1 / đi
+    :agent(n / người
+        :mod(t / thương_binh)
+        :mod(ấ / ấy))
+    :manner(l1 / lặn_lội)
+    :purpose(v / vận_động
+        :patient(wz1 / suffer-01
+            :patient(đ / đồng_bào)
+            :cause(wz2 / and
+                :op1(l / lũ_lụt)
+                :op2(h / hỏa_hoạn))))
+    :mod(wz3 / also))
+
+REF : rùi đồng_bào bị lũ_lụt , hỏa_hoạn , người thương_binh ấy cũng lặn_lội đi vận_động ...
+HYP : ngoài_ra , người ấy đi , vận_động , vận_động , lũ_lụt và hỏa_hoạn .
+================================================================================
+
+[#089]  BLEU= 12.9  chrF++= 37.5  METEOR= 44.6
+
+SRC (original sentence): thưa ông , sổ đỏ đã được giao cho người dân .
+
+AMR Graph:
+(g / giao
+    :patient(s / sổ_đỏ)
+    :tense(đ / đã)
+    :beneficiary-arg1(n / người
+        :compound(d / dân))
+    :modality +
+    :polite+(wz2 / sir))
+
+REF : thưa ông , sổ_đỏ đã được giao cho người_dân .
+HYP : người dân được giao , sir đã được giao .
+================================================================================
+
+[#090]  BLEU= 12.7  chrF++= 33.9  METEOR= 17.6
+
+SRC (original sentence): công nhân Trương Xuân Đại kiện báo Pháp Luật tp hcm .
+
+AMR Graph:
+(k / kiện
+    :agent(c / công_nhân
+        :mod(wz1 / person
+            :name(wz2 / name
+                :op3(wz3 / Đại)
+                :op2(wz4 / Xuân)
+                :op1(wz5 / Trương))
+            :wiki -))
+    :patient(b / báo
+        :mod(wz7 / organization 
+            :name(wz8 / name
+                :op3(t1 / tp
+                    :compound(h / hcm))
+                :op2(wz9 / Luật)
+                :op1(wz10 / Pháp))
+            :wiki -)))
+
+REF : công_nhân_trương xuân đại_kiện báo pháp_luật tp hcm .
+HYP : công_nhân kiện báo luật tên pháp , công_nhân , tp , tp .
+================================================================================
+
+[#105]  BLEU= 12.7  chrF++= 31.0  METEOR= 40.8
+
+SRC (original sentence): 206 ngày đêm khốn khổ .
+
+AMR Graph:
+(n / ngày_đêm
+    :quant 206
+    :mod(k / khốn_khổ))
+
+REF : 206 ngày_đêm khốn_khổ .
+HYP : một_cách khốn_khổ , khốn_khổ , khốn_khổ , và khốn_khổ .
+================================================================================
+
+[#083]  BLEU= 12.1  chrF++= 33.7  METEOR= 39.0
+
+SRC (original sentence): viết tiếp về vụ anh Trương Xuân Đại .
+
+AMR Graph:
+(v / viết
+    :manner(t / tiếp)
+    :topic(v2 / vụ
+        :poss(wz1 / person
+            :name(wz2 / name
+                :op1(a / anh)
+                :op2(wz3 / Trương)
+                :op3(wz4 / Xuân)
+                :op4(wz5 / Đại))
+            :wiki -)))
+
+REF : viết tiếp về vụ anh trương xuân_đại .
+HYP : viết vụ vụ anh , anh viết tiếp :
+================================================================================
+
+[#059]  BLEU= 12.0  chrF++= 39.3  METEOR= 44.7
+
+SRC (original sentence): đến nay ngôi nhà ngói ba gian vững chãi xây trên nền căn nhà lá .
+
+AMR Graph:
+(x / xây
+    :patient(n2 / nhà
+        :classifier(n1 / ngôi)
+        :compound(n3 / ngói
+            :mod(g / gian
+                :quant 3)))
+    :manner(v / vững_chãi)
+    :location(n4 / nền
+        :part-of(n5 / nhà
+            :classifier(c / căn)
+            :compound(l / lá)))
+    :time(wz2 / now))
+
+REF : đến nay ngôi nhà ngói ba gian vững_chãi xây trên nền căn nhà lá .
+HYP : bây_giờ , để xây các ngôi_sao , căn nhà lá gian , được xây trên nền nhà gian .
+================================================================================
+
+[#096]  BLEU= 11.9  chrF++= 47.9  METEOR= 54.3
+
+SRC (original sentence): thân mình chịu cực , chịu khổ đã quen không màng đến , nhưng thương nhất là hai đứa con .
+
+AMR Graph:
+(wz1 / contrast-01
+    :ARG1(m1 / màng
+        :manner(đ1 / đến)
+        :reason(wz2 / and
+            :op1(c / chịu
+                :pivot(t / thân
+                    :mod(m / mình))
+                :manner(c1 / cực))
+            :op2(c2 / chịu
+                :manner(k / khổ)
+                :pivot t)
+            :result(q / quen
+                :tense(đ / đã)))
+        :polarity -)
+    :ARG2(t1 / thương
+        :theme(c3 / con
+            :classifier(đ2 / đứa
+                :quant 2))
+        :degree(wz6 / most)))
+
+REF : thân mình chịu cực , chịu khổ đã quen không màng đến , nhưng thương nhất là hai đứa con .
+HYP : nhưng thân đứa hai người thương nhất , nhưng chịu thân mình chịu , và chịu khổ đến cách cho nó .
+================================================================================
+
+[#066]  BLEU= 11.6  chrF++= 29.4  METEOR= 23.0
+
+SRC (original sentence): mỗi thước " đất thép " đều thấm máu xương và mồ hôi nên chuyện con người lạ kỳ trên xã anh hùng vẫn còn dài .
+
+AMR Graph:
+(d / dài
+    :reason(t2 / thấm
+        :location(đ / đất
+            :unit(t / thước)
+            :mod(t1 / thép))
+        :mod(wz1 / all)
+        :theme(wz2 / and
+            :op1(m1 / máu_xương)
+            :op2(m2 / mồ_hôi)))
+    :domain(c / chuyện
+        :mod(c1 / con_người
+            :mod(l / lạ_kỳ)
+            :location(x / xã
+                :mod(a / anh_hùng))))
+    :mod(wz3 / still))
+
+REF : mỗi thước " đất thép " đều thấm máu_xương và mồ_hôi nên chuyện con_người lạ_kỳ trên xã anh_hùng vẫn còn dài .
+HYP : một chuyện con_người anh_hùng , chuyện con_người anh_hùng , chuyện con_người dài , tất_cả những chuyện con_người dài thấm , trong tất_cả những chuyện con_người dài , chuyện dài , và mồ_hôi .
+================================================================================
+
+[#101]  BLEU= 11.3  chrF++= 33.2  METEOR= 38.4
+
+SRC (original sentence): trong khi đó số người nhiễm hiv tại vn vẫn tiếp tục gia tăng .
+
+AMR Graph:
+(t2 / tiếp_tục
+    :time(k / khi
+        :mod(đ / đó))
+    :pivot(s / số
+        :mod(n / người)
+        :mod(n1 / nhiễm
+            :theme(h / hiv)))
+    :manner(g / gia_tăng))
+
+REF : trong khi đó số người nhiễm hiv tại vn vẫn tiếp_tục gia_tăng .
+HYP : khi đó nhiễm người các hiv tiếp_tục .
+================================================================================
+
+[#064]  BLEU= 11.2  chrF++= 29.7  METEOR= 27.2
+
+SRC (original sentence): dân Thái Mỹ cũng quen lắm hình ảnh phó chủ tịch hội cựu chiến binh xã kiêm tổ trưởng tổ nhân dân một mắt , lái xe máy bằng hai cùi tay .
+
+AMR Graph:
+(q / quen
+    :pivot(d / dân
+        :mod(wz1 / person
+            :wiki(t / Thái_Mỹ)
+            :name(wz2 / name
+                :op1(wz3 / Thái)
+                :op2(wz4 / Mỹ))))
+    :degree(l / lắm)
+    :theme(h / hình_ảnh
+        :poss(wz5 / person
+            :mod(l1 / lái
+                :theme(x1 / xe_máy)
+                :instrument(c3 / cùi_tay
+                    :quant 2))
+            :mod(wz7 / have-org-role-91
+                :ARG2(p / phó
+                    :compound(c1 / chủ_tịch))
+                :ARG1(h1 / hội
+                    :compound(c2 / cựu_chiến_binh)
+                    :poss(x / xã)))
+            :mod(wz8 / have-part-91
+                :ARG1(m1 / mắt)
+                :quant 1)
+            :mod(wz10 / have-org-role-91
+                :ARG2(t1 / tổ_trưởng)
+                :ARG1(t2 / tổ
+                    :compound(n / nhân_dân))))))
+
+REF : dân thái_mỹ cũng quen lắm hình_ảnh phó chủ_tịch hội cựu_chiến_binh xã kiêm tổ_trưởng tổ nhân_dân một mắt , lái_xe_máy bằng hai cùi tay .
+HYP : trong hai người phó chủ_tịch lái xe_máy xã , tổ_trưởng dân quen lắm , tổ_trưởng dân lắm .
+================================================================================
+
+[#068]  BLEU= 11.2  chrF++= 28.2  METEOR= 41.6
+
+SRC (original sentence): chị già đi rất nhiều so với cái tuổi 35 của mình .
+
+AMR Graph:
+(g / già
+    :domain(c / chị)
+    :manner(đ / đi)
+    :compared-to(t / tuổi
+        :quant 35
+        :poss c)
+    :degree(wz3 / very))
+
+REF : chị già đi rất nhiều so với cái tuổi 35 của mình .
+HYP : chị già đi 35 tuổi .
+================================================================================
+
+[#128]  BLEU= 11.1  chrF++= 40.1  METEOR= 41.0
+
+SRC (original sentence): làm cho dân thấy và nói cho dân hiểu ! " .
+
+AMR Graph:
+(a / and
+    :op1(l / làm
+        :purpose(t / thấy
+            :agent(d / dân)))
+    :op2(n / nói
+        :purpose(h / hiểu
+            :agent(d1 / dân))))
+
+REF : làm cho dân thấy và nói cho dân hiểu ! " .
+HYP : làm dân thấy thấy , nói dân hiểu .
+================================================================================
+
+[#052]  BLEU= 10.8  chrF++= 28.3  METEOR= 20.5
+
+SRC (original sentence): thực chất là đổi đất lấy hạ tầng .
+
+AMR Graph:
+(đ / đổi
+    :manner(t / thực_chất)
+    :theme(đ1 / đất)
+    :purpose(l1 / lấy
+        :theme(h / hạ_tầng)))
+
+REF : thực_chất là đổi đất lấy hạ_tầng .
+HYP : để lấy thực_chất , lấy thực_chất , lấy thực_chất .
+================================================================================
+
+[#020]  BLEU= 10.5  chrF++= 23.9  METEOR= 25.2
+
+SRC (original sentence): ai nuôi cá , nuôi bò thì được tập huấn về chăn nuôi .
+
+AMR Graph:
+(t1 / tập_huấn
+    :beneficiary-arg0(a / ai
+        :agent-of(n / nuôi
+            :theme(ax / and
+                :op1(c / cá)
+                :op2(b / bò))))
+    :topic(c1 / chăn_nuôi
+        :prep(v / về))
+    :modality +)
+
+REF : ai nuôi cá , nuôi bò thì được tập_huấn về chăn_nuôi .
+HYP : có những ai nuôi cá về bò cá và bò .
+================================================================================
+
+[#030]  BLEU=  9.6  chrF++= 28.7  METEOR= 38.9
+
+SRC (original sentence): gần đó cũng vừa mọc lên một nhà văn hóa trị giá khoảng 5 tỉ đồng .
+
+AMR Graph:
+(m / mọc
+    :location(đ / đó
+        :mod(g / gần))
+    :tense(v / vừa)
+    :compound(l / lên)
+    :theme(n / nhà_văn_hóa
+        :theme-of(t / trị_giá
+            :theme(a / about
+                :op1(m2 / monetary-quantity
+                    :unit(đ1 / đồng)
+                    :quant 5000000000)))
+        :quant 1))
+
+REF : gần đó cũng vừa mọc lên một nhà_văn hóa trị_giá khoảng 5 tỉ đồng .
+HYP : gần đó vừa mọc lên vài đồng , gần đó gần .
+================================================================================
+
+[#071]  BLEU=  9.4  chrF++= 22.3  METEOR= 18.9
+
+SRC (original sentence): nỗi oan chưa được giải nên cháu cũng phải sống trong sự ngờ vực của bạn bè .
+
+AMR Graph:
+(wz1 / obligate-01
+    :reason(g / giải
+        :patient(n / nỗi
+            :compound(o / oan))
+        :modality +
+        :polarity -)
+    :topic(s / sống
+        :agent(c1 / cháu)
+        :setting(s1 / sự
+            :compound(n2 / ngờ_vực)
+            :poss(b / bạn_bè)))
+    :mod(wz4 / also))
+
+REF : nỗi oan chưa được giải nên cháu cũng phải sống trong sự ngờ_vực của bạn_bè .
+HYP : ngoài_ra , cháu , cháu không phải giải sự bạn_bè , cháu , cháu .
+================================================================================
+
+[#122]  BLEU=  9.4  chrF++= 30.5  METEOR= 35.7
+
+SRC (original sentence): ông Nguyễn Thế Khanh , chi cục phó , cho biết đây là những mặt hàng điện tử cũ đã có qui định cấm nhập khẩu dưới mọi hình thức .
+
+AMR Graph:
+(c1 / cho
+    :compound(b / biết)
+    :topic(m / mặ_hàng
+        :domain(đ / đây)
+        :quant(n1 / những)
+        :mod(đ1 / điện_tử)
+        :mod(c2 / cũ)
+        :setting(c3 / có
+            :tense(đ2 / đã)
+            :theme(q / qui_định
+                :topic(c4 / cấm
+                    :manner(n2 / nhập_khẩu
+                        :manner(h / hình_thức
+                            :mod(a / all)))))))
+    :agent(px / person
+        :wiki -
+        :name(n3 / name
+            :op1(ô / ông)
+            :op2(n / Nguyễn_Thế_Khanh)
+            :mod(c / chi_cục
+                :compound(p / phó)))))
+
+REF : ông nguyễn_thế_khanh , chi_cục phó , cho biết đây là những mặt_hàng điện_tử cũ đã có quy_định cấm nhập_khẩu dưới mọi hình_thức .
+HYP : ông , phó phó biết , đây là những những những những những những những những phó cũ cũ cũ , có biết các hình_thức cấm điện_tử .
+================================================================================
+
+[#036]  BLEU=  8.5  chrF++= 24.5  METEOR= 23.3
+
+SRC (original sentence): tất cả chỉ với hai cùi tay cụt .
+
+AMR Graph:
+(t / tất_cả
+    :manner(c1 / cùi_tay
+        :degree(c / chỉ)
+        :mod(c2 / cụt)
+        :quant 2))
+
+REF : tất_cả chỉ với hai cùi tay cụt .
+HYP : tất_cả , chỉ tất_cả cách hai lần , chỉ có 2 theo trường_hợp .
+================================================================================
+
+[#042]  BLEU=  8.5  chrF++= 23.0  METEOR= 42.8
+
+SRC (original sentence): mẹ anh là cụ g . , có năm con .
+
+AMR Graph:
+(a / and
+    :op1(c / cụ
+        :mod(g / g
+            :compound(. / .))
+        :domain(h / have-rel-role-91
+            :ARG1(m / mẹ)
+            :ARG2(ax / anh)))
+    :op2(c1 / có
+        :theme(c2 / con
+            :quant 5)
+        :pivot h))
+
+REF : mẹ anh là cụ g . , có năm con .
+HYP : mẹ g là mẹ , mẹ g , và có 5 con .
+================================================================================
+
+[#041]  BLEU=  8.2  chrF++= 32.5  METEOR= 38.1
+
+SRC (original sentence): đấy là phòng giá cao nhất : 3 , 5 triệu / tháng .
+
+AMR Graph:
+(AMR not found)
+
+REF : đấy là phòng giá cao nhất : 3 , 5 triệu / tháng .
+HYP : đấy là một phòng giá đồng nhất .
+================================================================================
+
+[#107]  BLEU=  7.1  chrF++= 23.5  METEOR= 30.5
+
+SRC (original sentence): ông Trực nói tiếp : Dân gặp tôi kêu quá trời !
+
+AMR Graph:
+(n / nói
+    :manner(t1 / tiếp)
+    :agent(p / person
+        :wiki -
+        :name(n1 / name
+            :op1(ô / ông)
+            :op2(t / Trực)))
+    :topic(a / and
+        :op1(g / gặp
+            :agent(d / Dân)
+            :goal n1)
+        :op2(k / kêu
+            :degree(q / quá_trời)
+            :agent d)))
+
+REF : ông trực nói tiếp : dân gặp tôi kêu quá trời !
+HYP : - gặp ông , dân gặp ông , kêu , và kêu tiếp .
+================================================================================
+
+[#053]  BLEU=  6.9  chrF++= 40.8  METEOR= 38.9
+
+SRC (original sentence): anh Đu nuôi đến khi heo lớn , bán thịt thì mới trả heo con lại cho anh Thanh , không tính lời lãi .
+
+AMR Graph:
+(t2 / trả
+    :theme(h1 / heo
+        :mod(c / con))
+    :manner(t4 / tính
+        :theme(l2 / lời_lãi)
+        :polarity -)
+    :condition(wz2 / and
+        :op1(n / nuôi
+            :finalTime(l / lớn
+                :theme(h / heo))
+            :agent(wz3 / person
+                :wiki -
+                :name(wz5 / name
+                    :op1(a / anh)
+                    :op2(đ / Đu))))
+        :op2(b / bán
+            :theme(t / thịt)))
+    :beneficiary(wz6 / person
+        :wiki -
+        :name(wz8 / name
+            :op1(a1 / anh)
+            :op2(t3 / Thanh)))
+    :agent a)
+
+REF : anh đu_nuôi đến khi heo lớn , bán thịt thì mới trả heo con lại cho anh thanh , không tính lời_lãi .
+HYP : anh trả cho anh , không có tính tính , anh nuôi , heo con , và bán thịt heo lớn .
+================================================================================
+
+[#075]  BLEU=  6.8  chrF++= 30.4  METEOR= 21.3
+
+SRC (original sentence): tôi rất lấy làm lạ là vì sao tôi không cho phép mà ở dưới vẫn làm .
+
+AMR Graph:
+(l2 / lạ
+    :pivot(t / tôi)
+    :degree(wz1 / very)
+    :cause(wz2 / contrast-01
+        :ARG1(c / cho
+            :compound(p / phép)
+            :agent t
+            :polarity -)
+        :ARG2(l4 / làm
+            :agent(d / dưới)
+            :mod(wz5 / still))))
+
+REF : tôi rất lấy_làm lạ là vì sao tôi không cho_phép mà ở dưới vẫn làm .
+HYP : tôi rất lạ , nhưng không cho dưới phép , dưới làm dưới làm , nhưng làm dưới lạ .
+================================================================================
+
+[#098]  BLEU=  6.5  chrF++= 32.6  METEOR= 36.4
+
+SRC (original sentence): khoán đã dùng cưa đang nổ gí vào người Hải , Hải đưa tay trái lên đỡ nên đã bị cắt trọng thương ...
+
+AMR Graph:
+(wz1 / multi-sentence
+    :snt1(d / dùng
+        :tense(đ / đã)
+        :instrument(c / cưa
+            :agent-of(n / nổ
+                :tense(đ1 / đang)))
+        :purpose(g / gí
+            :direction(n1 / người
+                :part-of(p / person
+                    :wiki -
+                    :name(wz3 / name
+                        :op1(h / Hải)))))
+        :agent(wz4 / person
+            :name(wz5 / name
+                :op1(k / khoán))
+            :wiki -))
+    :snt2(c1 / cắt
+        :reason(đ2 / đưa
+            :patient(t / tay
+                :mod(t1 / trái))
+            :direction(l / lên)
+            :purpose(đ3 / đỡ)
+            :agent p)
+        :tense(đ4 / đã)
+        :manner(t2 / trọng_thương)
+        :patient p
+        :modality -))
+
+REF : khoán đã dùng cưa đang nổ gí vào người hải , hải đưa tay_trái lên đỡ nên đã bị cắt trọng_thương ...
+HYP : person khoán đã dùng cho các người nổ đang nổ , để cắt những người , đã được cắt , như đưa lên , người đưa lên , đã được cắt bởi đưa lên đỡ .
+================================================================================
+
+[#026]  BLEU=  6.3  chrF++= 34.5  METEOR= 28.6
+
+SRC (original sentence): à , mà chuyện đó cũ hết rồi ... " .
+
+AMR Graph:
+(c1 / cũ
+    :mode expressive
+    :domain(c / chuyện
+        :mod(đ / đó)))
+
+REF : à , mà chuyện đó cũ hết rồi ... " .
+HYP : chuyện đó cũ !
+================================================================================
+
+[#028]  BLEU=  5.6  chrF++= 16.9  METEOR= 18.5
+
+SRC (original sentence): tháo gỡ đến trái 223 thì bị nổ .
+
+AMR Graph:
+(n / nổ
+    :time(t / tháo_gỡ
+        :patient(t1 / trái
+            :ord 223))
+    :modality -)
+
+REF : tháo_gỡ đến trái 223 thì bị nổ .
+HYP : chẳng nổ khi trái , vẫn còn trái .
+================================================================================
+
+[#072]  BLEU=  4.5  chrF++= 30.6  METEOR= 37.8
+
+SRC (original sentence): chị Xoan vừa đi nhặt ve chai , giấy vụn trở về đang cùng chồng và đứa con gái ăn vội miếng cơm đạm bạc .
+
+AMR Graph:
+(wz1 / and
+    :op1(t / trở
+        :setting(đ / đi
+            :purpose(n / nhặt
+                :theme(wz2 / and
+                    :op1(v1 / ve_chai)
+                    :op2(g / giấy
+                        :mod(v2 / vụn)))))
+        :compound(v3 / về)
+        :agent(wz3 / person
+            :wiki -
+            :name(wz5 / name
+                :op1(c / chị)
+                :op2(x / Xoan)))
+        :time(wz6 / just))
+    :op2(ă / ăn
+        :tense(đ1 / đang)
+        :manner(v5 / vội)
+        :patient(c4 / cơm
+            :classifier(m / miếng)
+            :mod(đ3 / đạm_bạc))
+        :accompanier(wz7 / and
+            :op1(c2 / chồng)
+            :op2(c3 / con
+                :classifier(đ2 / đứa)
+                :compound(g1 / gái)))))
+
+REF : chị xoan vừa đi nhặt ve_chai , giấy vụn trở về đang cùng chồng và đứa con gái ăn vội miếng cơm đạm_bạc .
+HYP : chị just trở về đi để nhặt cho miếng , và đang ăn miếng , và ăn những miếng , đang ăn cơm với chồng và con đứa vụn , và ăn .
+================================================================================
+
+[#057]  BLEU=  4.3  chrF++= 26.0  METEOR= 21.7
+
+SRC (original sentence): cũng qua rồi thời thức suốt trong bưng , đội mít , đội thúng mua đi bán lại nuôi con ăn học .
+
+AMR Graph:
+(q / qua
+    :mod(r / rồi)
+    :patient(wz1 / time
+        :mod(wz2 / and
+            :op1(t1 / thức
+                :mod(s / suốt)
+                :location(b / bưng))
+            :op2(đ / đội
+                :theme(m / mít))
+            :op3(đ1 / đội
+                :theme(t3 / thúng))
+            :op3(m1 / mua_đi_bán_lại)
+            :purpose(n / nuôi
+                :patient(c1 / con)
+                :purpose(ă / ăn_học
+                    :agent c1)))))
+
+REF : cũng qua rồi thời_thức suốt trong bưng , đội mít , đội thúng mua_đi bán_lại nuôi con ăn_học .
+HYP : time qua suốt time , suốt đội thức suốt đội thức , suốt đội nuôi , suốt đội nuôi , đội đội nuôi rồi , đội nuôi rồi , rồi qua rồi , qua time .
+================================================================================
+
+[#100]  BLEU=  3.7  chrF++= 14.0  METEOR= 23.2
+
+SRC (original sentence): để rồi bây giờ họ rơi vào cảnh túng quẫn , bần hàn đến vậy sao ?
+
+AMR Graph:
+(wz1 / cause-01
+    :patient(r1 / rơi
+        :agent(h / họ)
+        :setting(c / cảnh
+            :domain-of(wz2 / and
+                :op1(t / túng_quẫn)
+                :op2(b1 / bần_hàn)))
+        :time(wz3 / now)))
+
+REF : để rồi bây_giờ họ rơi vào cảnh túng_quẫn , bần_hàn đến vậy sao ?
+HYP : - vì cảnh , họ rơi , và cảnh .
+================================================================================
+
+[#055]  BLEU=  2.5  chrF++= 14.2  METEOR= 15.2
+
+SRC (original sentence): còn anh Đu thì : " ngày 30-4-1975 tui còn y nguyên .
+
+AMR Graph:
+(a1 / and
+    :op1(s / say-01
+        :topic(c1 / còn
+            :agent(t1 / tui)
+            :manner(y / y_nguyên)
+            :time(wz1 / date-entity
+                :day 30
+                :month 4
+                :year 1975))
+        :agent(p / person
+            :name(wz5 / name
+                :op1(a / anh)
+                :op2(đ / Đu))
+            :wiki -)))
+
+REF : còn anh đu thì : " ngày 30-4-1975 tui còn y_nguyên .
+HYP : anh , anh ấy còn , còn còn , còn , còn , còn , còn những năm 4 năm 4 năm 1975 .
+================================================================================
+

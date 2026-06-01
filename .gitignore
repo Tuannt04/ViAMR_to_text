@@ -1,0 +1,6 @@
+﻿amr_pkg/data/viamr_vlsp/phobert_emb.txt
+amr_pkg/code/ckpt_*/
+amr_pkg/data/viamr_vlsp/logs/
+__pycache__/
+.venv/
+venv/

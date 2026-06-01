@@ -1,0 +1,257 @@
+ViAMR Run 4 — High-Quality Examples (BLEU ≥ 45, no repetition)
+Corpus: BLEU=28.94  METEOR=49.75  chrF++=45.71  |  14 examples selected
+================================================================================
+
+[#104]  BLEU= 74.5  chrF++= 80.7  METEOR= 88.8
+
+SRC (original sentence): tuy nhiên chính quyền tp không nên dừng ở đó .
+
+AMR Graph:
+(cx / contrast-01
+    :ARG2(n / nên
+        :agent(c / chính_quyền
+            :source(t1 / tp))
+        :polarity -
+        :theme(d / dừng
+            :goal(đ / đó
+                :prep(ở / ở))
+            :agent c)))
+
+REF : tuy_nhiên chính_quyền tp không nên dừng ở đó .
+HYP : nhưng chính_quyền tp không nên dừng ở đó .
+================================================================================
+
+[#086]  BLEU= 72.4  chrF++= 86.2  METEOR= 96.1
+
+SRC (original sentence): có thể coi đây là hợp đồng vô hiệu .
+
+AMR Graph:
+(wz1 / possible-01
+    :topic(c1 / coi
+        :topic(h / hợp_đồng
+            :domain(đ / đây)
+            :mod(v / vô_hiệu))))
+
+REF : có_thể coi đây là hợp_đồng vô_hiệu .
+HYP : đây có_thể được coi đây là hợp_đồng vô_hiệu .
+================================================================================
+
+[#004]  BLEU= 71.0  chrF++= 68.3  METEOR= 62.1
+
+SRC (original sentence): nên trước nhất người đảng viên phải làm gương .
+
+AMR Graph:
+(o / obligate-01
+    :topic(l / làm_gương
+        :pivot(đ / đảng_viên
+            :classifier(n1 / người))))
+
+REF : nên trước nhất người đảng_viên phải làm_gương .
+HYP : người đảng_viên phải làm_gương làm_gương .
+================================================================================
+
+[#087]  BLEU= 67.2  chrF++= 76.0  METEOR= 80.4
+
+SRC (original sentence): chúng tôi xem đây như một vụ đấu tranh chống tiêu cực trong bộ máy nhà nước của chúng tôi .
+
+AMR Graph:
+(x / xem
+    :agent(c / chúng_tôi)
+    :topic(v / vụ
+        :domain(đ / đây)
+        :compound(đ1 / đấu_tranh)
+        :mod(c1 / chống
+            :patient(t / tiêu_cực)
+            :setting(b / bộ_máy
+                :mod(n1 / nhà_nước)
+                :poss(c3 / chúng_tôi)))
+        :quant 1))
+
+REF : chúng_tôi xem đây như một vụ đấu_tranh chống tiêu_cực trong bộ_máy nhà_nước của chúng_tôi .
+HYP : chúng_tôi xem đây là một vụ đấu_tranh chống bộ_máy nhà_nước của chúng_tôi .
+================================================================================
+
+[#079]  BLEU= 61.2  chrF++= 76.7  METEOR= 82.9
+
+SRC (original sentence): tôi cũng có suy nghĩ như đồng chí .
+
+AMR Graph:
+(c1 / có
+    :agent(t / tôi)
+    :theme(s / suy_nghĩ
+        :compared-to(đ / đồng_chí)
+        :degree(wz1 / equal))
+    :mod(wz2 / also))
+
+REF : tôi cũng có suy_nghĩ như đồng_chí .
+HYP : ngoài_ra , tôi có suy_nghĩ như đồng_chí .
+================================================================================
+
+[#029]  BLEU= 59.1  chrF++= 71.6  METEOR= 71.2
+
+SRC (original sentence): có người đã là cô giáo dạy thcs .
+
+AMR Graph:
+(c / có
+    :theme(n / người
+        :domain-of(c1 / cô_giáo
+            :tense(đ / đã)
+            :agent-of(d / dạy
+                :theme(t / thcs)))))
+
+REF : có người đã là cô_giáo dạy thcs .
+HYP : có người có cô_giáo dạy thcs .
+================================================================================
+
+[#061]  BLEU= 56.1  chrF++= 69.3  METEOR= 71.1
+
+SRC (original sentence): hiện chúng tôi vẫn tiếp tục điều tra làm rõ động cơ của cán bộ địa phương .
+
+AMR Graph:
+(t / tiếp_tục
+    :agent(c / chúng_tôi)
+    :theme(đ / điều_tra
+        :purpose(l / làm
+            :manner(r / rõ)
+            :theme(đ1 / động_cơ
+                :poss(c2 / cán_bộ
+                    :mod(đ2 / địa_phương)))))
+    :mod(wz1 / still)
+    :time(wz2 / now))
+
+REF : hiện chúng_tôi vẫn tiếp_tục điều_tra làm rõ động_cơ của cán_bộ địa_phương .
+HYP : bây_giờ , chúng_tôi tiếp_tục điều_tra , để làm rõ động_cơ cán_bộ địa_phương .
+================================================================================
+
+[#113]  BLEU= 51.6  chrF++= 79.1  METEOR= 92.6
+
+SRC (original sentence): anh em tôi chỉ còn biết nhìn nhau .
+
+AMR Graph:
+(b / biết
+    :agent(a / anh_em
+        :mod(t / tôi))
+    :modality(c / chỉ
+        :compound(c1 / còn))
+    :manner(n / nhìn
+        :goal(n1 / nhau)))
+
+REF : anh_em tôi chỉ còn biết nhìn nhau .
+HYP : chỉ còn còn anh_em tôi biết nhìn nhau .
+================================================================================
+
+[#008]  BLEU= 49.0  chrF++= 66.4  METEOR= 70.2
+
+SRC (original sentence): đến nay xã có 672 người đi làm việc ở nước ngoài .
+
+AMR Graph:
+(c / có
+    :pivot(x / xã)
+    :theme(n1 / người
+        :quant 672
+        :agent-of(đ1 / đi
+            :compound(l / làm_việc)
+            :location(n2 / nước_ngoài
+                :prep(ở / ở))))
+    :time(n / now))
+
+REF : đến nay xã có 672 người đi làm_việc ở nước_ngoài .
+HYP : xã bây_giờ , xã có người đi làm_việc làm_việc ở nước_ngoài .
+================================================================================
+
+[#091]  BLEU= 48.7  chrF++= 64.6  METEOR= 80.0
+
+SRC (original sentence): tôi mong mỏi sự công bằng được thực hiện và trả lại cho họ .
+
+AMR Graph:
+(m / mong_mỏi
+    :pivot(t / tôi)
+    :topic(wz1 / and
+        :op1(t1 / thực_hiện
+            :patient(s / sự
+                :compound(c / công_bằng))
+            :modality +)
+        :op2(t2 / trả
+            :manner(l / lại)
+            :beneficiary-arg1(h / họ))))
+
+REF : tôi mong_mỏi sự công_bằng được thực_hiện và trả lại cho họ .
+HYP : tôi còn thực_hiện sự công_bằng được thực_hiện , và trả lại họ .
+================================================================================
+
+[#117]  BLEU= 48.7  chrF++= 75.2  METEOR= 81.5
+
+SRC (original sentence): thấy chúng tôi , ông hỏi đúng giọng bảo vệ chuyên nghiệp :
+
+AMR Graph:
+(h / hỏi
+    :setting(t / thấy
+        :goal(c / chúng_tôi)
+        :agent ô)
+    :agent(ô / ông)
+    :manner(đ / đúng
+        :theme(g / giọng
+            :part-of(b / bảo_vệ
+                :mod(c1 / chuyên_nghiệp))))
+    :goal c)
+
+REF : thấy chúng_tôi , ông hỏi đúng giọng bảo_vệ chuyên_nghiệp :
+HYP : ông hỏi chúng_tôi thấy chúng_tôi đúng , giọng bảo_vệ chuyên_nghiệp .
+================================================================================
+
+[#035]  BLEU= 47.6  chrF++= 68.3  METEOR= 65.1
+
+SRC (original sentence): nay thì mô hình đã thành công .
+
+AMR Graph:
+(t1 / thành_công
+    :theme(m / mô_hình)
+    :tense(đ / đã)
+    :time(n / now))
+
+REF : nay thì mô_hình đã thành_công .
+HYP : mô_hình đã thành_công mô_hình đã thành_công .
+================================================================================
+
+[#092]  BLEU= 45.8  chrF++= 61.6  METEOR= 68.2
+
+SRC (original sentence): tôi rất vui khi thấy việc tố cáo tiêu cực của các anh được làm sáng tỏ và được pháp luật bảo vệ .
+
+AMR Graph:
+(v / vui
+    :domain(t / tôi)
+    :cause(t1 / thấy
+        :agent t
+        :patient(wz2 / and
+            :op1(l / làm
+                :patient(v1 / việc
+                    :mod(t2 / tố_cáo
+                        :patient(t3 / tiêu_cực))
+                    :poss(a / anh))
+                :manner(s / sáng_tỏ)
+                :modality +)
+            :op2(b / bảo_vệ
+                :agent(p / pháp_luật)
+                :patient v1
+                :modality +)))
+    :degree(wz6 / very))
+
+REF : tôi rất vui khi thấy việc tố_cáo tiêu_cực của các anh được làm sáng_tỏ và được pháp_luật bảo_vệ .
+HYP : tôi rất vui vì thấy tố_cáo tiêu_cực được làm sáng_tỏ việc pháp_luật được bảo_vệ .
+================================================================================
+
+[#009]  BLEU= 45.1  chrF++= 53.3  METEOR= 47.9
+
+SRC (original sentence): khi trở về , hầu hết tiếp tục làm việc tốt .
+
+AMR Graph:
+(t1 / tiếp_tục
+    :time(k / khi
+        :agent-of(t / trở_về))
+    :topic(l / làm_việc
+        :manner(t2 / tốt)))
+
+REF : khi trở về , hầu_hết tiếp_tục làm_việc tốt .
+HYP : khi , tiếp_tục làm_việc tốt để tiếp_tục .
+================================================================================
+

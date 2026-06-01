@@ -1,0 +1,4605 @@
+#::snt linh nói rất nhiều chuyện .
+(n / nói
+    :agent(l / linh)
+    :topic(c / chuyện
+        :mod(n1 / nhiều)))
+
+#::snt nhà chỉ có vài sào ruộng .
+(c1 / có
+    :pivot(n / nhà)
+    :degree(c / chỉ)
+    :theme(r / ruộng
+        :unit(s / sào)))
+
+#::snt công việc ngày càng thuận lợi .
+(t / thuận_lợi
+    :domain(c / công_việc)
+    :degree(n / ngày_càng))
+
+#::snt cuộc sống trở nên khó khăn .
+(t / trở_nên
+    :theme(c / cuộc_sống)
+    :result-arg1(k / khó_khăn))
+
+#::snt câu hỏi ấy cứ lởn vởn trong đầu tôi .
+(l / lởn_vởn
+    :theme(c / câu_hỏi
+        :mod(ấ / ấy))
+    :location(đ / đầu
+        :prep(t / trong)
+        :part-of(t1 / tôi)))
+
+#::snt nó vẫn cứ chứng nào tật ấy .
+(c1 / chứng_nào_tật_ấy
+    :domain(n / nó)
+    :mod(v / vẫn
+        :compound(c / cứ)))
+
+#::snt ổng đương ở trong quán cà phê kia .
+(b / be-located-at-91
+    :pivot(ổ / ổng)
+    :tense(đ / đương)
+    :location(q / quán
+        :prep(t / trong)
+        :mod(c / cà_phê)
+        :mod(k / kia)))
+
+#::snt thằng chả có cặp mắt tinh đời .
+(c / có
+    :pivot(t / thằng_chả)
+    :theme(m / mắt
+        :quant(c1 / cặp)
+        :mod(t1 / tinh_đời)))
+
+#::snt anh cho bò ăn cỏ .
+(c / cho
+    :agent(a / anh)
+    :beneficiary(ă / ăn
+        :beneficiary-arg1(b / bò)
+        :patient(c1 / cỏ)))
+
+#::snt chúng tôi mong họ thay đổi suy nghĩ .
+(m / mong
+    :pivot(c / chúng_tôi)
+    :topic(t / thay_đổi
+        :agent(h / họ)
+        :theme(s / suy_nghĩ)))
+
+#::snt họ không cho đối thủ có cơ hội tấn công .
+(c / cho
+    :agent(h / họ)
+    :topic(c1 / có
+        :pivot(đ / đối_thủ)
+        :theme(c2 / cơ_hội
+            :mod(t / tấn_công
+                :patient h
+                :agent đ)))
+    :polarity -)
+
+#::snt hoa đề nghị nam đáp ứng mong muốn của tôi .
+(đ / đề_nghị
+    :agent(h / hoa)
+    :theme(n / nam)
+    :topic(đ1 / đáp_ứng
+        :theme(m / mong_muốn
+            :poss(t / tôi))
+        :agent n))
+
+#::snt nhân viên mời khách vào nhà .
+(m / mời
+    :agent(n / nhân_viên)
+    :goal(k / khách)
+    :purpose(v / vào
+        :finalLocation(n1 / nhà)
+        :theme k))
+
+#::snt mẹ giúp con học bài .
+(g / giúp
+    :agent(m / mẹ)
+    :beneficiary(h / học
+        :beneficiary-arg1(c / con)
+        :theme(b / bài)))
+
+#::snt đảng lãnh đạo quần chúng đấu tranh .
+(l / lãnh_đạo
+    :agent(đ / đảng)
+    :theme(q / quần_chúng)
+    :topic(đ1 / đấu_tranh
+        :agent q))
+
+#::snt tôi đưa trâu ra đồng .
+(đ / đưa
+    :agent(t / tôi)
+    :theme(t1 / trâu)
+    :path(r / ra
+        :finalLocation(đ1 / đồng)
+        :theme t1))
+
+#::snt nam bị đánh .
+(đ / đánh
+    :patient(n / nam)
+    :modality(b / bị))
+
+#::snt nó bị bố đánh .
+(đ / đánh
+    :patient(n / nó)
+    :modality(b / bị)
+    :agent(b1 / bố))
+
+#::snt lan được khen .
+(k / khen
+    :beneficiary-arg1(l / lan)
+    :modality(đ / được))
+
+#::snt lớp 12a được nhà trường khen .
+(k / khen
+    :beneficiary-arg1(l / lớp
+        :mod(1 / 12a))
+    :modality(đ / được)
+    :agent(n / nhà_trường))
+
+#::snt tèo bị cho điểm kém .
+(c / cho
+    :patient(t / tèo)
+    :modality(b / bị)
+    :theme(đ / điểm
+        :mod(k / kém)))
+
+#::snt cô ấy nhìn rất đẹp .
+(n / nhìn
+    :patient(c / cô
+        :mod(ấ / ấy))
+    :manner(đ / đẹp
+        :degree(r / rất)))
+
+#::snt nam 30 tuổi .
+(t / tuổi
+    :domain(n / nam)
+    :quant 30)
+
+#::snt anh người vùng nào ?
+(n / người
+    :domain(a / anh)
+    :location(wz1 / amr-unknown))
+
+#::snt chị hai , người mỹ tho .
+(n / người
+    :mod(c1 / city
+        :wiki(w / Mỹ_Tho
+            :name(n1 / name
+                :op1(m / mỹ)
+                :op2(t / tho))))
+    :domain(wz1 / person
+        :wiki -
+        :name(wz3 / name
+            :op1(c / chị)
+            :op2(h / hai))))
+
+#::snt tôi người hà nội .
+(n / người
+    :domain(t / tôi)
+    :compound(c1 / city
+        :name(n2 / name
+            :op1(h / hà)
+            :op2(n1 / nội))
+        :wiki(w / Hà_Nội)))
+
+#::snt thấm thoắt nó mười lăm .
+(m / mười_lăm
+    :time(t / thấm_thoắt)
+    :domain(n / nó))
+
+#::snt bây giờ đã 7 giờ tối .
+(g / giờ
+    :domain(b / bây_giờ)
+    :quant 7
+    :mod(t / tối))
+
+#::snt hôm nay chủ nhật , ngày 24 tháng 1 .
+(c / chủ_nhật
+    :domain(h / hôm_nay
+        :mod(d / date-entity
+            :day(2 / 24)
+            :month(1 / 1))))
+
+#::snt thủ phạm đằng sau thủ phạm .
+(đ / đằng
+    :domain(t / thủ_phạm)
+    :compound(s / sau)
+    :mod(t1 / thủ_phạm))
+
+#::snt chiếc xe này ba bánh .
+(b1 / bánh
+    :domain(x / xe
+        :classifier(c / chiếc)
+        :mod(n / này))
+    :quant 3)
+
+#::snt nhà ông ấy năm gian .
+(g / gian
+    :domain(n / nhà
+        :poss(ô / ông
+            :mod(ấ / ấy)))
+    :quant 5)
+
+#::snt đám mây hình trái tim .
+(h / hình
+    :domain(m / mây
+        :classifier(đ / đám))
+    :mod(t / trái_tim))
+
+#::snt bông hoa này màu đỏ .
+(m / màu
+    :domain(h / hoa
+        :classifier(b / bông)
+        :mod(n / này))
+    :mod(đ / đỏ))
+
+#::snt cái này 80 đồng .
+(đ / đồng
+    :domain(c / cái
+        :mod(n / này))
+    :quant 80)
+
+#::snt cái này bao nhiêu tiền ?
+(t / tiền
+    :domain(c / cái
+        :mod(n / này))
+    :quant(a / amr-unknown))
+
+#::snt áo này của nam mà .
+(á / áo
+    :mod(n / này)
+    :poss(n1 / nam)
+    :mode expressive)
+
+#::snt cảnh vật vẫn như xưa .
+(r / resemble-01
+    :domain(c / cảnh_vật)
+    :mod(v / vẫn)
+    :compared-to(x / xưa)
+    :degree(e / equal))
+
+#::snt trình độ của hai người như nhau .
+(r / resemble-01
+    :domain(t / trình_độ
+        :poss(n / người
+            :quant 2))
+    :compared-to(n2 / nhau)
+    :degree(e / equal))
+
+#::snt thằng ấy đầu to mà dại .
+(d / dại
+    :domain(t / thằng
+        :mod(ấ / ấy)
+        :domain-of(đ / đầu
+            :mod(t1 / to))))
+
+#::snt cô ấy là người yêu của anh ta .
+(h /  have-rel-role-91
+    :ARG0(c / cô
+        :mod(ấ / ấy))
+    :ARG2(n / người_yêu)
+    :ARG1(a / anh
+        :mod(t / ta)))
+
+#::snt học tập là quyền lợi của mỗi người .
+(q / quyền_lợi
+    :domain(h / học_tập)
+    :poss(n / người))
+
+#::snt tập thể dục là bảo vệ sức khoẻ .
+(b / bảo_vệ
+    :domain(t / tập_thể_dục)
+    :theme(s / sức_khoẻ))
+
+#::snt viết tiểu thuyết đã trở thành một nghề riêng .
+(t1 / trở_thành
+    :theme(v / viết
+        :result-arg1(t / tiểu_thuyết))
+    :tense(đ / đã)
+    :result-arg1(n / nghề
+        :mod(r / riêng)))
+
+#::snt đã đánh thì phải thắng .
+(o / obligate-01
+    :domain(đ1 / đánh
+        :tense(đ / đã))
+    :theme(t1 / thắng))
+
+#::snt phát triển là bản chất của sự vận động .
+(b / bản_chất
+    :domain(p / phát_triển)
+    :poss(s / sự
+        :mod(v / vận_động)))
+
+#::snt vay mượn là biện pháp làm giàu ngôn ngữ .
+(b / biện_pháp
+    :domain(v / vay_mượn)
+    :agent-of(l1 / làm_giàu
+        :theme(n / ngôn_ngữ)))
+
+#::snt cải cách là sửa cái cũ thành cái mới .
+(s / sửa
+    :domain(c / cải_cách)
+    :patient(c1 / cái
+        :mod(c2 / cũ)
+        :theme-of(t / thành
+            :result-arg1(c3 / cái
+                :mod(m / mới)))))
+
+#::snt khóc là yếu hèn .
+(y / yếu_hèn
+    :domain(k / khóc))
+
+#::snt thay đổi nhằm phát triển .
+(t / thay_đổi
+    :purpose(n / nhằm
+        :topic(p / phát_triển)))
+
+#::snt khóc như mưa .
+(r / resemble-01
+    :theme(k / khóc)
+    :compared-to(m / mưa)
+    :degree(e / equal))
+
+#::snt mưa như trút nước .
+(r / resemble-01
+    :theme(m / mưa)
+    :compared-to(t / trút
+        :theme(n1 / nước))
+    :degree(e / equal))
+
+#::snt nói dối hơn cuội .
+(n / nói_dối
+    :compared-to(c / cuội)
+    :degree(m / more))
+
+#::snt cố quá thì quá cố .
+(q1 / quá_cố
+    :domain(c / cố
+        :degree(q / quá)))
+
+#::snt chiến đấu hay là chết .
+(o / or
+    :op1(c / chiến_đấu)
+    :op2(c1 / chết))
+
+#::snt khoẻ mạnh là hạnh phúc .
+(h / hạnh_phúc
+    :domain(k / khoẻ_mạnh))
+
+#::snt chăm chỉ là đức tính tốt .
+(đ / đức_tính
+    :domain(c / chăm_chỉ)
+    :mod(t / tốt))
+
+#::snt hấp tấp là nhược điểm của nhiều học sinh .
+(n / nhược_điểm
+    :domain(h / hấp_tấp)
+    :poss(h1 / học_sinh
+        :quant(n1 / nhiều)))
+
+#::snt giản dị là phẩm chất đạo đức cần có ở mỗi người .
+(p / phẩm_chất
+    :domain(g / giản_dị)
+    :mod(đ / đạo_đức)
+    :theme-of(c1 / có
+        :modality(c / cần)
+        :pivot n)
+    :poss(n / người))
+
+#::snt trắng như tuyết .
+(r / resemble-01
+    :domain(t / trắng)
+    :compared-to(t1 / tuyết)
+    :degree(wz1 / equal))
+
+#::snt câm như hến .
+(r / resemble-01
+    :domain(c / câm)
+    :compared-to(h / hến)
+    :degree(e / equal))
+
+#::snt êm như ru .
+(r / resemble-01
+    :domain(ê / êm)
+    :compared-to(r1 / ru)
+    :degree(e / equal))
+
+#::snt nhanh hơn điện .
+(n / nhanh
+    :compared-to(đ / điện)
+    :degree(m / more))
+
+#::snt con học giỏi làm bố mẹ rất vui lòng .
+(l / làm
+    :agent(c / con
+        :agent-of(h / học
+            :manner(g / giỏi)))
+    :topic(v / vui_lòng
+        :domain(b / bố_mẹ)
+        :degree(r / rất)))
+
+#::snt em làm được bài này chứng tỏ đã tiến bộ .
+(c / chứng_tỏ
+    :domain(l / làm
+        :agent(e / em)
+        :theme(b / bài
+            :mod(n / này)))
+    :topic(t / tiến_bộ
+        :tense(đ1 / đã)
+        :pivot e))
+
+#::snt nó chăm ngoan là dấu hiệu tốt .
+(d / dấu_hiệu
+    :domain(c / chăm_ngoan
+        :domain(n / nó))
+    :mod(t / tốt))
+
+#::snt anh thành công khiến em rất vui mừng .
+(k / khiến
+    :agent(a / anh
+        :agent-of(t / thành_công))
+    :topic(v / vui_mừng
+        :domain(e / em)
+        :degree(r / rất)))
+
+#::snt đồng chí làm thế không đúng .
+(đ1 / đúng
+    :domain(l / làm
+        :agent(đ / đồng_chí)
+        :theme(t / thế))
+    :polarity -)
+
+#::snt phụ nữ viết tiểu thuyết đã trở thành một hiện tượng .
+(t1 / trở_thành
+    :theme(p / phụ_nữ
+        :agent-of(v / viết
+            :result-arg1(t / tiểu_thuyết)))
+    :tense(đ / đã)
+    :result-arg1(h / hiện_tượng))
+
+#::snt tài xế gây tai nạn đã bị cảnh sát bắt .
+(b1 / bắt
+    :patient(t / tài_xế
+        :agent-of(g / gây
+            :theme(t1 / tai_nạn)))
+    :modality(b / bị
+        :tense(đ / đã))
+    :agent(c / cảnh_sát))
+
+#::snt người nói dối sẽ bị máy phát hiện .
+(p / phát_hiện
+    :patient(n / người
+        :agent-of(n1 / nói_dối))
+    :tense(s / sẽ)
+    :modality(b / bị)
+    :agent(m / máy))
+
+#::snt học sinh đoạt giải sẽ được nhà trường khen thưởng .
+(k / khen_thưởng
+    :beneficiary-arg0(h / học_sinh
+        :agent-of(đ / đoạt
+            :theme(g / giải)))
+    :tense(s / sẽ)
+    :modality(đ1 / được)
+    :agent(n / nhà_trường))
+
+#::snt những người bị thương đã được cấp cứu kịp thời .
+(c / cấp_cứu
+    :patient(n1 / người
+        :mod(b / bị_thương))
+    :modality(đ1 / được
+        :tense(đ / đã))
+    :manner(k / kịp_thời))
+
+#::snt bộ đội phá cầu .
+(p / phá
+    :agent(b / bộ_đội)
+    :patient(c / cầu))
+
+#::snt cô giáo đang viết thư .
+(v / viết
+    :agent(c / cô_giáo)
+    :tense(đ / đang)
+    :result-arg1(t / thư))
+
+#::snt nam vừa giơ tay .
+(g / giơ
+    :agent(n / nam)
+    :tense(v / vừa)
+    :theme(t / tay))
+
+#::snt bố đang gói bánh chưng .
+(g / gói
+    :agent(b / bố)
+    :tense(đ / đang)
+    :theme(b1 / bánh_chưng))
+
+#::snt em nhớ anh .
+(n / nhớ
+    :pivot(e / em)
+    :theme(a / anh))
+
+#::snt mọi người đều nhớ quê hương .
+(n1 / nhớ
+    :pivot(n / người)
+    :theme(q / quê_hương))
+
+#::snt em tin anh .
+(t / tin
+    :pivot(e / em)
+    :theme(a / anh))
+
+#::snt tôi vẫn luôn tin bạn .
+(t1 / tin
+    :pivot(t / tôi)
+    :mod(v / vẫn)
+    :theme(b / bạn)
+    :time(wz1 / always))
+
+#::snt bạn rất hiểu tôi .
+(h / hiểu
+    :pivot(b / bạn)
+    :degree(r / rất)
+    :theme(t / tôi))
+
+#::snt bà hay đau lưng .
+(đ / đau
+    :pivot(b / bà)
+    :frequency(h / hay)
+    :theme(l / lưng))
+
+#::snt nó bị tổn thương mô .
+(t / tổn_thương
+    :pivot(n / nó)
+    :modality(b / bị)
+    :patient(m / mô))
+
+#::snt cháu biếu bà cân cam .
+(b / biếu
+    :agent(c / cháu)
+    :beneficiary-arg2(b1 / bà)
+    :theme(c2 / cam
+        :unit(c1 / cân)))
+
+#::snt học sinh tặng cô giáo hoa .
+(t / tặng
+    :agent(h / học_sinh)
+    :beneficiary-arg2(c / cô_giáo)
+    :theme(h1 / hoa))
+
+#::snt tôi tặng người yêu một bó hoa hồng .
+(t1 / tặng
+    :agent(t / tôi)
+    :beneficiary-arg2(n / người_yêu)
+    :theme(h / hoa_hồng
+        :quant 1
+            :classifier(b / bó)))
+
+#::snt chị cho em kẹo .
+(c1 / cho
+    :agent(c / chị)
+    :beneficiary-arg2(e / em)
+    :theme(k / kẹo))
+
+#::snt cậu chưa gửi tôi tiền .
+(g / gửi
+    :agent(c / cậu)
+    :beneficiary-arg1(t / tôi)
+    :theme(t1 / tiền)
+    :polarity -)
+
+#::snt anh đã gửi em mấy cuốn sách rồi .
+(g / gửi
+    :agent(a / anh)
+    :tense(đ / đã)
+    :beneficiary-arg2(e / em)
+    :theme(s / sách
+        :classifier(c / cuốn)))
+
+#::snt anh vừa trả tiền ngân hàng .
+(t / trả
+    :agent(a / anh)
+    :tense(v / vừa)
+    :theme(t1 / tiền)
+    :beneficiary-arg2(n / ngân_hàng))
+
+#::snt bộ đội lấy súng địch đánh địch .
+(l / lấy
+    :agent(b / bộ_đội)
+    :theme(s / súng
+        :poss(đ / địch))
+    :purpose(đ1 / đánh
+        :patient(đ2 / địch)))
+
+#::snt bà ấy mượn lược thầy tu .
+(m / mượn
+    :agent(b / bà
+        :mod(ấ / ấy))
+    :compound(l / lược
+        :mod(t / thầy_tu)))
+
+#::snt khách hàng vay tiền ngân hàng .
+(v / vay
+    :agent(k / khách_hàng)
+    :theme(t / tiền)
+    :source(n / ngân_hàng))
+
+#::snt nhà giàu cướp công kẻ khó .
+(c / cướp
+    :agent(n / nhà
+        :mod(g / giàu))
+    :theme(c1 / công
+        :poss(k / kẻ
+            :mod(k1 / khó))))
+
+#::snt học sinh tặng hoa cho cô giáo .
+(t / tặng
+    :agent(h / học_sinh)
+    :theme(h1 / hoa)
+    :beneficiary-arg2(c1 / cô_giáo))
+
+#::snt ông ấy hiến đất cho làng .
+(h / hiến
+    :agent(ô / ông
+        :mod(ấ / ấy))
+    :theme(đ / đất)
+    :beneficiary-arg2(l / làng))
+
+#::snt bộ đội lấy súng của địch đánh địch .
+(l / lấy
+    :agent(b / bộ_đội)
+    :theme(s / súng
+        :poss(đ / địch))
+    :purpose(đ1 / đánh
+        :patient(đ2 / địch)))
+
+#::snt bà ấy mượn lược của thầy tu .
+(m / mượn
+    :agent(b / bà
+        :mod(ấ / ấy))
+    :theme(l / lược
+        :poss(t / thầy_tu)))
+
+#::snt khách hàng vay tiền của ngân hàng .
+(v / vay
+    :agent(k / khách_hàng)
+    :theme(t / tiền
+        :poss(n / ngân_hàng)))
+
+#::snt nhà giàu cướp công của kẻ khó .
+(c / cướp
+    :agent(n / nhà
+        :mod(g / giàu))
+    :theme(c1 / công
+        :poss(k / kẻ
+            :mod(k1 / khó))))
+
+#::snt em đang nghĩ đến anh .
+(n / nghĩ
+    :pivot(e / em)
+    :tense(đ / đang)
+    :theme(a / anh
+        :prep(đ1 / đến)))
+
+#::snt chúng tôi làm cho con .
+(l / làm
+    :agent(c / chúng_tôi)
+    :beneficiary-arg2(c2 / con))
+
+#::snt ông luôn lo lắng cho con cháu .
+(l1 / lo_lắng
+    :pivot(ô / ông)
+    :theme(c1 / con_cháu
+        :prep(c / cho)))
+
+#::snt gió quét sạch lá vàng .
+(q / quét
+    :agent(g / gió)
+    :manner(s / sạch)
+    :theme(l / lá
+        :mod(v / vàng)))
+
+#::snt tên cướp chạy tắt qua đồng .
+(c1 / chạy
+    :agent(c / cướp
+        :classifier(t / tên))
+    :manner(t1 / tắt)
+    :path(q / qua
+        :op1(đ / đồng)))
+
+#::snt đạn bay vèo vèo trên đầu .
+(b / bay
+    :theme(đ / đạn)
+    :manner(v / vèo_vèo)
+    :location(t / trên
+        :mod(đ1 / đầu)))
+
+#::snt xe lao vun vút xuống dốc .
+(l / lao
+    :theme(x / xe)
+    :manner(v / vun_vút)
+    :direction(x1 / xuống
+        :location(d / dốc)))
+
+#::snt tôi không làm vừa ý cha mẹ .
+(l / làm
+    :agent(t / tôi)
+    :topic(v / vừa_ý
+        :domain(c / cha_mẹ))
+    :polarity -)
+
+#::snt sao mày ăn nói bậy bạ thế ?
+(ă / ăn_nói
+    :agent(m / mày)
+    :manner(b / bậy_bạ)
+    :cause(a / amr-unknown))
+
+#::snt mắt nó cứ nhìn đau đáu vào gốc cây .
+(n1 / nhìn
+    :theme(m / mắt
+        :part-of(n / nó))
+    :manner(đ / đau_đáu)
+    :goal(g / gốc
+        :prep(v / vào)
+        :mod(c1 / cây)))
+
+#::snt cô ấy thích người đẹp trai .
+(t / thích
+    :pivot(c / cô
+        :mod(ấ / ấy))
+    :theme(n / người
+        :mod(đ / đẹp_trai)))
+
+#::snt em muốn tôi ngồi bên em .
+(m / muốn
+    :pivot(e / em)
+    :topic(n / ngồi
+        :agent(t / tôi)
+        :location(b / bên
+            :mod e)))
+
+#::snt mẹ mong chị lấy chồng sớm .
+(m1 / mong
+    :pivot(m / mẹ)
+    :topic(l / lấy
+        :agent(c / chị)
+        :theme(c1 / chồng)
+        :manner(s / sớm)))
+
+#::snt tôi cũng chẳng cần chị thăm nom .
+(c2 / cần
+    :pivot(t / tôi)
+    :mod(c / cũng)
+    :topic(t1 / thăm_nom
+        :agent(c3 / chị))
+    :polarity -)
+
+#::snt tôi cam đoan rằng anh ta đã làm điều đó .
+(c / cam_đoan
+    :agent(t / tôi)
+    :topic(l / làm
+        :agent(a / anh
+            :mod(t1 / ta))
+        :tense(đ / đã)
+        :theme(đ1 / điều
+            :mod(đ2 / đó))))
+
+#::snt họ nghĩ rằng giá cổ phiếu fpt sẽ tăng .
+(n / nghĩ
+    :pivot(h / họ)
+    :topic(t / tăng
+        :theme(g / giá
+            :mod(c / cổ_phiếu
+                :poss(f / fpt)))
+        :tense(s / sẽ)))
+
+#::snt tôi tin là tương lai sẽ tốt đẹp .
+(t1 / tin
+    :pivot(t / tôi)
+    :topic(t3 / tốt_đẹp
+        :domain(t2 / tương_lai)
+        :tense(s / sẽ)))
+
+#::snt tôi đoán rằng anh ấy sắp cưới cô ta .
+(đ / đoán
+    :agent(t / tôi)
+    :topic(c / cưới
+        :agent(a / anh
+            :mod(ấ / ấy))
+        :tense(s / sắp)
+        :theme(c1 / cô
+            :mod(t1 / ta))))
+
+#::snt thuốc này tạo màng ngăn chống đông máu .
+(t1 / tạo
+    :theme(t / thuốc
+        :mod(n / này))
+    :result-arg1(m / màng_ngăn
+        :theme-of(c / chống
+            :theme(đ / đông
+                :compound(m1 / máu)))))
+
+#::snt bệnh có thể dẫn đến tử vong .
+(d / dẫn
+    :theme(b / bệnh)
+    :modality(c / có_thể)
+    :compound(đ / đến)
+    :result-arg1(t / tử_vong))
+
+#::snt chẳng ai phòng chống sạt lở , ngăn chặn tình trạng khai thác cát bừa bãi .
+(p / phòng_chống
+    :agent(a / ai
+        :polarity -)
+    :theme(a1 / and
+        :op1(s / sạt_lở)
+        :op2(n / ngăn_chặn
+            :theme(t / tình_trạng
+                :agent-of(k / khai_thác
+                    :theme(c1 / cát)
+                    :manner(b / bừa_bãi))))))
+
+#::snt sue yêu cầu george đáp ứng lời đề nghị của cô ấy .
+(y / yêu_cầu
+    :agent(s / sue)
+    :topic(đ / đáp_ứng
+        :agent(g / george)
+        :theme(l / lời
+            :compound(đ1 / đề_nghị)
+            :poss s)))
+
+#::snt anh cho bò ăn cỏ .
+(c / cho
+    :agent(a / anh)
+    :beneficiary-arg1(b / bò)
+    :topic(ă / ăn
+        :patient(c1 / cỏ)
+        :agent b))
+
+#::snt chúng tôi mong họ thay đổi suy nghĩ .
+(m / mong
+    :pivot(c / chúng_tôi)
+    :topic(t / thay_đổi
+        :agent(h / họ)
+        :theme(s / suy_nghĩ)))
+
+#::snt tôi nhìn bạn tuyệt lắm .
+(n / nhìn
+    :agent(t / tôi)
+    :topic(t1 / tuyệt
+        :domain(b / bạn)
+        :degree(l / lắm)))
+
+#::snt tôi coi anh ta như ngốc .
+(c / coi
+    :agent(t / tôi)
+    :topic(r / resemble-01
+        :domain(a / anh
+            :mod(t1 / ta))
+        :compared-to(n1 / ngốc)
+        :degree(e / equal)))
+
+#::snt nhân dân chuẩn bị đối phó với thiên tai .
+(c / chuẩn_bị
+    :agent(n / nhân_dân)
+    :purpose(đ / đối_phó
+        :theme(t / thiên_tai)))
+
+#::snt giải pháp đó giúp giảm ùn tắc giao thông .
+(g1 / giúp
+    :theme(g / giải_pháp
+        :mod(đ / đó))
+    :topic(g2 / giảm
+        :theme(ù / ùn_tắc
+            :compound(g3 / giao_thông))))
+
+#::snt thuốc này đã được cơ quan chức năng phê duyệt cho sử dụng trong bệnh viện .
+(p / phê_duyệt
+    :patient(t / thuốc)
+    :tense(đ / đã)
+    :modality(đ1 / được)
+    :agent(c / cơ_quan
+        :compound(c1 / chức_năng))
+    :topic(c2 / cho
+        :topic(s / sử_dụng
+            :location(b / bệnh_viện
+                :prep(t1 / trong))
+            :patient t)))
+
+#::snt cô ấy giỏi đánh nhau .
+(g / giỏi
+    :domain(c / cô)
+    :mod(ấ / ấy)
+    :theme(đ / đánh
+        :theme(n / nhau)))
+
+#::snt anh ấy thích chơi cờ .
+(t / thích
+    :pivot(a / anh
+        :mod(ấ / ấy))
+    :topic(c / chơi
+        :theme(c1 / cờ)))
+
+#::snt anh ấy nói thích bơi .
+(n / nói
+    :agent(a / anh
+        :mod(ấ / ấy))
+    :topic(t / thích
+        :theme(b / bơi)
+        :pivot a))
+
+#::snt cái áo của tôi đã rách .
+(r / rách
+    :domain(á / áo
+        :classifier(c / cái)
+        :poss(t / tôi))
+    :tense(đ / đã))
+
+#::snt thợ lặn đang lặn xuống dưới hồ .
+(l / lặn
+    :agent(t / thợ_lặn)
+    :tense(đ / đang)
+    :direction(x / xuống)
+    :location(h / hồ
+        :prep(d / dưới)))
+
+#::snt thuỷ thủ bỏ cá xuống dưới hầm tàu .
+(b / bỏ
+    :agent(t / thuỷ_thủ)
+    :theme(c / cá)
+    :direction(x / xuống)
+    :location(h / hầm_tàu
+        :prep(d / dưới)))
+
+#::snt công nhân vừa chuyển hàng lên trên bờ .
+(c1 / chuyển
+    :agent(c / công_nhân)
+    :tense(v / vừa)
+    :theme(h / hàng)
+    :direction(l / lên
+        :location(b / bờ
+            :prep(t / trên))))
+
+#::snt nó chặt thịt bằng dao .
+(c / chặt
+    :agent(n / nó)
+    :theme(t / thịt)
+    :instrument(d / dao))
+
+#::snt tôi ngồi trên ghế .
+(n / ngồi
+    :agent(t / tôi)
+    :location(g / ghế
+        :prep(t1 / trên)))
+
+#::snt bà ta bị trói buộc bởi tập quán cũ .
+(t1 / trói_buộc
+    :patient(b / bà
+        :mod(t / ta))
+    :modality(b1 / bị)
+    :cause(t2 / tập_quán
+        :mod(c / cũ)))
+
+#::snt cô gái chạy lên trên đồi .
+(c1 / chạy
+    :agent(g / gái
+        :classifier(c / cô))
+    :compound(l / lên)
+    :location(đ / đồi))
+
+#::snt con chim bay vút lên trên trời xanh .
+(b / bay
+    :agent(c1 / chim
+        :classifier(c / con))
+    :manner(v / vút
+        :compound(l / lên)
+        :location(t1 / trời
+            :prep(t / trên)
+            :compound(x / xanh))))
+
+#::snt con học giỏi vì cha mẹ .
+(h / học
+    :agent(c / con)
+    :manner(g / giỏi)
+    :cause(c1 / cha_mẹ))
+
+#::snt họ đi từ anh sang pháp .
+(đ / đi
+    :agent(h / họ)
+    :initialLocation(c / country
+        :name(n / name
+            :op1(a / anh))
+        :wiki(a2 / Anh))
+    :finalLocation(c2 / country
+        :wiki(p2 / Pháp)
+        :name(n2 / name
+            :op1(p / pháp))))
+
+#::snt thuộc tính này chuyển từ thế hệ cha mẹ sang thế hệ con cái .
+(c / chuyển
+    :theme(t / thuộc_tính
+        :mod(n / này))
+    :initialLocation(t2 / thế_hệ
+        :mod(c1 / cha_mẹ))
+    :finalLocation(t3 / thế_hệ
+        :mod(c2 / con_cái)))
+
+#::snt ngoài vườn , hoa đang nở .
+(n1 / nở
+    :location(v / vườn
+        :prep(n / ngoài))
+    :theme(h / hoa)
+    :tense(đ / đang))
+
+#::snt tôi đã đến hầu hết các nước trên thế giới .
+(đ1 / đến
+    :agent(t / tôi)
+    :tense(đ / đã)
+    :location(n / nước
+        :mod(h / hầu_hết)
+        :part-of(t2 / thế_giới
+            :prep(t1 / trên))))
+
+#::snt ông ấy ở lại khách sạn một vài ngày .
+(ở / ở
+    :pivot(ô / ông
+        :mod(ấ / ấy))
+    :compound(l / lại)
+    :location(k / khách_sạn)
+    :time(n / ngày
+        :quant(m / một_vài)))
+
+#::snt cả nhà đều đi vắng .
+(đ1 / đi
+    :agent(n / nhà
+        :mod(a / all))
+    :compound(v / vắng))
+
+#::snt bà phải làm tất cả mọi việc .
+(o / obligate-01
+    :topic(l / làm
+        :agent(b / bà)
+        :theme(v / việc
+            :mod(wz1 / all))))
+
+#::snt chúng ta nên kiểm tra toàn bộ khu vực .
+(r / recommend-01
+    :topic(k / kiểm_tra
+        :agent(c / chúng_ta)
+        :theme(k1 / khu_vực
+            :mod(a / all))))
+
+#::snt chí là một nhân vật điển hình trong tác phẩm .
+(n / nhân_vật
+    :mod(đ / điển_hình)
+    :source(t1 / tác_phẩm
+        :prep(t / trong))
+    :domain(p / person
+        :wiki -
+        :name(nx / name
+            :op1(c / chí))))
+
+#::snt làng là một nhân vật điển hình trong tác phẩm .
+(n / nhân_vật
+    :mod(đ / điển_hình)
+    :source(t1 / tác_phẩm
+        :prep(t / trong))
+    :domain(p / person
+        :wiki -
+        :name(n1 / name
+            :op1(l / làng))))
+
+#::snt chèo là một loại hình nghệ thuật sân khấu dân gian .
+(l1 / loại_hình
+    :domain(c / chèo)
+    :mod(n / nghệ_thuật
+        :mod(s / sân_khấu
+            :mod(d / dân_gian))))
+
+#::snt câu là một thuật ngữ ngôn ngữ học .
+(t / thuật_ngữ
+    :domain(c / câu)
+    :mod(n / ngôn_ngữ_học))
+
+#::snt cô ấy đến rồi .
+(đ / đến
+    :agent(c / cô
+        :mod(ấ / ấy))
+    :time(r / rồi))
+
+#::snt cô ta là ai ?
+(c / cô
+    :mod(t / ta)
+    :domain(a / amr-unknown))
+
+#::snt bài toán này nó làm được .
+(l / làm
+    :theme(b / bài_toán
+        :mod(n / này))
+    :agent(n1 / nó)
+    :manner(đ / được))
+
+#::snt mùa thu đó đã đi qua .
+(đ2 / đi
+    :theme(m / mùa_thu
+        :mod(đ / đó))
+    :tense(đ1 / đã)
+    :compound(q / qua))
+
+#::snt nơi đây tôi đã lớn lên .
+(l / lớn
+    :location(n / nơi
+        :mod(đ / đây))
+    :pivot(t / tôi)
+    :tense(đ1 / đã)
+    :compound(l1 / lên))
+
+#::snt chuyện nọ xọ chuyện kia .
+(x / xọ
+    :theme(c / chuyện
+        :mod(n / nọ))
+    :theme(c1 / chuyện
+        :mod(k / kia)))
+
+#::snt cuộc vui chưa tàn .
+(t / tàn
+    :theme(c / cuộc
+        :compound(v / vui))
+    :polarity -)
+
+#::snt chúng tôi đang tận hưởng niềm vui chiến thắng .
+(t / tận_hưởng
+    :pivot(c / chúng_tôi)
+    :tense(đ / đang)
+    :theme(n / niềm
+        :compound(v / vui)
+        :mod(c1 / chiến_thắng)))
+
+#::snt chị đã chịu nhiều nỗi xót xa .
+(c1 / chịu
+    :pivot(c / chị)
+    :tense(đ / đã)
+    :theme(n1 / nỗi
+        :quant(n / nhiều)
+        :mod(x / xót_xa)))
+
+#::snt cái đẹp lên ngôi .
+(l / lên_ngôi
+    :theme(c / cái
+        :compound(đ / đẹp)))
+
+#::snt đám cháy đang lan rộng .
+(l / lan
+    :theme(đ / đám
+        :compound(c / cháy))
+    :tense(đ1 / đang)
+    :manner(r / rộng))
+
+#::snt sự giản dị trong sáng của cô ấy
+(s / sự
+    :mod(c1 / cô
+        :mod(ấ / ấy))
+    :mod(a / and
+        :op1(g / giản_dị)
+        :op2(t / trong_sáng)))
+
+#::snt tp huế , quê tôi , thật là đẹp .
+(đ / đẹp
+    :domain(t / tp
+        :mod(q / quê
+            :mod(t1 / tôi))
+        :compound(c / city
+            :name(n / name
+                :op1(h / huế))
+            :wiki(wz1 / Huế)))
+    :degree(t2 / thật
+        :compound(l / là)))
+
+#::snt tên của ông là nguyễn văn vân - trưởng khoa khoa tiêu hoá .
+(p / person
+    :domain(t / tên
+        :poss(ô / ông))
+    :mod(t1 / trưởng_khoa
+        :mod(k / khoa
+            :mod(t2 / tiêu_hoá)))
+    :wiki -
+    :name(n1 / name
+        :op1(n / nguyễn)
+        :op2(v / văn)
+        :op3(v1 / vân)))
+
+#::snt ông phan , giám đốc công ti , chia sẻ về khâu thanh toán .
+(c1 / chia_sẻ
+    :agent(ô / ông
+        :mod(g / giám_đốc
+            :mod(c / công_ti))
+        :mod(px / person
+            :name(n / name
+                :op1(p / phan))
+            :wiki -))
+    :topic(k / khâu
+        :mod(t / thanh_toán)))
+
+#::snt người đàn ông ấy , tham_nhân , gây đã nên hai cuộc ẩu đả .
+(g / gây
+    :agent(n / người
+        :mod(đ / đàn_ông
+            :mod(ấ / ấy))
+        :mod(t / tham_nhân))
+    :tense(đ1 / đã)
+    :compound(n2 / nên)
+    :theme(c / cuộc
+        :compound(ẩ / ẩu_đả)
+        :quant 2))
+
+#::snt ông ấy chỉ có một người con gái , hình như tên kim .
+(c1 / có
+    :pivot(ô / ông
+        :mod(ấ / ấy))
+    :degree(c / chỉ)
+    :theme(n / người
+        :mod(c2 / con_gái)
+        :mod(t / tên
+            :mod(p / person
+                :name(n1 / name
+                    :op1(k / kim))
+                :wiki -))
+        :quant 1))
+
+#::snt cơ quan này , một đơn vị truyền thông , sẽ chịu trách nhiệm về việc này .
+(c1 / chịu
+    :pivot(c / cơ_quan
+        :mod(n / này)
+        :mod(đ / đơn_vị
+            :mod(t / truyền_thông)
+            :quant 1))
+    :tense(s / sẽ)
+    :mod(t1 / trách_nhiệm)
+    :topic(v1 / việc
+        :mod(n1 / này)))
+
+#::snt thọ , người nam định , hỏi tôi .
+(h / hỏi
+    :goal(t1 / tôi)
+    :agent(px / person
+        :mod(n / người
+            :mod(p / provice
+                :wiki(wz1 / Nam_Định)
+                :name(n3 / name
+                    :op1(n1 / nam)
+                    :op2(đ / định))))
+        :name(n2 / name
+            :op1(t / thọ))
+        :wiki -))
+
+#::snt chùa một cột ( hà nội ) được xây dựng giữa một hồ nước .
+(x / xây_dựng
+    :location(g / giữa
+        :mod(h1 / hồ
+            :mod(n1 / nước)
+            :quant 1))
+    :result-arg1(w / worship-place
+        :name(n4 / name
+            :op1(c / chùa)
+            :op2(m / một)
+            :op3(c1 / cột))
+        :wiki(wz2 / Chùa_Một_Cột)
+        :location(c2 / city
+            :name(n6 / name
+                :op1(h / hà)
+                :op2(n / nội))
+            :wiki(wz3 / Hà_Nội)))
+    :modality +)
+
+#::snt cuộc tấn công ở cánh trái , với nhiệm vụ đánh chiếm trận địa , đã bị đập tan .
+(đ2 / đập_tan
+    :theme(c / cuộc
+        :compound(t / tấn_công)
+        :location(c1 / cánh
+            :mod(t1 / trái))
+        :purpose(n / nhiệm_vụ
+            :agent-of(đ / đánh_chiếm
+                :theme(t2 / trận_địa))))
+    :tense(đ1 / đã)
+    :modality +)
+
+#::snt đôla là đơn vị tiền tệ của một số nước như mĩ , canada , australia , new zealand , singapore , đài loan , hongkong .
+(đ1 / đơn_vị_tiền_tệ
+    :domain(đ / đôla)
+    :poss(n / nước
+        :quant(m / một_số)
+        :example(a / and
+            :op1(c2 / country
+                :name(nx2 / name
+                    :op1(m1 / mĩ))
+                :wiki(wz1 / Mĩ))
+            :op7(c7 / country-region
+                :wiki(wz2 / Hong_Kong)
+                :name(n8 / name
+                    :op1(h / hongkong)))
+            :op3(c4 / country
+                :name(n4 / name
+                    :op1(a1 / australia))
+                :wiki(wz3 / Australia))
+            :op6(c7x / country
+                :wiki(wz4 / Đài_Loan)
+                :name(n7 / name
+                    :op1(đ2 / đài)
+                    :op2(l1 / loan)))
+            :op5(c6 / country
+                :name(n6 / name
+                    :op1(s / singapore))
+                :wiki(wz5 / Singapore))
+            :op4(c5 / country
+                :wiki(wz6 / New_Zealand)
+                :name(n5 / name
+                    :op1(n2 / new)
+                    :op2(z / zealand)))
+            :op2(c3 / country
+                :name(n3 / name
+                    :op1(c1 / canada))
+                :wiki(wz7 / Canada)))))
+
+#::snt anh đu nuôi đến khi heo lớn .
+(n / nuôi
+    :agent(a / anh
+        :mod(p / person
+            :name(n1 / name
+                :op1(đ / đu))
+            :wiki -))
+    :duration(k / khi
+        :prep(đ1 / đến)
+        :op1(l / lớn
+            :pivot(h / heo))))
+
+#::snt lụt là hiện tượng nước tràn ngập một vùng đất .
+(h / hiện_tượng
+    :domain(l / lụt)
+    :mod(n / nước
+        :theme-of(t / tràn_ngập
+            :location(v / vùng
+                :mod(đ / đất))
+            :theme n)))
+
+#::snt tác phẩm thể hiện lập trường chính trị phải phụng sự cho chiến tranh .
+(t1 / thể_hiện
+    :theme(t / tác_phẩm)
+    :theme(l / lập_trường
+        :topic(o / obligate-01
+            :topic(p1 / phụng_sự
+                :theme(c / chính_trị)
+                :goal(c2 / chiến_tranh
+                    :prep(c1 / cho))))))
+
+#::snt cuộc chiến được ghi nhớ bởi việc hai bên không sử dụng không quân tham chiến .
+(g / ghi_nhớ
+    :theme(c / cuộc_chiến)
+    :reason(v / việc
+        :agent-of(s / sử_dụng
+            :agent(b1 / bên
+                :quant 2)
+            :polarity -
+            :theme(k1 / không_quân
+                :agent-of(t / tham_chiến))))
+    :modality +)
+
+#::snt liban , tên đầy đủ cộng hoà liban , là một quốc gia nhỏ tại vùng trung đông .
+(q / quốc_gia
+    :mod(n / nhỏ)
+    :part-of(v / vùng
+        :location(w / world-region 
+            :name(n1 / name
+                :op1(t2 / trung)
+                :op2(đ1 / đông))
+            :wiki(wz1 / Trung_Đông)))
+    :domain(c1 / country
+        :mod(t / tên
+            :mod(đ / đầy_đủ)
+            :mod(c / cộng_hoà
+                :compound(c2 / country
+                    :name(n3 / name
+                        :op1(l1 / liban))
+                    :wiki(wz2 / Liban))))
+        :name(n2 / name
+            :op1(l / liban))
+        :wiki(wz3 / Liban)))
+
+#::snt tôi đã gặp cô giáo dạy thcs .
+(g / gặp
+    :agent(t / tôi)
+    :tense(đ / đã)
+    :goal(c / cô_giáo
+        :agent-of(d / dạy
+            :theme(t1 / thcs))))
+
+#::snt có nhiều website cung cấp các nơi đặt phòng .
+(c / có
+    :theme(w / website
+        :quant(n / nhiều)
+        :theme-of(c1 / cung_cấp
+            :theme(n1 / nơi
+                :theme-of(đ / đặt
+                    :theme(p / phòng))))))
+
+#::snt thần xã itsukushima là nơi thờ thần đạo nằm trên đảo itsukushima .
+(n / nơi
+    :domain(t / thần_xã
+        :compound(w / worship-place
+            :wiki(wz1 / Itsukushima )
+            :name(n4 / name
+                :op1(i / itsukushima))))
+    :location-of(t1 / thờ
+        :theme(t2 / thần_đạo))
+    :theme-of(n1 / nằm
+        :location(ix / island
+            :prep(t3 / trên)
+            :name(n2 / name
+                :op1(i1 / itsukushima))
+            :wiki(wz2 / Itsukushima))))
+
+#::snt tôi thích cái áo rách này .
+(t1 / thích
+    :pivot(t / tôi)
+    :theme(á / áo
+        :classifier(c / cái)
+        :mod(r / rách)
+        :mod(n / này)))
+
+#::snt các phân tử thuộc bộ gen ti thể đều là adn vòng .
+(a / adn
+    :domain(p / phân_tử
+        :theme-of(t / thuộc
+            :part-of(b / bộ
+                :mod(g / gen
+                    :compound(t1 / ti_thể)))
+            :theme p))
+    :mod(v / vòng))
+
+#::snt tôi ngủ trong khi họp .
+(n / ngủ
+    :agent(t / tôi)
+    :time(k / khi
+        :prep(t1 / trong)
+        :agent-of(h / họp
+            :agent t)))
+
+#::snt ông làm thái thượng hoàng cho đến khi qua đời .
+(l / làm
+    :agent(ô / ông)
+    :theme(t / thái_thượng_hoàng)
+    :duration(k / khi
+        :prep(đ / đến)
+        :op1(q / qua_đời
+            :pivot ô)))
+
+#::snt tôi dậy khi trời sáng .
+(d / dậy
+    :agent(t / tôi)
+    :time(s / sáng
+        :theme(t1 / trời)))
+
+#::snt johnson qua đời sau khi ông nhậm chức được 5 tháng .
+(q / qua_đời
+    :pivot(p / person
+        :wiki -
+        :name(n2 / name
+            :op1(j / johnson)))
+    :time(a / after
+        :op1(n / nhậm_chức
+            :duration(tx / temporal-quantity
+                :quant 5
+                :unit(t / tháng))
+            :agent j)))
+
+#::snt tôi thấy người đàn ông mà em yêu .
+(t1 / thấy
+    :pivot(t / tôi)
+    :goal(n / người
+        :mod(đ / đàn_ông)
+        :goal-of(y / yêu
+            :pivot(e / em))))
+
+#::snt thực đơn đúng các món mà em thích .
+(đ / đúng
+    :domain(t / thực_đơn)
+    :theme(m / món
+        :theme-of(t1 / thích
+            :pivot(e / em))))
+
+#::snt đây là nơi tôi đã sinh ra .
+(n / nơi
+    :domain(đ / đây)
+    :location-of(s / sinh
+        :pivot(t / tôi)
+        :tense(đ1 / đã)
+        :compound(r / ra)))
+
+#::snt adn mang thông tin di truyền về sản phẩm mà gen đó quy định .
+(m / mang
+    :theme(a / adn)
+    :topic(t / thông_tin
+        :mod(d / di_truyền)
+        :topic(s / sản_phẩm
+            :theme-of(q / quy_định
+                :theme(g / gen
+                    :mod(đ / đó))))))
+
+#::snt kyansittha đã xây dựng chùa shwezigon mà vua anawrahta còn làm dang dở .
+(x / xây_dựng
+    :tense(đ / đã)
+    :result-arg1(c / chùa
+        :agent-of(l / làm
+            :agent(v / vua
+                :wiki(wz1 / Anawrahta)
+                :name(n3 / name
+                    :op1(a / anawrahta)))
+            :manner(d / dang_dở))
+        :mod(n1 / name
+            :wiki -
+            :name(n2 / name
+                :op1(s / shwezigon))))
+    :agent(p / person
+        :wiki(wz3 / Kyansittha)
+        :name(n / name
+            :op1(k / kyansittha))))
+
+#::snt quyển sách này , tôi chỉ thấy bán ở đây .
+(t1 / thấy
+    :theme(s / sách
+        :classifier(q / quyển)
+        :mod(n / này))
+    :pivot(t / tôi)
+    :degree(c / chỉ)
+    :compound(b / bán)
+    :location(đ / đây
+        :prep(ở / ở)))
+
+#::snt nhà , ông ấy có năm bảy cái .
+(c / có
+    :theme(n / nhà
+        :quant(n1 / năm_bảy
+            :classifier(c1 / cái)))
+    :pivot(ô / ông
+        :mod(ấ / ấy)))
+
+#::snt cụ thể : chúng ta phải đi ngay .
+(c / cụ_thể
+    :topic(o / obligate-01
+        :topic(đ / đi
+            :agent(c1 / chúng_ta)
+            :manner(n / ngay))))
+
+#::snt như trên đã nói , anh ấy vô tội .
+(v / vô_tội
+    :example(n1 / nói
+        :location(t / trên)
+        :tense(đ / đã))
+    :domain(a / anh
+        :mod(ấ / ấy)))
+
+#::snt chiều , trời sẽ nổi gió .
+(n / nổi
+    :theme(t / trời)
+    :tense(s / sẽ)
+    :theme(g / gió)
+    :time(d / date-entity
+        :dayperiod(c / chiều)))
+
+#::snt hôm nay , học sinh thi môn văn .
+(t / thi
+    :agent(h1 / học_sinh)
+    :theme(m / môn
+        :mod(v / văn))
+    :time(tx / today))
+
+#::snt hiện tại , anh ấy không có mặt ở nhà .
+(c / có_mặt
+    :pivot(a / anh
+        :mod(ấ / ấy))
+    :polarity -
+    :location(n / nhà
+        :prep(ở / ở))
+    :time(n1 / now))
+
+#::snt năm nay , thời tiết không bình thường .
+(b / bình_thường
+    :domain(t / thời_tiết)
+    :polarity -
+    :time(n / now
+        :unit(y / year)))
+
+#::snt năm 1900 , ông ra nước ngoài .
+(r / ra
+    :agent(ô / ông)
+    :location(n1 / nước_ngoài)
+    :time(d / date-entity 
+        :year 1900))
+
+#::snt ông ra nước ngoài năm 20 tuổi .
+(r / ra
+    :agent(ô / ông)
+    :location(n / nước_ngoài)
+    :time(b / before
+        :op1(n1 / now)
+        :quant(t1 / temporal-quantity
+            :quant 20
+            :unit(t / tuổi))))
+
+#::snt nó học giỏi để cha mẹ vui lòng .
+(h / học
+    :agent(n / nó)
+    :degree(g / giỏi)
+    :purpose(v / vui_lòng
+        :domain(c / cha_mẹ)))
+
+#::snt xe máy điện không dùng bàn đạp để chạy .
+(d / dùng
+    :theme(x / xe_máy
+        :mod(đ / điện))
+    :polarity -
+    :instrument(b / bàn_đạp)
+    :purpose(c / chạy
+        :theme x))
+
+#::snt đó là phương pháp thực nghiệm nhằm phân biệt các loài vi khuẩn .
+(p / phương_pháp
+    :domain(đ / đó)
+    :mod(t / thực_nghiệm)
+    :purpose(n / nhằm
+        :topic(p1 / phân_biệt
+            :theme(l1 / loài
+                :mod(v / vi_khuẩn)))))
+
+#::snt để làm việc hiệu quả nhà máy cần trang bị máy móc hiện đai .
+(c / cần
+    :purpose(l / làm_việc
+        :manner(h / hiệu_quả)
+        :agent n)
+    :pivot(n / nhà_máy)
+    :topic(t / trang_bị
+        :theme(m / máy_móc
+            :mod(h1 / hiện_đai))
+        :agent n))
+
+#::snt theo luật , tôi đã đúng .
+(đ1 / đúng
+    :condition(t / theo
+        :source(l / luật))
+    :domain(t1 / tôi)
+    :tense(đ / đã))
+
+#::snt trời vừa sáng , tôi đã thức dậy .
+(m / multi-sentence
+    :snt2(s / sáng
+        :theme(t / trời)
+        :time(v / vừa))
+    :snt1(t2 / thức
+        :agent(t1 / tôi)
+        :tense(đ / đã)
+        :compound(d / dậy)))
+
+#::snt nó chạy như điên .
+(c / chạy
+    :agent(n / nó)
+    :compared-to(đ / điên)
+    :degree(e / equal))
+
+#::snt nó làm như không biết gì .
+(l / làm
+    :pivot(n / nó)
+    :compared-to(b / biết
+        :polarity -
+        :theme(g / gì)
+        :pivot n)
+    :degree(e / equal))
+
+#::snt tôi không nhìn thấy con suối vì nó nằm khuất sau đồi cát .
+(n / nhìn
+    :agent(t / tôi)
+    :polarity -
+    :compound(t1 / thấy)
+    :goal(s / suối
+        :classifier(c / con))
+    :reason(nx2 / nằm
+        :manner(k1 / khuất)
+        :location(s1 / sau
+            :mod(đ / đồi
+                :mod(c1 / cát)))
+        :theme s))
+
+#::snt nó bảo : anh không được đi .
+(b / bảo
+    :agent(n / nó)
+    :topic(r / recommend-01
+        :topic(đ1 / đi
+            :agent(a / anh)
+            :polarity -)))
+
+#::snt nó bảo : “ anh không được đi ” .
+(b / bảo
+    :agent(n / nó)
+    :topic(r / recommend-01
+        :topic(đ1 / đi
+            :agent(a / anh)
+            :polarity -)))
+
+#::snt rồng râu là thợ săn tầm nhìn , chúng cần nhìn thấy thức ăn để di chuyển .
+(m / multi-sentence
+    :snt1(t / thợ_săn
+        :domain(r / rồng
+            :compound(r1 / râu))
+        :mod(t1 / tầm_nhìn))
+    :snt2(c1 / cần
+        :pivot(c / chúng)
+        :topic(n / nhìn
+            :compound(t2 / thấy)
+            :goal(t3 / thức_ăn)
+            :purpose(d / di_chuyển
+                :agent c)
+            :agent c)))
+
+#::snt gã đó , anh nói , đã đi rồi .
+(n / nói
+    :agent(a / anh)
+    :topic(đ2 / đi
+        :agent(g / gã
+            :mod(đ / đó))
+        :tense(đ1 / đã)))
+
+#::snt ông nói : kỷ luật cán bộ gây chậm giải ngân vốn đầu tư công
+(n / nói
+    :agent(ô / ông)
+    :topic(k / kỷ_luật
+        :patient(c / cán_bộ
+            :agent-of(g / gây
+                :topic(g1 / giải_ngân
+                    :manner(c1 / chậm)
+                    :theme(v / vốn
+                        :mod(đ / đầu_tư
+                            :compound(c2 / công))))
+                :agent c))))
+
+#::snt bà viết : kỷ luật cán bộ gây chậm giải ngân vốn đầu_tư_công
+(v / viết
+    :agent(b / bà)
+    :topic(k / kỷ_luật
+        :patient(c / cán_bộ
+            :agent-of(g / gây
+                :topic(g1 / giải_ngân
+                    :manner(c1 / chậm)
+                    :theme(v1 / vốn
+                        :mod(đ / đầu_tư_công)))
+                :agent c))))
+
+#::snt thủ tướng : kỷ luật cán bộ gây chậm giải ngân vốn đầu_tư_công
+(t / thủ_tướng
+    :topic(k / kỷ_luật
+        :patient(c / cán_bộ
+            :agent-of(g / gây
+                :topic(g1 / giải_ngân
+                    :manner(c1 / chậm)
+                    :theme(v / vốn
+                        :mod(đ / đầu_tư_công)))
+                :agent c))))
+
+#::snt sống , chúng ta mong được sống làm_người .
+(m / mong
+    :pivot(c / chúng_ta)
+    :topic(s1 / sống
+        :purpose(l / làm_người
+            :pivot c)
+        :modality +
+        :pivot c))
+
+#::snt nhà , ông ấy có năm bảy cái nhà .
+(c / có
+    :pivot(ô / ông
+        :mod(ấ / ấy))
+    :theme(n2 / nhà
+        :quant(n1 / năm_bảy
+            :classifier(c1 / cái))))
+
+#::snt thuốc , ông ấy không hút .
+(h / hút
+    :theme(t / thuốc)
+    :agent(ô / ông
+        :mod(ấ / ấy))
+    :polarity -)
+
+#::snt toán , cô ấy giỏi .
+(g / giỏi
+    :topic(t / toán)
+    :domain(c / cô
+        :mod(ấ / ấy)))
+
+#::snt cây này , lá to
+(t / to
+    :domain(l / lá
+        :part-of(c / cây
+            :mod(n / này))))
+
+#::snt cô ấy đẹp nước da .
+(đ / đẹp
+    :domain(n / nước_da
+        :part-of(c / cô
+            :mod(ấ / ấy))))
+
+#::snt vợ , ông ấy có hai bà .
+(c / có
+    :theme(v / vợ
+        :quant 2
+            :classifier(b / bà))
+    :pivot(ô / ông
+        :mod(ấ / ấy)))
+
+#::snt hàng do chúng tôi sản xuất .
+(s / sản_xuất
+    :result-arg1(h / hàng)
+    :agent(c / chúng_tôi))
+
+#::snt chiến lược phát triển do lãnh đạo quyết định .
+(q / quyết_định
+    :theme(c / chiến_lược
+        :mod(p / phát_triển))
+    :agent(l / lãnh_đạo))
+
+#::snt bệnh dại là bệnh do virus dại gây nên .
+(b1 / bệnh
+    :domain(b / bệnh
+        :mod(d / dại))
+    :cause(g / gây
+        :agent(v / virus
+            :mod(d2 / dại))
+        :compound(n / nên)))
+
+#::snt những gì cô ấy nói có ý nghĩa .
+(c1 / có
+    :theme(g / gì
+        :result-of(n1 / nói
+            :agent(c / cô
+                :mod(ấ / ấy))))
+    :theme(ý / ý_nghĩa))
+
+#::snt lan nó rất ngoan .
+(n1 / ngoan
+    :degree(r / rất)
+    :domain(p / person
+        :name(n2 / name
+            :op1(l / lan))
+        :wiki -))
+
+#::snt giống đực , nó thường tổn hao đối với giống cái .
+(t1 / tổn_hao
+    :pivot(g / giống
+        :mod(đ / đực))
+    :degree(t / thường)
+    :goal(g1 / giống
+        :mod(c / cái)))
+
+#::snt một hợp chất có tính kiềm mạnh , nó rất hữu ích trong tổng hợp hữu cơ .
+(a / and
+    :op1(c / có
+        :theme(h / hợp_chất)
+        :theme(t / tính
+            :mod(k / kiềm)
+            :degree(m1 / mạnh)))
+    :op2(h1 / hữu_ích
+        :degree(r / rất)
+        :topic(t2 / tổng_hợp
+            :prep(t1 / trong)
+            :mod(h2 / hữu_cơ))
+        :domain h))
+
+#::snt phép tính lambda bất định kiểu không tránh khỏi các nghịch lí về lí thuyết tập hợp .
+(t / tránh
+    :theme(p / phép_tính
+        :mod(l / lambda)
+        :manner(b / bất_định
+            :mod(k / kiểu)))
+    :polarity -
+    :compound(k2 / khỏi)
+    :theme(n / nghịch_lí
+        :topic(l1 / lí_thuyết_tập_hợp)))
+
+#::snt anh ơi chờ em với !
+(c / chờ
+    :goal(a / anh
+        :mode expressive)
+    :source(e / em)
+    :mode imperative
+    :pivot a)
+
+#::snt chuẩn bị lên đường , anh em ơi !
+(c / chuẩn_bị
+    :mode imperative
+    :goal(a / anh_em
+        :mode expressive)
+    :agent a)
+
+#::snt lu , im đi !
+(i / im
+    :patient(l / lu)
+    :mode imperative)
+
+#::snt shop ơi ! bạn có đấy không ?
+(c / có
+    :goal(s / shop
+        :mode expressive)
+    :location(đ / đấy)
+    :mode interrogative
+    :pivot s)
+
+#::snt có được đổi hàng không ad nhỉ ?
+(đ1 / đổi
+    :modality(c / có
+        :compound(đ / được))
+    :theme(h / hàng)
+    :mode interrogative
+    :goal(a / ad
+        :mode expressive))
+
+#::snt bạn có thể nói rõ được không bạn !
+(p / possible-01 
+    :topic(n / nói
+        :agent(b / bạn)
+        :manner(r / rõ)
+        :modality(đ / được)
+        :mode interrogative))
+
+#::snt tôi đây , bạn cần gì ?
+(c / cần
+    :source(t / tôi
+        :mod(đ / đây))
+    :pivot(b / bạn)
+    :theme(a / amr-unknown)
+    :mode interrogative)
+
+#::snt ôi , trời mưa !
+(m / mưa
+    :mode expressive
+    :theme(t / trời))
+
+#::snt trời ! đám mạ bị trâu giẫm nát rồi .
+(g / giẫm
+    :mode expressive
+    :patient(m / mạ
+        :classifier(đ / đám))
+    :agent(t1 / trâu)
+    :manner(n / nát)
+    :modality(r / rồi)
+    :modality -)
+
+#::snt cái này ăn được nè !
+(ă / ăn
+    :theme(c / cái
+        :mod(n / này))
+    :manner(đ / được)
+    :modality(n1 / nè))
+
+#::snt nó hên thiệt .
+(h / hên
+    :domain(n / nó)
+    :modality(t / thiệt))
+
+#::snt cái con mèo đấy mắn đẻ lắm !
+(đ1 / đẻ
+    :agent(m / mèo
+        :classifier(c1 / con)
+        :mod(đ / đấy))
+    :degree(m1 / mắn)
+    :degree(l / lắm))
+
+#::snt việc đó chính tôi cũng không biết .
+(b / biết
+    :topic(v / việc
+        :mod(đ / đó))
+    :pivot(t / tôi)
+    :polarity -)
+
+#::snt tôi quên khuấy đi .
+(q / quên_khuấy
+    :pivot(t / tôi)
+    :modality(đ / đi))
+
+#::snt tôi quên khuấy đi mất .
+(q / quên_khuấy
+    :pivot(t / tôi)
+    :modality(đ / đi
+        :compound(m / mất)))
+
+#::snt chúng ta phải đi thôi !
+(o / obligate-01
+    :topic(đ / đi
+        :agent(c / chúng_ta)
+        :mode imperative))
+
+#::snt tôi được ăn ngon .
+(ă / ăn
+    :beneficiary-arg0(t / tôi)
+    :degree(n / ngon)
+    :modality +)
+
+#::snt tôi phải đi ngay .
+(o / obligate-01
+    :topic(đ / đi
+        :agent(t / tôi)
+        :manner(n / ngay)))
+
+#::snt tôi quyết ra_đi .
+(r / ra_đi
+    :agent(t / tôi)
+    :modality(q / quyết))
+
+#::snt anh muốn chơi cờ .
+(m / muốn
+    :pivot(a / anh)
+    :topic(c / chơi
+        :theme(c1 / cờ)
+        :agent a))
+
+#::snt việc đó đáng làm .
+(đ1 / đáng
+    :theme(v / việc
+        :mod(đ / đó))
+    :manner(l / làm))
+
+#::snt tôi muốn bố mẹ giúp tuấn tiền .
+(m / muốn
+    :pivot(t / tôi)
+    :topic(g / giúp
+        :agent(b / bố_mẹ)
+        :theme(t2 / tiền)
+        :beneficiary-arg2(p / person
+            :name(n / name
+                :op1(t1 / tuấn))
+            :wiki -)))
+
+#::snt nó bị bố đánh .
+(đ / đánh
+    :patient(n / nó)
+    :agent(b1 / bố)
+    :modality -)
+
+#::snt nam được nhà trường khen thưởng .
+(k / khen_thưởng
+    :agent(n1 / nhà_trường)
+    :beneficiary-arg0(p / person
+        :wiki -
+        :name(n2 / name
+            :op1(n / nam)))
+    :modality +)
+
+#::snt máy bay của địch vừa bị quân ta bắn rơi .
+(b1 / bắn
+    :patient(m / máy_bay
+        :poss(đ / địch))
+    :agent(q / quân
+        :mod(t / ta))
+    :manner(r / rơi)
+    :time(bx1 / before)
+    :modality +)
+
+#::snt mảnh vườn bị địch phá tan hoang .
+(p / phá
+    :patient(v / vườn
+        :classifier(m / mảnh))
+    :agent(đ / địch)
+    :manner(t / tan_hoang)
+    :modality -)
+
+#::snt ông ấy được công chúng tán thưởng .
+(t / tán_thưởng
+    :beneficiary-arg0(ô / ông
+        :modality(ấ / ấy))
+    :pivot(c / công_chúng)
+    :modality +)
+
+#::snt vở kịch được công chúng hoan nghênh .
+(h / hoan_nghênh
+    :theme(k / kịch
+        :classifier(v / vở))
+    :pivot(c / công_chúng)
+    :modality +)
+
+#::snt tôi bị đánh bởi nó .
+(đ / đánh
+    :patient(t / tôi)
+    :agent(n / nó)
+    :modality -)
+
+#::snt giải thưởng được tài trợ bởi doanh nghiệp .
+(t / tài_trợ
+    :theme(g / giải_thưởng)
+    :agent(d / doanh_nghiệp)
+    :modality +)
+
+#::snt ngôi nhà được bao bọc bởi một khu vườn rậm rạp .
+(b / bao_bọc
+    :theme(n1 / nhà
+        :classifier(n / ngôi))
+    :theme(k / khu
+        :mod(v / vườn)
+        :mod(r / rậm_rạp))
+    :modality +)
+
+#::snt tôi bị đánh .
+(đ / đánh
+    :patient(t / tôi)
+    :modality -)
+
+#::snt bé được cho kẹo .
+(c / cho
+    :beneficiary-arg0(b / bé)
+    :theme(k / kẹo)
+    :modality +)
+
+#::snt nó bị trúng đạn .
+(t / trúng
+    :patient(n / nó)
+    :instrument(đ / đạn)
+    :modality -)
+
+#::snt tôi vừa bị mất cắp .
+(m / mất_cắp
+    :pivot(t / tôi)
+    :time(b / before)
+    :modality -)
+
+#::snt đất nước ta đã bị tàn phá nặng nề .
+(t1 / tàn_phá
+    :patient(đ / đất_nước
+        :mod(t / ta))
+    :tense(đ1 / đã)
+    :manner(n / nặng_nề)
+    :modality -)
+
+#::snt nhà văn này được trao giải nhất .
+(t / trao
+    :beneficiary-arg0(n / nhà_văn
+        :mod(n1 / này))
+    :theme(g / giải
+        :mod(n2 / nhất))
+    :modality +)
+
+#::snt nguyễn du là nhà thơ lớn của việt nam .
+(n1 / nhà_thơ
+    :mod(l1 / lớn)
+    :source(c / country
+        :wiki(wz1 / Việt_Nam)
+        :name(n4 / name
+            :op1(v / việt)
+            :op2(n2 / nam)))
+    :domain(p / person
+        :name(n3 / name
+            :op1(n / nguyễn)
+            :op2(d / du))
+        :wiki(wz2 / Nguyễn_Du)))
+
+#::snt tôi là người có lỗi .
+(n / người
+    :domain(t / tôi)
+    :pivot-of(c / có
+        :compound(l1 / lỗi)))
+
+#::snt người có lỗi là tôi .
+(t / tôi
+    :domain(n / người
+        :pivot-of(c / có
+            :compound(l / lỗi))))
+
+#::snt đây là một trong vô vàn chuyện nhỏ .
+(c / chuyện
+    :domain(đ / đây)
+    :mod(n / nhỏ)
+    :quant(i / include-91
+        :theme c
+            :quant(v / vô_vàn))
+    :quant 1)
+
+#::snt cái áo rách này là của tôi .
+(á / áo
+    :classifier(c / cái)
+    :mod(r / rách)
+    :mod(n / này)
+    :poss(t / tôi))
+
+#::snt bác là bác biền có phải không ?
+(p / phải
+    :mode interrogative
+    :topic(px / person
+        :domain(b / bác)
+        :wiki -
+        :name(n / name
+            :op1(b2 / biền
+                :classifier(b1 / bác)))))
+
+#::snt tuổi trẻ là mùa xuân của đất nước .
+(m / mùa_xuân
+    :domain(t / tuổi_trẻ)
+    :part-of(đ / đất_nước))
+
+#::snt cuốc cày là vũ khí .
+(v / vũ_khí
+    :domain(c / cuốc
+        :compound(c1 / cày)))
+
+#::snt anh ấy vẫn là anh ấy .
+(a1 / anh
+    :domain(a / anh
+        :mod(ấ / ấy))
+    :mod(ấ1 / ấy))
+
+#::snt hà nội là đầu não của phong trào cải cách ở bắc kỳ .
+(đ / đầu_não
+    :part-of(p / phong_trào
+        :mod(c1 / cải_cách))
+    :location(l / local-region 
+        :name(n2 / name
+            :op1(b / bắc)
+            :op2(k / kỳ))
+        :wiki(wz1 / Bắc_Kỳ))
+    :domain(c / city
+        :wiki(wz2 / Hà_Nội)
+        :name(n1 / name
+            :op1(h / hà)
+            :op2(n / nội))))
+
+#::snt hôm đó chính là ngày sinh của mịch .
+(n / ngày_sinh
+    :domain(h / hôm
+        :mod(đ / đó))
+    :poss(p / person
+        :name(n1 / name
+            :op1(m / mịch))
+        :wiki -))
+
+#::snt xu hướng này là hình thức giao lưu giữa các đoàn nghệ thuật .
+(h / hình_thức
+    :domain(x / xu_hướng
+        :mod(n / này))
+    :mod(đ / đoàn
+        :agent-of(g / giao_lưu)
+        :mod(n1 / nghệ_thuật)))
+
+#::snt người mù là người tàn tật .
+(n1 / người
+    :domain(n / người
+        :mod(m / mù))
+    :mod(t / tàn_tật))
+
+#::snt đó là lý do giải thích những vụ vận chuyển ma tuý được tiến hành .
+(l1 / lý_do
+    :domain(đ / đó)
+    :theme-of(g / giải_thích
+        :theme(v / vụ
+            :mod(v1 / vận_chuyển
+                :theme(m / ma_tuý))
+            :agent-of(t / tiến_hành
+                :modality -))))
+
+#::snt lan cao và xinh xắn .
+(a / and
+    :op1(c / cao
+        :domain(p / person
+            :name(n / name
+                :op1(l / lan))
+            :wiki -))
+    :op2(x / xinh_xắn
+        :domain p))
+
+#::snt lan và linh đều xinh .
+(x / xinh
+    :domain(a / and
+        :op1(p / person
+            :name(n / name
+                :op1(l / lan))
+            :wiki -)
+        :op2(px / person
+            :wiki -
+            :name(n1 / name
+                :op2(l1 / linh)))))
+
+#::snt tôi gặp cô ấy ở sân ga và hôn cô ấy .
+(a / and
+    :op1(g / gặp
+        :agent(t / tôi)
+        :goal(c / cô
+            :mod(ấ / ấy))
+        :location(s / sân_ga))
+    :op2(h / hôn
+        :goal c
+        :agent t))
+
+#::snt tôi với anh sẽ đi lên
+(đ / đi
+    :agent(t / tôi)
+    :accompanier(a / anh)
+    :tense(s / sẽ)
+    :direction(l / lên))
+
+#::snt và anh đã yêu em .
+(a1 / and
+    :op2(y / yêu
+        :pivot(a / anh)
+        :tense(đ / đã)
+        :beneficiary(e / em)))
+
+#::snt lan học giỏi và hát hay .
+(ax / and
+    :op1(h / học
+        :agent(l / lan)
+        :degree(g / giỏi))
+    :op2(h1 / hát
+        :degree(h2 / hay)
+        :agent l))
+
+#::snt họ đang bơi hoặc đá bóng .
+(o / or
+    :op1(b / bơi
+        :agent(h / họ)
+        :tense(đ / đang))
+    :op2(đ1 / đá
+        :theme(b1 / bóng)
+        :agent h))
+
+#::snt tôi ở lại cùng anh .
+(ở / ở
+    :pivot(t / tôi)
+    :compound(l / lại)
+    :accompanier(a / anh))
+
+#::snt xã đứng ra bảo lãnh , vận động dân trở về cải tạo , khai hoang .
+(đ / đứng
+    :agent(x / xã)
+    :compound(r / ra)
+    :purpose(a / and
+        :op1(b / bảo_lãnh)
+        :op2(v / vận_động
+            :agent-of(t / trở_về
+                :beneficiary-arg1(d / dân)
+                :purpose(a2 / and
+                    :op1(c / cải_tạo
+                        :agent d)
+                    :op2(k / khai_hoang
+                        :agent d))))))
+
+#::snt ngành nghề kinh doanh cốt lõi của fpt là viễn thông , công nghiệp nội dung và các dịch vụ cntt .
+(a / and
+    :domain(n / ngành_nghề
+        :mod(k / kinh_doanh
+            :degree(c / cốt_lõi))
+        :part-of(f / fpt))
+    :op1(v / viễn_thông)
+    :op2(c2 / công_nghiệp
+        :mod(n1 / nội_dung))
+    :op3(d / dịch_vụ
+        :mod(c4 / cntt)))
+
+#::snt cô ấy không những xinh mà còn thông minh .
+(a / and
+    :op1(x / xinh
+        :domain(c / cô
+            :mod(ấ / ấy)))
+    :op2(t / thông_minh
+        :domain c))
+
+#::snt cô ấy xinh nhưng lười .
+(cx / contrast-01
+    :ARG1(x / xinh
+        :domain(c / cô
+            :mod(ấ / ấy)))
+    :ARG2(l / lười
+        :domain c))
+
+#::snt đó là một đảo hoang nằm ở phía tây thuộc biển thái bình dương .
+(n / nằm
+    :domain(đ / đó)
+    :theme(đ1 / đảo
+        :quant 1
+        :mod(h / hoang))
+    :direction(p / phía
+        :mod(t / tây)
+        :part-of(t1 / thuộc
+            :theme(b / biển
+                :location(s / sea
+                    :name(n1 / name
+                        :op1(t2 / thái)
+                        :op2(b1 / bình)
+                        :op3(d / dương))
+                    :wiki(wz1 / Thái_Bình_Dương))))))
+
+#::snt mặt trời đang lặn .
+(l / lặn
+    :pivot(m / mặt_trời)
+    :tense(đ / đang))
+
+#::snt anh ấy đã đi từ hôm qua .
+(đ1 / đi
+    :agent(a / anh
+        :mod(ấ / ấy))
+    :tense(đ / đã)
+    :initialTime(h / hôm_qua))
+
+#::snt trời vẫn đang mưa .
+(m / mưa
+    :pivot(t / trời)
+    :manner(v / vẫn)
+    :tense(đ / đang))
+
+#::snt quả vẫn còn xanh .
+(x / xanh
+    :pivot(q / quả)
+    :manner(v / vẫn))
+
+#::snt chúng ta không có vốn cũng bằng không .
+(c1 / có
+    :pivot(c / chúng_ta)
+    :polarity -
+    :theme(v / vốn)
+    :result(b / bằng_không))
+
+#::snt cô ta đã có gia đình rồi .
+(c1 / có
+    :pivot(c / cô
+        :mod(t / ta))
+    :tense(đ / đã)
+    :compound(g / gia_đình))
+
+#::snt họ vừa mới tìm thấy nó rồi .
+(t / tìm
+    :agent(h / họ)
+    :time(v / vừa
+        :compound(m / mới))
+    :compound(t1 / thấy)
+    :beneficiary(n / nó))
+
+#::snt họ cũng vừa mới tìm thấy nó rồi .
+(t / tìm
+    :agent(h / họ)
+    :modality(c / cũng)
+    :time(v / vừa
+        :compound(m / mới))
+    :compound(t1 / thấy)
+    :beneficiary(n / nó))
+
+#::snt ông chương có thể là người gia trưởng .
+(n / người
+    :modality(c1 / có_thể)
+    :mod(g / gia_trưởng)
+    :domain(p / person
+        :wiki -
+        :name(n1 / name
+            :op1(ô / ông)
+            :op2(c / chương))))
+
+#::snt có thể ông chương là người gia trưởng .
+(n / người
+    :modality(c / có_thể)
+    :mod(g / gia_trưởng)
+    :domain(p / person
+        :wiki -
+        :name(nx / name
+            :op1(ô / ông)
+            :op2(c1 / chương))))
+
+#::snt nam đi nhanh .
+(đ / đi
+    :manner(n1 / nhanh)
+    :agent(p / person
+        :wiki -
+        :name(nx1 / name
+            :op1(n / nam))))
+
+#::snt nam đi rất nhanh .
+(đ / đi
+    :manner(n1 / nhanh
+        :degree(r / rất))
+    :agent(p / person
+        :name(nx1 / name
+            :op1(n / nam))
+        :wiki -))
+
+#::snt nam đi nhanh quá .
+(đ / đi
+    :manner(n1 / nhanh
+        :degree(q / quá))
+    :agent(p / person
+        :name(nx1 / name
+            :op1(n / nam))
+        :wiki -))
+
+#::snt nó chạy thẳng vào nhà nghỉ .
+(c / chạy
+    :agent(n / nó)
+    :direction(t / thẳng)
+    :finalLocation(n1 / nhà_nghỉ
+        :prep(v / vào)))
+
+#::snt việc đó cần nói hơn .
+(c / cần
+    :theme(n / nói
+        :topic(v / việc
+            :mod(đ / đó)))
+    :degree(h / hơn))
+
+#::snt xe chạy nhanh hơn .
+(c / chạy
+    :theme(x / xe)
+    :manner(n / nhanh
+        :degree(h / hơn)))
+
+#::snt gió thổi chậm hơn .
+(t / thổi
+    :pivot(g / gió)
+    :manner(c / chậm
+        :degree(h / hơn)))
+
+#::snt nhà này rộng thênh thang .
+(r / rộng
+    :domain(n / nhà
+        :mod(n1 / này))
+    :degree(t / thênh_thang))
+
+#::snt bộ trang phục đó đẹp lộng lẫy .
+(đ1 / đẹp
+    :domain(t / trang_phục
+        :classifier(b / bộ)
+        :mod(đ / đó))
+    :manner(l / lộng_lẫy))
+
+#::snt cô ấy ngày càng đẹp hơn .
+(đ / đẹp
+    :domain(c / cô
+        :mod(ấ / ấy))
+    :degree(n / ngày_càng)
+    :degree(h / hơn))
+
+#::snt nó dễ dàng thực hiện phép tính .
+(t / thực_hiện
+    :agent(n / nó)
+    :degree(d / dễ_dàng)
+    :theme(p / phép_tính))
+
+#::snt bà luôn nhẹ nhàng khuyên bảo đứa cháu .
+(k / khuyên_bảo
+    :agent(b / bà)
+    :modality(l / luôn)
+    :manner(n / nhẹ_nhàng)
+    :beneficiary(c / cháu
+        :classifier(đ / đứa)))
+
+#::snt ông ấy hơn 70 tuổi .
+(7 / 70
+    :domain(ô / ông
+        :mod(ấ / ấy))
+    :mod(h / hơn)
+    :unit(t / tuổi))
+
+#::snt gần 2000 người tham gia cuộc diễu hành .
+(t / tham_gia
+    :agent(n / người
+        :quant 2000
+        :mod(g / gần))
+    :setting(c / cuộc
+        :compound(d / diễu_hành)))
+
+#::snt anh ta không tới .
+(t1 / tới
+    :agent(a / anh
+        :mod(t / ta))
+    :polarity -)
+
+#::snt hai bên đường không một bóng người .
+(k / không
+    :theme(b / bên
+        :quant 2
+        :mod(đ / đường))
+    :theme(b1 / bóng
+        :part-of(n / người)))
+
+#::snt hoa chưa chăm chỉ .
+(c1 / chăm_chỉ
+    :domain(h / hoa)
+    :polarity -)
+
+#::snt nó chẳng thiết gì nữa .
+(t / thiết
+    :pivot(n / nó)
+    :polarity -
+    :theme(g / gì)
+    :modality(n1 / nữa))
+
+#::snt anh ta vẫn không tới .
+(t1 / tới
+    :agent(a / anh
+        :mod(t / ta))
+    :modality(v / vẫn)
+    :polarity -)
+
+#::snt nó vẫn chưa làm bài tập .
+(l / làm
+    :agent(n / nó)
+    :modality(v / vẫn)
+    :polarity -
+    :theme(b / bài_tập))
+
+#::snt doạ thế nó cũng chẳng sợ .
+(d / doạ
+    :manner(t / thế)
+    :result(s / sợ
+        :pivot(n / nó)
+        :modality(c / cũng)
+        :polarity -))
+
+#::snt bà lão mở cửa ra .
+(m / mở
+    :agent(b / bà
+        :mod(l / lão))
+    :theme(c / cửa)
+    :direction(r / ra))
+
+#::snt trưởng thôn tập trung dân lại để họp bàn .
+(t1 / tập_trung
+    :agent(t / trưởng_thôn)
+    :accompanier(d / dân)
+    :direction(l / lại)
+    :purpose(h / họp_bàn))
+
+#::snt thằng bé thu tay về .
+(t1 / thu
+    :agent(b / bé
+        :classifier(t / thằng))
+    :theme(t2 / tay
+        :part-of b)
+    :direction(v / về))
+
+#::snt thuỷ thủ ném hàng xuống .
+(n / ném
+    :agent(t / thuỷ_thủ)
+    :theme(h / hàng)
+    :direction(x / xuống))
+
+#::snt nó đã hiểu ngược lại .
+(h / hiểu
+    :pivot(n / nó)
+    :tense(đ / đã)
+    :manner(n1 / ngược
+        :compound(l / lại)))
+
+#::snt bài đã được chỉnh sửa lần đầu tiên lên website .
+(c / chỉnh_sửa
+    :patient(b / bài)
+    :tense(đ / đã)
+    :time(l / lần
+        :ord(o / ordinal-entity
+            :value 1))
+    :direction(l1 / lên
+        :setting(w / website))
+    :modality +)
+
+#::snt thiện ác , sướng khổ đều bắt đầu từ trong suy nghĩ mà ra .
+(b / bắt_đầu
+    :source(s1 / suy_nghĩ)
+    :manner(r / ra)
+    :theme(a / and
+        :op1(t / thiện_ác)
+        :op2(s / sướng_khổ)))
+
+#::snt cô ta xinh ra .
+(x / xinh
+    :domain(c / cô
+        :mod(t / ta))
+    :manner(r / ra))
+
+#::snt cô ta đang béo lên .
+(b / béo
+    :domain(c / cô
+        :mod(t / ta))
+    :tense(đ / đang)
+    :manner(l / lên))
+
+#::snt cô ta đang béo dần lên .
+(b / béo
+    :domain(c / cô
+        :mod(t / ta))
+    :tense(đ / đang)
+    :manner(l / lên
+        :mod(d / dần)))
+
+#::snt giọng của ông ngày càng nhỏ đi .
+(n1 / nhỏ
+    :domain(g / giọng
+        :poss(ô / ông))
+    :degree(n / ngày_càng)
+    :degree(đ / đi))
+
+#::snt mặt cô ta đang đỏ lên .
+(đ1 / đỏ
+    :domain(m / mặt
+        :part-of(c / cô
+            :mod(t / ta)))
+    :tense(đ / đang)
+    :manner(l / lên))
+
+#::snt mặt cô ta đang đỏ dần lên .
+(đ1 / đỏ
+    :domain(m / mặt
+        :part-of(c / cô
+            :mod(t / ta)))
+    :tense(đ / đang)
+    :manner(l / lên
+        :mod(d / dần)))
+
+#::snt nó cố tình hiểu khác đi .
+(c / cố_tình
+    :agent(n / nó)
+    :purpose(h / hiểu
+        :manner(k / khác
+            :mod(đ / đi))
+        :pivot n))
+
+#::snt nguyễn văn nam .
+(p / person
+    :name(n3 / name
+        :op1(n / nguyễn)
+        :op2(v / văn)
+        :op3(n1 / nam))
+    :wiki -)
+
+#::snt ông cùng minh thái tổ chu nguyên chương lật đổ nhà nguyên .
+(l / lật_đổ
+    :agent(ô / ông)
+    :accompanier(p / person
+        :wiki(wz1 / Chu_Nguyên_Chương)
+        :name(n3 / name
+            :op1(m / minh)
+            :op2(t / thái)
+            :op3(t1 / tổ)
+            :op4(c1 / chu)
+            :op5(n / nguyên)
+            :op6(c2 / chương)))
+    :patient(h / have-org-role-91
+        :wiki(wz2 / Nhà_Nguyên)
+        :name(n4 / name
+            :op1(n1 / nhà)
+            :op2(n2 / nguyên))))
+
+#::snt trận đấu diễn ra lúc 23h chiều .
+(d / diễn
+    :theme(t / trận
+        :compound(đ / đấu))
+    :compound(r / ra)
+    :time(dx / date-entity
+        :initialTime(l / lúc
+            :time(2 / 23h
+                :dayperiod(c / chiều)))))
+
+#::snt thư được gửi ngày 19 tháng 2 lúc 10:32 am .
+(g / gửi
+    :theme(t / thư)
+    :modality +
+    :time(d / date-entity
+        :day(1 / 19)
+        :month(2 / 2)
+        :initialTime(l / lúc
+            :time(11 / 10h32)
+            :dayperiod(a / am))))
+
+#::snt con số ước tính khoảng một triệu cá thể .
+(ư / ước_tính
+    :theme(c / con_số)
+    :result(k / khoảng
+        :unit(c1 / cá_thể)
+        :quant 1000000))
+
+#::snt tổng mức đầu tư dự kiến 2600 tỷ đồng .
+(d / dự_kiến
+    :theme(t / tổng
+        :mod(m / mức
+            :mod(đ / đầu_tư)))
+    :unit(đ1 / đồng)
+    :quant 2600000000000)
+
+#::snt tầng tầng lớp lớp người đi .
+(đ / đi
+    :degree(t / tầng_tầng_lớp_lớp)
+    :agent(n / người))
+
+#::snt tường sơn lam nham lở nhở .
+(s / sơn
+    :patient(t / tường)
+    :result(l / lam_nham_lở_nhở))
+
+#::snt nó cứ xưng ông ông tôi tôi với mọi người .
+(x / xưng
+    :agent(n / nó)
+    :modality(c / cứ)
+    :topic(ô / ông_ông_tôi_tôi)
+    :goal(n1 / người
+        :mod(a / all)))
+
+#::snt đó là nhân vật trong bộ phim blue in the face .
+(n / nhân_vật
+    :domain(đ / đó)
+    :setting(p / phim
+        :prep(t / trong)
+        :classifier(b / bộ)
+        :mod(n1 / name)
+        :name(w / work-of-art
+            :wiki(wz1 / Blue_in_the_face)
+            :name(n2 / name
+                :op1(b1 / blue)
+                :op2(i / in)
+                :op3(t1 / the)
+                :op4(f / face)))))
+
+#::snt angaria neglecta là một loại ốc biển .
+(l1 / loại
+    :domain(a / angaria
+        :compound(n / neglecta))
+    :mod(ố / ốc
+        :mod(b / biển)))
+
+#::snt bàn học này đẹp quá .
+(đ / đẹp
+    :domain(b / bàn
+        :compound(h / học)
+        :mod(n / này))
+    :degree(q / quá))
+
+#::snt cái váy xoè rất đẹp .
+(x / xoè
+    :theme(v / váy
+        :classifier(c / cái))
+    :manner(đ / đẹp
+        :degree(r / rất)))
+
+#::snt cái bàn ăn này quá hẹp .
+(h / hẹp
+    :domain(b / bàn
+        :classifier(c / cái)
+        :compound(ă / ăn)
+        :mod(n / này))
+    :degree(q / quá))
+
+#::snt tôi đi học .
+(đ / đi
+    :agent(t / tôi)
+    :purpose(h / học))
+
+#::snt tôi ngửi thấy mùi khét .
+(n / ngửi
+    :agent(t / tôi)
+    :compound(t1 / thấy)
+    :theme(m / mùi
+        :mod(k / khét)))
+
+#::snt toán địch đập phá hết đồ đạc .
+(đ1 / đập
+    :agent(đ / địch
+        :classifier(t / toán))
+    :compound(p / phá)
+    :degree(h / hết)
+    :patient(đ2 / đồ_đạc))
+
+#::snt nó đã biến mất rồi .
+(b / biến
+    :pivot(n / nó)
+    :tense(đ / đã)
+    :manner(m / mất)
+    :modality(r / rồi))
+
+#::snt con tàu chìm mất xuống đáy bể .
+(c1 / chìm
+    :patient(t / tàu
+        :classifier(c / con))
+    :manner(m / mất)
+    :direction(x / xuống
+        :location(đ / đáy
+            :part-of(b / bể))))
+
+#::snt nó xoá đi một chữ .
+(x / xoá
+    :agent(n / nó)
+    :manner(đ / đi)
+    :patient(c / chữ
+        :quant 1))
+
+#::snt nó cắt đi một miếng .
+(c / cắt
+    :agent(n / nó)
+    :manner(đ / đi)
+    :result-arg1(m1 / miếng
+        :quant 1))
+
+#::snt nó xoá bớt đi một chữ .
+(x / xoá
+    :agent(n / nó)
+    :degree(b / bớt)
+    :manner(đ / đi)
+    :patient(c / chữ
+        :quant 1))
+
+#::snt việc đó rồi sẽ qua đi .
+(q / qua
+    :theme(v / việc
+        :mod(đ / đó))
+    :tense(s / sẽ)
+    :manner(đ1 / đi))
+
+#::snt thêm thu bớt chi .
+(ax / and
+    :op1(t / thêm
+        :theme(t1 / thu))
+    :op2(b / bớt
+        :theme(c / chi)))
+
+#::snt tăng thu giảm chi .
+(ax / and
+    :op1(t / tăng
+        :theme(t1 / thu))
+    :op2(g / giảm
+        :op2(c / chi)))
+
+#::snt nó rất tích cực công tác .
+(t / tích_cực
+    :domain(n / nó)
+    :degree(r / rất)
+    :manner(c / công_tác))
+
+#::snt thuốc làm bệnh nặng thêm rất nhiều .
+(l / làm
+    :theme(t / thuốc)
+    :result(n / nặng
+        :domain(b / bệnh)
+        :degree(t1 / thêm)
+        :degree(n1 / nhiều
+            :degree(r / rất))))
+
+#::snt vụ việc đang được cơ quan chức năng tiếp tục điều tra .
+(t / tiếp_tục
+    :topic(v / vụ_việc)
+    :tense(đ / đang)
+    :modality(đ1 / được)
+    :agent(c / cơ_quan
+        :mod(c1 / chức_năng))
+    :manner(đ2 / điều_tra))
+
+#::snt tự nhiên tôi quên khuấy đi .
+(q / quên_khuấy
+    :manner(t / tự_nhiên)
+    :pivot(t1 / tôi)
+    :manner(đ / đi))
+
+#::snt tôi quên khuấy đi mất .
+(q / quê_khuấy
+    :pivot(t / tôi)
+    :manner(đ / đi)
+    :manner(m / mất))
+
+#::snt xã đứng ra bảo lãnh cho tôi .
+(đ / đứng
+    :agent(x / xã)
+    :compound(r / ra)
+    :purpose(b / bảo_lãnh
+        :beneficiary(t / tôi)
+        :agent x))
+
+#::snt đàn bò chạy lên trên đồi .
+(c / chạy
+    :agent(b / bò
+        :classifier(đ / đàn))
+    :direction(l / lên
+        :location(đ1 / đồi
+            :prep(t / trên))))
+
+#::snt thuỷ thủ lặn xuống dưới nước .
+(l / lặn
+    :agent(t / thuỷ_thủ)
+    :direction(x / xuống
+        :location(n / nước
+            :prep(d / dưới))))
+
+#::snt mọi người hãy đi xuống , đừng đi lên .
+(a / and
+    :op1(đ / đi
+        :agent(n / người
+            :mode imperative
+            :mod(a1 / all))
+        :direction(x / xuống))
+    :op2(đ2 / đi
+        :mode imperative
+        :direction(l / lên)
+        :agent n))
+
+#::snt cậu đừng đi xuống , hãy trèo lên
+(a / and
+    :op1(đ1 / đi
+        :agent(c / cậu)
+        :mode imperative
+        :direction(x / xuống))
+    :op2(t / trèo
+        :mode imperative
+        :direction(l / lên)
+        :agent c))
+
+#::snt chúng ta đi xuống thuyền
+(đ / đi
+    :agent(c / chúng_ta)
+    :direction(x / xuống
+        :finalLocation(t / thuyền)))
+
+#::snt cả nhà đang ăn_sáng .
+(ă / ăn_sáng
+    :agent(n / nhà
+        :mod(a / all))
+    :tense(đ / đang))
+
+#::snt chúng tôi đang ăn_tối .
+(ă / ăn_tối
+    :agent(c / chúng_tôi)
+    :tense(đ / đang))
+
+#::snt nó quen thói ngủ ngày .
+(q / quen
+    :pivot(n / nó)
+    :theme(t / thói
+        :mod(n1 / ngủ_ngày)))
+
+#::snt nước da của cô ấy trắng mượt .
+(t / trắng
+    :domain(n / nước_da
+        :part-of(c1 / cô
+            :mod(ấ / ấy)))
+    :manner(m / mượt))
+
+#::snt cuộn tơ vàng óng .
+(v / vàng
+    :theme(t / tơ
+        :classifier(c / cuộn))
+    :manner(ó / óng))
+
+#::snt cánh đồng xanh mướt .
+(x / xanh
+    :theme(đ / đồng
+        :classifier(c / cánh))
+    :manner(m / mướt))
+
+#::snt mỗi ngày một hốt hoảng
+(n / ngày
+    :mod(m / mỗi)
+    :manner(h / hốt_hoảng
+        :degree(m1 / một)))
+
+#::snt anh đã note bill chưa ?
+(n / note
+    :agent(a / anh)
+    :tense(đ / đã)
+    :theme(b / bill)
+    :mode interrogative)
+
+#::snt nguyễn văn an , điện thoại : 123456 , email : an.hus@gmail.com .
+(p / person
+    :wiki -
+    :name(n / name
+        :op1(nx / nguyễn)
+        :op2(v / văn)
+        :op3(a / an))
+    :phone(px / phone-number-entity
+        :value 123456)
+    :email(e / email-address-entity
+        :value an.hus@gmail.com))
+
+#::snt địa chỉ : số nhà 11 , phố trần hưng đạo , tp. hà nội .
+(sx / street-address-91
+    :ARG1(s / số
+        :compound(n / nhà)
+        :value 11)
+    :ARG3(c / city
+        :wiki(wz1 / Hà_Nội)
+        :name(n2 / name
+            :op1(h1 / hà)
+            :op2(n1 / nội)))
+    :ARG2(sx1 / street
+        :wiki(wz2 / Trần_Hưng_Đạo)
+        :name(nx1 / name
+            :op1(t / trần)
+            :op2(h / hưng)
+            :op3(đ1 / đạo))))
+
+#::snt địa chỉ : xã xuân hồng , huyện xuân hồng , tỉnh nam định .
+(s / street-address-91
+    :ARG1(l / local-region
+        :wiki -
+        :name(n1 / name
+            :op1(x1 / xuân)
+            :op2(h / hồng)))
+    :ARG3(p / province
+        :wiki(wz2 / Nam_Định)
+        :name(n3 / name
+            :op1(n / nam)
+            :op2(đ1 / định)))
+    :ARG2(c / county
+        :name(n2 / name
+            :op1(x2 / xuân)
+            :op2(h2 / hồng))
+        :wiki -))
+
+#::snt tôi có hai cái bánh , em một .
+(mx / multi-sentence
+    :snt1(c / có
+        :pivot(t / tôi)
+        :theme(b / bánh
+            :quant 2
+                :classifier(c1 / cái)))
+    :snt2(cx1 / có
+        :pivot(e / em)
+        :quant 1))
+
+#::snt tôi rẽ trái , à phải .
+(r / rẽ
+    :agent(t / tôi)
+    :direction(t1 / trái
+        :polarity -)
+    :direction(p / phải))
+
+#::snt ông chỉ nói mà không làm .
+(n / nói
+    :agent(ô / ông)
+    :degree(c / chỉ)
+    :result(l / làm
+        :polarity -
+        :agent ô))
+
+#::snt việc nhỏ nhưng ý nghĩa lớn .
+(cx / contrast
+    :ARG1(v / việc
+        :mod(n / nhỏ))
+    :ARG2(ý / ý_nghĩa
+        :mod(l / lớn)))
+
+#::snt chủ trương tốt trái lại dân không hiểu .
+(cx / contrast
+    :ARG1(c / chủ_trương
+        :mod(t / tốt))
+    :ARG2(h / hiểu
+        :pivot(d / dân)
+        :polarity -))
+
+#::snt cô ấy không những đẹp mà còn rất thông minh .
+(a / and
+    :op1(đ / đẹp
+        :domain(c / cô
+            :mod(ấ / ấy)))
+    :op2(t / thông_minh
+        :degree(r / rất)
+        :domain c))
+
+#::snt đồ đạc chóng hỏng do không bảo quản .
+(h / hỏng
+    :patient(đ / đồ_đạc)
+    :degree(c / chóng)
+    :cause(b / bảo_quản
+        :polarity -))
+
+#::snt cô nói là ngày mai sẽ đến .
+(n / nói
+    :agent(c / cô)
+    :topic(đ / đến
+        :time(n1 / ngày_mai)
+        :tense(s / sẽ)
+        :agent c))
+
+#::snt trời mưa to nhưng nó vẫn đi .
+(cx / contrast
+    :ARG1(m / mưa
+        :pivot(t / trời)
+        :degree(t1 / to))
+    :ARG2(đ / đi
+        :agent(n1 / nó)
+        :modality(v / vẫn)))
+
+#::snt bởi anh chăm việc canh nông , cho nên mới có bồ trong bịch ngoài .
+(c3 / có
+    :reason(c / chăm
+        :agent(a / anh)
+        :theme(v / việc
+            :mod(c1 / canh_nông)))
+    :theme(b1 / bồ
+        :location(t / trong))
+    :theme(b2 / bịch
+        :location(n / ngoài))
+    :pivot a)
+
+#::snt tôi mua nhà để ở .
+(m / mua
+    :agent(t / tôi)
+    :theme(n / nhà)
+    :purpose(ở / ở
+        :pivot t))
+
+#::snt chúng tôi dùng chất lỏng để phân tích sinh hoá .
+(d / dùng
+    :agent(c / chúng_tôi)
+    :theme(c1 / chất_lỏng)
+    :purpose(p / phân_tích
+        :topic(s / sinh_hoá)
+        :agent c))
+
+#::snt anh ấy tập luyện nhằm khôi phục thể lực .
+(t / tập_luyện
+    :agent(a / anh
+        :mod(ấ / ấy))
+    :purpose(k / khôi_phục
+        :theme(t1 / thể_lực
+            :part-of a)))
+
+#::snt chính quyền làm thế nhằm trấn an dư luận .
+(l / làm
+    :agent(c / chính_quyền)
+    :manner(t / thế)
+    :purpose(t1 / trấn_an
+        :theme(d / dư_luận)
+        :agent c))
+
+#::snt con học giỏi để cha mẹ vui lòng .
+(h / học
+    :agent(c / con)
+    :manner(g / giỏi)
+    :purpose(v / vui_lòng
+        :pivot(c1 / cha_mẹ)))
+
+#::snt xã bên , lúa tốt .
+(t / tốt
+    :location(x / xã
+        :mod(b / bên))
+    :pivot(l / lúa))
+
+#::snt nó nói : anh ta vừa đi .
+(n1 / nói
+    :agent(n / nó)
+    :topic(đ / đi
+        :agent(a / anh
+            :mod(t / ta))
+        :time(b / before)))
+
+#::snt anh ta vừa đi , nó nói .
+(n1 / nói
+    :topic(đ / đi
+        :agent(a / anh
+            :mod(t / ta))
+        :time(b / before))
+    :agent(n / nó))
+
+#::snt gia đình tôi gồm vợ chồng tôi , con trai , con dâu cháu trai cháu gái .
+(g1 / gồm
+    :pivot(g / gia_đình
+        :poss(t / tôi))
+    :consist-of(a / and
+        :op1(v / vợ_chồng
+            :mod(t1 / tôi))
+        :op2(c / con_trai)
+        :op3(c1 / con_dâu)
+        :op4(c2 / cháu
+            :mod(t2 / trai))
+        :op5(c3 / cháu
+            :mod(g2 / gái))))
+
+#::snt anh ấy nói rằng tôi đi , cậu nghỉ
+(n / nói
+    :agent(a / anh
+        :mod(ấ / ấy))
+    :topic(ax / and
+        :op1(đ / đi
+            :agent(t / tôi))
+        :op2(n1 / nghỉ
+            :agent(c / cậu))))
+
+#::snt ông tgb , chủ tịch fpt , khai mạc hội nghị .
+(k / khai_mạc
+    :setting(h / hội_nghị)
+    :agent(p / person
+        :agent-of(hx / have-org-role-91
+            :ARG1(o / organization
+                :name(n2 / name
+                    :op1(f / fpt))
+                :wiki(wz1 / FPT))
+            :ARG2(c / chairman))
+        :name(n1 / name
+            :op1(ô / ông)
+            :op2(t / tgb))
+        :wiki(wz2 / Trương_Gia_Bình)))
+
+#::snt nguyễn văn an , điện thoại : 123456 , email : an.hus@gmail.com .
+(p /  person 
+    :email(e / email-address-entity
+        :value an.hus@gmail.com)
+    :phone(px / phone-number-entity
+        :value 123456)
+    :name(nx / name
+        :op1(n / nguyễn)
+        :op2(v / văn)
+        :op3(a / an)))
+
+#::snt “ anh ta vừa đi ” , nó nói .
+(n1 / nói
+    :topic(đ / đi
+        :agent(a / anh
+            :mod(t / ta))
+        :time(b / before))
+    :agent(n / nó))
+
+#::snt theo tôi : ta phải đi .
+(t / theo
+    :goal(t1 / tôi)
+    :topic(o / obligate-01
+        :theme(đ / đi
+            :agent(t2 / ta))))
+
+#::snt thứ nhất : tôi sẽ không nói .
+(n1 / nói
+    :agent(t1 / tôi)
+    :tense(s / sẽ)
+    :polarity -
+    :ord(o / ordinal-entity 
+        :value 1))
+
+#::snt chính phủ yêu cầu những người có bệnh phải cố thủ trong nhà .
+(y / yêu_cầu
+    :agent(c / chính_phủ)
+    :topic(o / obligate-01
+        :beneficiary-of(c2 / cố_thủ
+            :beneficiary-arg1(n1 / người
+                :mod(c1 / có
+                    :theme(b / bệnh)))
+            :location(n2 / nhà
+                :prep(t / trong)))))
+
+#::snt ông ba , tổ trưởng tổ dân phố .
+(p / person
+    :name(n / name
+        :op1(ô / ông)
+        :op2(b / ba)
+        :mod(h / have-org-role-91 
+            :ARG2(t / tổ_trưởng)
+            :ARG1(t1 / tổ_dân_phố)))
+    :wiki -)
+
+#::snt kẻ phá hoại phải bị trừng trị đích đáng .
+(o / obligate-01
+    :topic(t / trừng_trị
+        :patient(k / kẻ
+            :mod(p / phá_hoại))
+        :manner(đ / đích_đáng)
+        :modality -))
+
+#::snt du kích lấy của địch nhiều vũ khí .
+(l / lấy
+    :agent(d / du_kích)
+    :theme(v / vũ_khí
+        :poss(đ / địch)
+        :quant(n / nhiều)))
+
+#::snt cuộc chiến tranh diễn ra từ năm 1965 đến năm 1975 .
+(d / diễn_ra
+    :theme(c / cuộc
+        :compound(c1 / chiến_tranh))
+    :initialTime(dx / date-entity
+        :year 1965)
+    :finalTime(d1 / date-entity 
+        :year 1975))
+
+#::snt đảng viên mất liên lạc với tổ chức .
+(m / mất
+    :pivot(đ / đảng_viên
+        :part-of t)
+    :manner(l / liên_lạc)
+    :accompanier(t / tổ_chức))
+
+#::snt ấn độ được chính phủ anh quản lí .
+(q / quản_lí
+    :agent(c / chính_phủ
+        :part-of(a / anh))
+    :beneficiary(c1 / country
+        :wiki(wz1 / Ấn_Độ)
+        :name(n / name
+            :op1(ấ / ấn)
+            :op2(đ / độ))))
+
+#::snt đồng bào ở dưới địa đạo nhiều hơn trên mặt đất .
+(ở / ở
+    :pivot(đ / đồng_bào)
+    :location(đ1 / địa_đạo
+        :prep(d / dưới))
+    :compared-to(m / mặt_đất
+        :prep(t / trên))
+    :degree(mx / more))
+
+#::snt trong gói súp có muối và bột ngọt .
+(c / có
+    :location(g / gói
+        :prep(t / trong)
+        :mod(s / súp))
+    :theme(ax / and
+        :op1(m / muối)
+        :op2(b / bột_ngọt)))
+
+#::snt khi kết thúc nhiệm kì , tôi sẽ nghỉ .
+(n1 / nghỉ
+    :time(k1 / kết_thúc
+        :theme(n / nhiệm_kì)
+        :agent t)
+    :agent(t / tôi)
+    :tense(s / sẽ))
+
+#::snt chúng tôi can thiệp vào quá trình mà arn tạo ra adn .
+(c1 / can_thiệp
+    :agent(c / chúng_tôi)
+    :setting(q / quá_trình
+        :means(t / tạo
+            :agent(a / arn)
+            :compound(r / ra)
+            :result-arg1(a1 / adn))))
+
+#::snt tóm lại , đường còn xa không ?
+(t / tóm_lại
+    :topic(c / còn
+        :theme(đ / đường)
+        :manner(x / xa)
+        :mode interrogative))
+
+#::snt tàu sẽ sử dụng 2 động cơ để rời quỹ đạo .
+(s1 / sử_dụng
+    :theme(t / tàu)
+    :tense(s / sẽ)
+    :theme(đ / động_cơ
+        :quant 2
+        :part-of t)
+    :purpose(r / rời
+        :initialLocation(q / quỹ_đạo)
+        :theme t))
+
+#::snt nó ngủ như chết .
+(n1 / ngủ
+    :agent(n / nó)
+    :compared-to(c / chết)
+    :degree(e / equal))
+
+#::snt xin chào ! có thể cho mình hỏi một câu .
+(ax / multi-sentence
+    :snt1(x / xin
+        :compound(c / chào))
+    :snt2(c2 / cho
+        :mode interrogative
+        :topic-of(h / hỏi
+            :agent(m / mình)
+            :theme(c3 / câu
+                :quant 1))))
+
+#::snt các chiến sĩ này vừa được tuyên dương .
+(t / tuyên_dương
+    :beneficiary(c1 / chiến_sĩ
+        :mod(n / này))
+    :time(b / before)
+    :modality +)
+
+#::snt các vật dụng cần thiết bao gồm : quần áo , chăn màn , sách vở
+(b / bao_gồm
+    :theme(v / vật_dụng
+        :mod(c1 / cần_thiết))
+    :consist-of(a / and
+        :op1(q / quần_áo)
+        :op2(c2 / chăn_màn)
+        :op3(s / sách_vở)))
+
+#::snt trên trời , những ngôi sao đã tắt .
+(t2 / tắt
+    :location(t1 / trời
+        :prep(t / trên))
+    :theme(s / sao
+        :quant(n / những)
+        :classifier(n1 / ngôi))
+    :tense(đ / đã))
+
+#::snt nam nhận trách nhiệm về việc đó .
+(n1 / nhận
+    :agent(n / nam)
+    :theme(t / trách_nhiệm)
+    :topic(v1 / việc
+        :mod(đ / đó)))
+
+#::snt chúng ta phải nhìn về phía trước .
+(o / obligate-01
+    :topic(n / nhìn
+        :agent(c / chúng_ta)
+        :goal(p1 / phía
+            :prep(v / về)
+            :mod(t / trước))))
+
+#::snt anh là chuyên gia nghiên cứu về người máy .
+(c / chuyên_gia
+    :domain(a / anh)
+    :compound(n / nghiên_cứu
+        :topic(n1 / người_máy)))
+
+#::snt nội dung của ca khúc nói về tâm trạng của một cô gái đang yêu .
+(n1 / nói
+    :theme(n / nội_dung
+        :poss(c1 / ca_khúc))
+    :topic(t / tâm_trạng
+        :poss(g / gái
+            :pivot-of(y / yêu
+                :tense(đ / đang))
+            :quant 1
+                :classifier(c3 / cô))))
+
+#::snt ông ta đã đánh giá sai lầm về thực lực của quân địch .
+(đ1 / đánh_giá
+    :theme(ô / ông
+        :mod(t / ta))
+    :tense(đ / đã)
+    :manner(s / sai_lầm)
+    :topic(t1 / thực_lực
+        :poss(q / quân
+            :mod(đ2 / địch))))
+
+#::snt anh là nhà khoa học về người máy .
+(n / nhà
+    :domain(a / anh)
+    :compound(k / khoa_học)
+    :topic(n1 / người_máy))
+
+#::snt nam nói chuyện với tôi .
+(n1 / nói_chuyện
+    :agent(n / nam)
+    :accompanier(t / tôi))
+
+#::snt trứng chọi với đá .
+(c / chọi
+    :theme(t / trứng)
+    :goal(đ / đá))
+
+#::snt tôi không ở chung với bạn .
+(ở / ở
+    :theme(t / tôi)
+    :manner(c / chung)
+    :accompanier(b / bạn)
+    :polarity -)
+
+#::snt anh bàn với mọi thành viên trong gia đình .
+(b / bàn
+    :theme(a / anh)
+    :accompanier(t / thành_viên
+        :prep(v / với)
+        :mod(g / gia_đình
+            :prep(t1 / trong))))
+
+#::snt giám đốc đang làm việc với chuyên gia nước ngoài .
+(l / làm_việc
+    :agent(g / giám_đốc)
+    :tense(đ / đang)
+    :accompanier(c / chuyên_gia
+        :mod(n / nước_ngoài)))
+
+#::snt chúng ta cần thực hiện biện pháp cách li với người bệnh .
+(r / recommend-01
+    :topic(t / thực_hiện
+        :agent(c / chúng_ta)
+        :topic(b / biện_pháp
+            :compound(c2 / cách_li))
+        :goal(n / người_bệnh)))
+
+#::snt hành động này phù hợp với thực tế .
+(p / phù_hợp
+    :theme(h / hành_động
+        :mod(n / này))
+    :goal(t / thực_tế))
+
+#::snt công nhân làm việc với cường độ cao .
+(l / làm_việc
+    :agent(c / công_nhân)
+    :means(c1 / cường_độ
+        :degree(c2 / cao)))
+
+#::snt việc đó đe doạ đối với hạnh phúc gia đình .
+(đ1 / đe_doạ
+    :agent(v / việc
+        :mod(đ / đó))
+    :goal(h / hạnh_phúc
+        :poss(g / gia_đình)))
+
+#::snt việc này không khó đối với ông ấy .
+(k1 / khó
+    :domain(v / việc
+        :mod(n / này))
+    :goal(ô / ông
+        :mod(ấ / ấy))
+    :polarity -)
+
+#::snt anh ta rất chân thành đối với mọi người .
+(c / chân_thành
+    :theme(a / anh
+        :mod(t / ta))
+    :degree(r / rất)
+    :goal(n / người))
+
+#::snt công trình được kiến trúc sư việt nam thiết kế .
+(t / thiết_kế
+    :patient(c / công_trình)
+    :modality(đ / được)
+    :agent(k / kiến_trúc_sư
+        :mod(c1 / country
+            :wiki(v / Việt_Nam)
+            :name(n1 / name
+                :op1(v1 / việt)
+                :op2(n / nam)))))
+
+#::snt truyện này được viết bởi người lao công .
+(v / viết
+    :patient(t / truyện
+        :mod(n / này))
+    :modality(đ / được)
+    :agent(n1 / người
+        :mod(l / lao_công)))
+
+#::snt vì thế , chúng cũng bị tán xạ bởi từ trường .
+(c2 / cause-01
+    :topic(t / tán_xạ
+        :patient(c / chúng)
+        :mod(c1 / cũng)
+        :modality(b / bị)
+        :agent(t1 / từ_trường)))
+
+#::snt phần cứng thường được hướng dẫn qua phần mềm .
+(h / hướng_dẫn
+    :patient(p / phần_cứng)
+    :mod(t / thường)
+    :modality(đ / được)
+    :instrument(p1 / phần_mềm))
+
+#::snt họ sống ở hà nội .
+(s / sống
+    :theme(h / họ)
+    :location(p / place
+        :prep(ở / ở)
+        :wiki(h1 / Hà_Nội
+            :name(n2 / name
+                :op1(hx1 / hà)
+                :op2(n / nội)))))
+
+#::snt học sinh đang đi đến trường .
+(đ1 / đi
+    :theme(h / học_sinh)
+    :tense(đ / đang)
+    :finalLocation(t / trường
+        :prep(đ2 / đến)))
+
+#::snt đội bóng đã lọt vào vòng chung kết .
+(l / lọt
+    :theme(đ / đội
+        :mod(b / bóng))
+    :tense(đ1 / đã)
+    :setting(v1 / vòng
+        :mod(c / chung_kết)))
+
+#::snt anh ấy không muốn phụ thuộc vào gia đình .
+(p / phụ_thuộc
+    :theme(a / anh
+        :mod(ấ / ấy))
+    :modality(m / muốn)
+    :goal(g / gia_đình)
+    :polarity -)
+
+#::snt tôi chỉ dựa vào sức mình là chính .
+(d / dựa
+    :theme(t / tôi)
+    :mod(c / chỉ)
+    :source(s / sức
+        :poss(m / mình))
+    :manner(c1 / chính))
+
+#::snt họ trông chờ tới sự giúp đỡ của mọi người .
+(t / trông_chờ
+    :theme(h / họ)
+    :goal(s / sự
+        :compound(g / giúp_đỡ)
+        :poss(n / người
+            :mod(a / all))))
+
+#::snt ông đã đi khắp châu âu .
+(đ1 / đi
+    :theme(ô / ông)
+    :tense(đ / đã)
+    :manner(k / khắp)
+    :location(wz1 / region
+        :wiki(wz2 / châu_Âu)
+        :name(wz3 / name
+            :op1(c / châu)
+            :op2(â / âu))))
+
+#::snt họ đã làm hết sức mình .
+(l / làm
+    :agent(h / họ)
+    :tense(đ / đã)
+    :manner(h1 / hết
+        :theme(s / sức
+            :poss h)))
+
+#::snt công ti hết tiền mặt .
+(h / hết
+    :agent(c / công_ti)
+    :theme(t / tiền_mặt))
+
+#::snt hắn còn tiền trong túi .
+(c / còn
+    :theme(h / hắn)
+    :topic(t / tiền)
+    :location(t2 / túi
+        :prep(t1 / trong)))
+
+#::snt cửa hàng có sách mới .
+(c1 / có
+    :location(c / cửa_hàng)
+    :theme(s / sách
+        :mod(m / mới)))
+
+#::snt nhà này có 5 gian .
+(c / có
+    :location(n / nhà
+        :mod(n1 / này))
+    :theme(g / gian
+        :quant 5))
+
+#::snt chúng trở thành bạn thân .
+(t / trở_thành
+    :pivot(c / chúng)
+    :result(b / bạn
+        :mod(t1 / thân)))
+
+#::snt mèo già hoá cáo .
+(h / hoá
+    :theme(m / mèo
+        :mod(g / già))
+    :result(c / cáo))
+
+#::snt cô ấy giỏi toán .
+(g / giỏi
+    :pivot(c / cô
+        :mod(ấ / ấy))
+    :topic(t / toán))
+
+#::snt cô ấy giỏi về toán .
+(g / giỏi
+    :pivot(c / cô
+        :mod(ấ / ấy))
+    :topic(t / toán))
+
+#::snt sợi đơn chỉ gồm một chuỗi pôlyribônuclêôtit .
+(g / gồm
+    :pivot(s / sợi
+        :compound(c / chỉ))
+    :theme(c1 / chuỗi
+        :mod(p / pôlyribônuclêôtit)
+        :quant 1))
+
+#::snt anh ta đá ở vị trí tiền vệ .
+(đ / đá
+    :agent(a / anh
+        :mod(t / ta))
+    :setting(v / vị_trí
+        :mod(t1 / tiền_vệ)))
+
+#::snt cô ấy nghỉ việc từ hôm qua .
+(n / nghỉ_việc
+    :agent(c / cô
+        :mod(ấ / ấy))
+    :initialTime(wz1 / date-entity
+        :mod(h / hôm_qua)))
+
+#::snt chúng ta sẽ làm việc trong hai ngày .
+(l / làm_việc
+    :agent(c / chúng_ta)
+    :tense(s / sẽ)
+    :duration(wz1 / temporal-quantity
+        :quant 2
+            :unit(n / ngày)))
+
+#::snt nó sáng tác bài hát khi mới lên 10 tuổi .
+(s / sáng_tác
+    :agent(n / nó)
+    :patient(b / bài
+        :compound(h / hát))
+    :time(wz1 / age
+        :mod(m / mới)
+        :pivot n
+        :time(wz3 / temporal-quantity
+            :quant 10
+                :unit(t / tuổi))))
+
+#::snt ngư dân đánh cá ban đêm .
+(đ / đánh_cá
+    :agent(n / ngư_dân)
+    :time(wz1 / date-entity
+        :dayperiod(b / ban_đêm)))
+
+#::snt phân xưởng được nghỉ bốn giờ .
+(n / nghỉ
+    :beneficiary(p / phân_xưởng)
+    :modality(đ / được)
+    :duration(wz1 / temporal-quantity
+        :quant 4
+            :unit(g / giờ)))
+
+#::snt họ đã đi sau 30 phút .
+(đ1 / đi
+    :theme(h / họ)
+    :tense(đ / đã)
+    :time(wz1 / after
+        :duration(wz2 / temporal-quantity
+            :quant 30
+                :unit(p / phút))))
+
+#::snt chuyện xảy ra 20 năm về trước .
+(x / xảy
+    :theme(c / chuyện)
+    :compound(r / ra)
+    :time(wz1 / before
+        :duration(wz2 / temporal-quantity
+            :quant 20
+                :unit(n / năm))
+        :op1(wz3 / now)))
+
+#::snt du khách nằm ngả ngớn trên cát .
+(n / nằm
+    :theme(d / du_khách)
+    :manner(n1 / ngả_ngớn)
+    :location(c / cát
+        :prep(t / trên)))
+
+#::snt bọn trẻ đang ngồi ở bãi cỏ .
+(n / ngồi
+    :theme(t / trẻ
+        :classifier(b / bọn))
+    :tense(đ / đang)
+    :location(b1 / bãi
+        :prep(ở / ở)
+        :mod(c / cỏ)))
+
+#::snt bộ đội đang truy kích địch trong làng .
+(t / truy_kích
+    :agent(b / bộ_đội)
+    :tense(đ / đang)
+    :patient(đ1 / địch)
+    :location(l / làng
+        :prep(t1 / trong)))
+
+#::snt công binh tháo bom dưới đèo .
+(t / tháo
+    :agent(c / công_binh)
+    :patient(b / bom)
+    :location(đ / đèo
+        :prep(d / dưới)))
+
+#::snt ông ấy chiến đấu anh dũng trong hải quân .
+(c / chiến_đấu
+    :agent(ô / ông
+        :mod(ấ / ấy))
+    :manner(a / anh_dũng)
+    :setting(h / hải_quân
+        :prep(t / trong)))
+
+#::snt nó đang nằm võng .
+(n1 / nằm
+    :theme(n / nó)
+    :tense(đ / đang)
+    :location(v / võng))
+
+#::snt tên cướp vừa rời khỏi ngôi nhà .
+(r / rời
+    :theme(c / cướp
+        :classifier(t / tên))
+    :tense(v / vừa)
+    :compound(k / khỏi)
+    :initialLocation(n1 / nhà
+        :classifier(n / ngôi)))
+
+#::snt đầu bếp đang chặt gà bằng dao phay .
+(c / chặt
+    :agent(đ / đầu_bếp)
+    :tense(đ1 / đang)
+    :patient(g / gà)
+    :instrument(d / dao_phay
+        :prep(b / bằng)))
+
+#::snt chúng tôi in sách bằng kĩ thuật mới .
+(i / in
+    :agent(c / chúng_tôi)
+    :patient(s / sách)
+    :means(k / kĩ_thuật
+        :prep(b / bằng)
+        :mod(m / mới)))
+
+#::snt sản phẩm được in máy .
+(i / in
+    :patient(s / sản_phẩm)
+    :modality(đ / được)
+    :instrument(m / máy))
+
+#::snt sản phẩm được làm với nguyên liệu nhập ngoại .
+(l / làm
+    :patient(s / sản_phẩm)
+    :modality(đ / được)
+    :means(n / nguyên_liệu
+        :prep(v / với)
+        :patient-of(n1 / nhập_ngoại)))
+
+#::snt bệnh nhân đã chết vì ung thư .
+(c / chết
+    :pivot(b / bệnh_nhân)
+    :tense(đ / đã)
+    :cause(u / ung_thư))
+
+#::snt mùa màng thất bát do lũ lụt .
+(t / thất_bát
+    :theme(m / mùa_màng)
+    :cause(l / lũ_lụt))
+
+#::snt anh đã hi sinh vì tổ quốc .
+(h / hi_sinh
+    :pivot(a / anh)
+    :tense(đ / đã)
+    :purpose(t / tổ_quốc))
+
+#::snt cha mẹ luôn hi sinh vì con cái .
+(h / hi_sinh
+    :pivot(c / cha_mẹ)
+    :purpose(c1 / con_cái)
+    :time(wz1 / always))
+
+#::snt chúng tôi hành động vì sự an toàn của nhân dân .
+(h / hành_động
+    :agent(c / chúng_tôi)
+    :purpose(s / sự
+        :compound(a / an_toàn)
+        :poss(n / nhân_dân)))
+
+#::snt nó nói như vẹt .
+(n1 / nói
+    :agent(n / nó)
+    :compared-to(v / vẹt))
+
+#::snt ông bà coi tôi như con .
+(c / coi
+    :agent(ô / ông_bà)
+    :patient(t / tôi)
+    :compared-to(c1 / con))
+
+#::snt hắn chạy như một thằng điên .
+(c / chạy
+    :theme(h / hắn)
+    :compared-to(t / thằng
+        :mod(đ / điên)
+        :quant 1))
+
+#::snt tôi thua nó nhiều mặt .
+(t1 / thua
+    :pivot(t / tôi)
+    :theme(n / nó)
+    :topic(m / mặt
+        :mod(n1 / nhiều)))
+
+#::snt ban giám khảo làm việc với tinh thần trách nhiệm cao .
+(l / làm_việc
+    :agent(b / ban
+        :mod(g / giám_khảo))
+    :means(t / tinh_thần
+        :mod(t1 / trách_nhiệm)
+        :mod(c / cao)))
+
+#::snt nhân dân đấu tranh trong niềm tin sâu sắc .
+(đ / đấu_tranh
+    :agent(n / nhân_dân)
+    :setting(n1 / niềm
+        :prep(t / trong)
+        :compound(t1 / tin)
+        :mod(s / sâu_sắc)))
+
+#::snt nó giống tôi .
+(g / giống
+    :pivot(n / nó)
+    :degree(wz1 / equal
+        :compared-to(t / tôi)))
+
+#::snt nó xinh như chị nó .
+(x / xinh
+    :pivot(n / nó)
+    :degree(wz1 / equal
+        :compared-to(c / chị
+            :poss n)))
+
+#::snt quán gần trường .
+(g / gần
+    :pivot(q / quán)
+    :theme(t / trường))
+
+#::snt hố sâu 2 mét .
+(s / sâu
+    :theme(h / hố)
+    :quant(wz1 / distance-quantity
+        :quant 2)
+        :unit(m / mét))
+
+#::snt cảnh đẹp như tranh .
+(đ / đẹp
+    :pivot(c / cảnh)
+    :degree(wz1 / equal
+        :compared-to(t / tranh)))
+
+#::snt nó nói nhanh mồm .
+(n1 / nói
+    :agent(n / nó)
+    :manner(n2 / nhanh
+        :compound(m / mồm)))
+
+#::snt nó làm nhanh tay .
+(l / làm
+    :agent(n / nó)
+    :manner(n1 / nhanh
+        :compound(t / tay)))
+
+#::snt anh học kém em .
+(h / học
+    :agent(a / anh)
+    :degree(k / kém)
+    :compared-to(e / em))
+
+#::snt nó thông minh hơn tôi .
+(t / thông_minh
+    :domain(n / nó)
+    :compared-to(t1 / tôi)
+    :degree(wz1 / more))
+
+#::snt nó cao bằng tôi .
+(c / cao
+    :domain(n / nó)
+    :compared-to(t / tôi)
+    :degree(wz1 / equal))
+
+#::snt nó hơn mọi người trong thể thao .
+(h / hơn
+    :domain(n / nó)
+    :compared-to(n1 / người)
+    :setting(t1 / thể_thao
+        :prep(t / trong)))
+
+#::snt chúng ta kém đội bạn khi tranh chấp trên không .
+(k / kém
+    :domain(c / chúng_ta)
+    :compared-to(đ / đội
+        :mod(b / bạn))
+    :time(t / tranh_chấp
+        :location(k2 / không
+            :prep(t1 / trên))))
+
+#::snt nó có ít tiền hơn tôi .
+(c / có
+    :pivot(n / nó)
+    :theme(t / tiền
+        :extent(í / ít))
+    :compared-to(t1 / tôi)
+    :degree(wz1 / more))
+
+#::snt nó khôn hơn mày nghĩ .
+(k / khôn
+    :pivot(n / nó)
+    :compared-to(n1 / nghĩ
+        :agent(m / mày))
+    :degree(wz1 / more))
+
+#::snt học máy rất gần với suy diễn thống kê tuy có khác nhau về thuật ngữ .
+(g / gần
+    :pivot(h / học_máy)
+    :degree(r / rất)
+    :compared-to(s / suy_diễn
+        :compound(t / thống_kê)
+        :concession(k / khác
+            :mod(c / có)
+            :topic(t2 / thuật_ngữ))))
+
+#::snt nó nói luôn mồm .
+(n1 / nói
+    :agent(n / nó)
+    :manner(l / luôn
+        :compound(m / mồm)))
+
+#::snt nó làm luôn tay .
+(l / làm
+    :agent(n / nó)
+    :manner(l1 / luôn
+        :compound(t / tay)))
+
+#::snt ông ta gắt vợ luôn miệng .
+(g / gắt
+    :agent(ô / ông
+        :mod(t / ta))
+    :patient(v / vợ)
+    :manner(l / luôn
+        :compound(m / miệng)))
+
+#::snt triệu chứng gồm nuốt khó , đau họng .
+(t / triệu_chứng
+    :consist-of(wz1 / and
+        :op1(n / nuốt
+            :manner(k / khó))
+        :op2(đ / đau
+            :compound(h / họng))))
+
+#::snt công việc gồm nấu ăn , rửa bát , quét nhà .
+(c / công_việc
+    :consist-of(wz1 / and
+        :op1(n / nấu_ăn)
+        :op2(r / rửa
+            :patient(b / bát))
+        :op3(q / quét
+            :patient(n1 / nhà))))
+
+#::snt các triệu chứng có thể bao gồm tăng cân , cảm thấy mệt mỏi .
+(wz1 / possible-01
+    :theme(t / triệu_chứng)
+    :consist-of(wz2 / and
+        :op1(t1 / tăng
+            :theme(c2 / cân))
+        :op2(c3 / cảm_thấy
+            :manner(m / mệt_mỏi))))
+
+#::snt ông được điều trị phối hợp phẫu thuật , xạ trị , hoá trị và điều trị đích .
+(đ1 / điều_trị
+    :patient(ô / ông)
+    :modality(đ / được)
+    :means(p / phối_hợp
+        :topic(wz1 / and
+            :op1(p1 / phẫu_thuật)
+            :op2(x / xạ_trị)
+            :op3(h / hoá_trị)
+            :op4(đ2 / điều_trị
+                :compound(đ3 / đích)))))
+
+#::snt chất thừa thải ra ngoài cơ thể gọi là bài tiết .
+(b / bài_tiết
+    :domain(t1 / thải
+        :theme(c / chất
+            :mod(t / thừa))
+        :direction(r / ra)
+        :finalLocation(n / ngoài
+            :mod(c1 / cơ_thể))))
+
+#::snt một dạng nghiêm trọng của tình trạng này được gọi là nôn nghén .
+(n2 / nôn_nghén
+    :domain(d / dạng
+        :mod(n / nghiêm_trọng)
+        :poss(t / tình_trạng
+            :mod(n1 / này)))
+    :modality(đ / được))
+
+#::snt cả nhà vừa ăn cơm xong .
+(ă / ăn
+    :agent(n / nhà)
+    :tense(v / vừa)
+    :patient(c1 / cơm)
+    :manner(x / xong))
+
+#::snt thằng tý đã chén đĩa thịt hết nhẵn .
+(c / chén
+    :tense(đ / đã)
+    :patient(đ1 / đĩa
+        :consist-of(t2 / thịt))
+    :manner(h / hết
+        :compound(n / nhẵn))
+    :agent(wz1 / person
+        :classifier(t / thằng)
+        :name(wz2 / name
+            :op1(t1 / tý))))
+
+#::snt nó tính mãi vẫn không ra .
+(wz1 / contrast-01
+    :ARG1(t / tính
+        :agent(n / nó)
+        :mod(m / mãi))
+    :ARG2(r / ra
+        :mod(v / vẫn)
+        :polarity -))
+
+#::snt bà có cố mấy cũng nuốt không vào .
+(wz1 / contrast-01
+    :ARG1(c1 / cố
+        :pivot(b / bà)
+        :mod(c / có))
+    :ARG2(n / nuốt
+        :mod(c2 / cũng)
+        :result(v / vào
+            :polarity -)
+        :agent b))
+
+#::snt em làm được bài này chứng tỏ đã tiến bộ .
+(c / chứng_tỏ
+    :cause(l / làm
+        :agent(e / em)
+        :modality(đ / được)
+        :patient(b / bài
+            :mod(n / này)))
+    :result(t / tiến_bộ
+        :tense(đ1 / đã)))
+
+#::snt địch tiến không được mà lùi cũng không xong .
+(wz1 / contrast-01
+    :ARG2(wz2 / possible-01
+        :topic(l / lùi
+            :theme đ)
+        :polarity -)
+    :ARG1(wz5 / possible-01
+        :topic(t / tiến
+            :theme(đ / địch))
+        :polarity -))
+
+#::snt hai con trâu đang ăn cỏ .
+(ă / ăn
+    :agent(t / trâu
+        :quant 2
+            :classifier(c / con))
+    :tense(đ / đang)
+    :patient(c1 / cỏ))
+
+#::snt nó cầm một bó hoa trên tay .
+(c / cầm
+    :agent(n / nó)
+    :patient(h / hoa
+        :quant 1
+            :classifier(b / bó))
+    :location(t1 / tay
+        :prep(t / trên)))
+
+#::snt ông ấy có ba cái nhà .
+(c / có
+    :pivot(ô / ông
+        :mod(ấ / ấy))
+    :theme(n / nhà
+        :quant 3
+            :classifier(c1 / cái)))
+
+#::snt ireland là một hòn đảo nằm ở đại tây dương .
+(đ / đảo
+    :theme-of(n / nằm
+        :location(wz1 / ocean
+            :prep(ở / ở)
+            :name(wz2 / name
+                :op1(đ1 / đại)
+                :op2(t / tây)
+                :op3(d / dương))
+            :wiki(wz3 / đại_tây_dương)))
+    :domain(wz4 / region
+        :name(wz5 / name
+            :op1(i / ireland))
+        :wiki(wz6 / ireland))
+    :quant 1
+        :classifier(h / hòn))
+
+#::snt những quả cam này chín mọng .
+(c1 / chín
+    :quant(n / những
+        :classifier(q / quả)
+        :mod(n1 / này))
+    :theme(c / cam)
+    :manner(m / mọng))
+
+#::snt dòng phim đen bao gồm các bộ phim hình sự .
+(b / bao_gồm
+    :pivot(d / dòng
+        :mod(p / phim_đen))
+    :theme(p1 / phim
+        :quant(c / các
+            :classifier(b1 / bộ))
+        :mod(h / hình_sự)))
+
+#::snt con mèo đang chạy .
+(c1 / chạy
+    :agent(m / mèo
+        :classifier(c / con))
+    :tense(đ / đang))
+
+#::snt cái bánh bị hỏng .
+(h / hỏng
+    :pivot(b / bánh
+        :classifier(c / cái))
+    :modality(b1 / bị))
+
+#::snt vợ ông công nằm viện .
+(n / nằm_viện
+    :agent(v / vợ
+        :poss(wz1 / person
+            :classifier(ô / ông)
+            :name(wz2 / name
+                :op1(c / công)))))
+
+#::snt toà nhà đã được xây dựng lại .
+(x / xây_dựng
+    :patient(n / nhà
+        :classifier(t / toà))
+    :tense(đ / đã)
+    :modality(đ1 / được)
+    :manner(l / lại))
+
+#::snt bà giáo nuôi 2 con mèo .
+(n / nuôi
+    :agent(g / giáo
+        :classifier(b / bà))
+    :patient(m / mèo
+        :quant 2
+            :classifier(c / con)))
+
+#::snt dân số của việt nam là 100 triệu người .
+(n1 / người
+    :domain(d / dân_số
+        :mod(wz1 / country
+            :name(wz2 / name
+                :op1(v / việt)
+                :op2(n / nam))
+            :wiki(wz3 / việt_nam)))
+    :quant 100000000)
+
+#::snt năng suất đạt 10 tấn .
+(đ / đạt
+    :pivot(n / năng_suất)
+    :goal(wz1 / mass-quantity
+        :quant 10
+            :unit(t / tấn)))
+
+#::snt giếng sâu 15 mét .
+(s / sâu
+    :pivot(g / giếng)
+    :extent(wz1 / distance-quantity
+        :quant 15
+            :unit(m / mét)))
+
+#::snt toà nhà cao 30 tầng .
+(c / cao
+    :theme(n / nhà
+        :classifier(t / toà))
+    :extent(t1 / tầng
+        :quant 30))
+
+#::snt số điện thoại đang ở trên bàn .
+(ở / ở
+    :theme(s / số
+        :mod(đ / điện_thoại))
+    :tense(đ1 / đang)
+    :location(b / bàn
+        :prep(t / trên)))
+
+#::snt loài cá này thuộc chi alosa .
+(c1 / chi
+    :consist-of(l / loài
+        :mod(c / cá)
+        :mod(n / này))
+    :mod(a / alosa))
+
+#::snt cơ quan mua bàn máy tính .
+(m / mua
+    :agent(c / cơ_quan)
+    :patient(b / bàn
+        :mod(m1 / máy_tính)))
+
+#::snt em ấy là học sinh người dân tộc .
+(h / học_sinh
+    :domain(e / em
+        :mod(ấ / ấy))
+    :mod(n / người
+        :mod(d / dân_tộc)))
+
+#::snt tôi dậy khi sáng .
+(d / dậy
+    :pivot(t / tôi)
+    :time(s / sáng))
+
+#::snt nhân dân việt nam luôn yêu chuộng hoà bình .
+(y / yêu_chuộng
+    :pivot(n / nhân_dân
+        :mod(wz1 / country
+            :name(wz2 / name
+                :op1(v / việt)
+                :op2(n1 / nam))
+            :wiki(wz3 / việt_nam)))
+    :mod(l / luôn)
+    :theme(h / hoà_bình))
+
+#::snt quân nga chặn đứng quân đức .
+(c / chặn_đứng
+    :agent(q / quân
+        :mod(wz1 / country
+            :wiki(wz2 / nga)
+            :name(wz3 / name
+                :op1(n / nga))))
+    :patient(q1 / quân
+        :mod(wz4 / country
+            :wiki(wz5 / đức)
+            :name(wz6 / name
+                :op1(đ / đức)))))
+
+#::snt nhà nằm bên đường .
+(n1 / nằm
+    :theme(n / nhà)
+    :location(đ / đường
+        :mod(b / bên)))
+
+#::snt nhà nằm bên đường .
+(n1 / nằm
+    :theme(n / nhà)
+    :location(đ / đường
+        :mod(b / bên)))
+
+#::snt thuyền đi dọc bờ sông .
+(đ / đi
+    :theme(t / thuyền)
+    :path(d / dọc
+        :op1(b / bờ
+            :mod(s / sông))))
+
+#::snt bà ta đã mua một lít dung môi .
+(m / mua
+    :agent(b / bà
+        :mod(t / ta))
+    :tense(đ / đã)
+    :patient(d / dung_môi
+        :quant 1
+            :unit(l / lít)))
+
+#::snt công ti vừa xuất khẩu hai triệu tấn gạo .
+(x / xuất_khẩu
+    :agent(c / công_ti)
+    :tense(v / vừa)
+    :patient(g / gạo
+        :quant 2000000
+            :unit(t1 / tấn)))
+
+#::snt ngôi nhà đó của ông tôi .
+(n1 / nhà
+    :classifier(n / ngôi)
+    :mod(đ / đó)
+    :poss(ô / ông
+        :mod(t / tôi)))
+
+#::snt đức là thành viên của liên hiệp quốc .
+(t / thành_viên
+    :domain(wz1 / country
+        :name(wz2 / name
+            :op1(đ / đức))
+        :wiki(wz3 / đức))
+    :poss(wz4 / organization
+        :name(wz5 / name
+            :op1(l1 / liên)
+            :op2(h / hiệp)
+            :op3(q / quốc))
+        :wiki(wz6 / liên_hiệp_quốc)))
+
+#::snt bộ đôi công phá công sự của địch .
+(c / công_phá
+    :agent(b / bộ_đôi)
+    :patient(c1 / công_sự
+        :poss(đ / địch)))
+
+#::snt đó là tình thương của người mẹ .
+(t / tình_thương
+    :domain(đ / đó)
+    :poss(m / mẹ
+        :classifier(n / người)))
+
+#::snt đó là tình thương con của người mẹ .
+(t / tình
+    :domain(đ / đó)
+    :compound(t1 / thương
+        :patient(c / con))
+    :poss(m / mẹ
+        :classifier(n / người)))
+
+#::snt áo tôi rách vai .
+(r / rách
+    :theme(a / áo
+        :poss(t / tôi))
+    :location(v / vai
+        :part-of a))
+
+#::snt bố cháu chưa về .
+(v / về
+    :pivot(b / bố
+        :poss(c / cháu))
+    :polarity -)
+
+#::snt cô ấy là vợ tôi .
+(v / vợ
+    :domain(c / cô
+        :mod(ấ / ấy))
+    :poss(t / tôi))
+
+#::snt bụng tôi bị đau .
+(đ / đau
+    :theme(b / bụng
+        :part-of(t / tôi))
+    :modality(b1 / bị))
+
+#::snt ngựa tôi tôi cưỡi .
+(c / cưỡi
+    :patient(n / ngựa
+        :poss(t / tôi))
+    :agent(t1 / tôi))
+
+#::snt cô gái có đôi mắt xanh .
+(c1 / có
+    :pivot(g / gái
+        :classifier(c / cô))
+    :theme(m / mắt
+        :quant(đ / đôi)
+        :mod(x / xanh)))
+
+#::snt ngôi nhà có cái cửa màu trắng .
+(c2 / cửa
+    :part-of(n1 / nhà
+        :classifier(n / ngôi))
+    :classifier(c1 / cái)
+    :mod(m / màu
+        :mod(t / trắng)))
+
+#::snt tôi mua chiếc áo cộc kia .
+(m / mua
+    :agent(t / tôi)
+    :patient(á / áo
+        :classifier(c / chiếc)
+        :mod(c1 / cộc)
+        :mod(k / kia)))
+
+#::snt có mùi thơm của hoa nhài .
+(c / có
+    :theme(m / mùi
+        :compound(t / thơm)
+        :source(h / hoa_nhài)))
+
+#::snt tôi đến đây lần đầu tiên .
+(đ / đến
+    :pivot(t / tôi)
+    :finalLocation(đ1 / đây)
+    :frequency(l / lần
+        :mod(đ2 / đầu_tiên)))
+
+#::snt đó là triệu chứng thông thường .
+(t / triệu_chứng
+    :domain(đ / đó)
+    :mod(t1 / thông_thường))
+
+#::snt anh đã ghi bàn thắng quốc tế đầu tiên .
+(g / ghi
+    :agent(a / anh)
+    :tense(đ / đã)
+    :patient(b / bàn_thắng
+        :mod(q / quốc_tế)
+        :mod(đ1 / đầu_tiên)))
+
+#::snt những vì sao lấp lánh trên bầu trời .
+(l / lấp_lánh
+    :pivot(s / sao
+        :classifier(v / vì))
+    :location(b / bầu_trời
+        :prep(t / trên)))
+
+#::snt những vì sao lấp lánh trên bầu trời .
+(l / lấp_lánh
+    :pivot(s / sao
+        :classifier(v / vì))
+    :location(b / bầu_trời
+        :prep(t / trên)))
+
+
+
+
+
+
+
